@@ -1,0 +1,151 @@
+{
+  "name": "Loot-era ⚡ Verified Indian Deals Engine (@loot_era_deals)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "minutes",
+              "minutesInterval": 15
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger-1",
+      "name": "Every 15 Minutes",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        220,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// ============================================================================\n// LOOT-ERA VERIFIED INDIAN DEALS ENGINE (@loot_era_deals)\n// Sources: 1) Amazon.in Verified Price Drops (Photo + MRP + Deal Price + % Off)\n//          2) Cuelinks API v3 (Open/Approved, India-only, Social-Allowed Brands)\n// ============================================================================\nconst AMAZON_ASSOCIATE_TAG = 'looteradea0b5-21';\nconst CUELINKS_CID = '335927';\nconst CUELINKS_API_KEY = 'YOUR_CUELINKS_API_KEY';\n\nconst staticData = $getWorkflowStaticData('global');\nif (!Array.isArray(staticData.postedIds)) staticData.postedIds = [];\nif (typeof staticData.categoryIndex !== 'number') staticData.categoryIndex = 0;\n\nconst AMAZON_CATEGORIES = [\n  { name: 'Electronics', url: 'https://www.amazon.in/gp/bestsellers/electronics' },\n  { name: 'Computers & Accessories', url: 'https://www.amazon.in/gp/bestsellers/computers' },\n  { name: 'Home & Kitchen', url: 'https://www.amazon.in/gp/bestsellers/kitchen' },\n  { name: 'Beauty & Grooming', url: 'https://www.amazon.in/gp/bestsellers/beauty' },\n  { name: 'Watches', url: 'https://www.amazon.in/gp/bestsellers/watches' },\n  { name: 'Shoes & Bags', url: 'https://www.amazon.in/gp/bestsellers/shoes' },\n  { name: 'Home Improvement', url: 'https://www.amazon.in/gp/bestsellers/home-improvement' },\n  { name: 'Health & Personal Care', url: 'https://www.amazon.in/gp/bestsellers/hpc' }\n];\n\nconst BROWSER_HEADERS = {\n  'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',\n  'Accept-Language': 'en-IN,en;q=0.9'\n};\n\nconst escapeHtml = (str) => (str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');\nconst decodeHtml = (str) => (str || '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '\"').replace(/&#39;/g, \"'\").replace(/&#8377;/g, '₹').replace(/&nbsp;/g, ' ').replace(/\\s+/g, ' ').trim();\nconst parseInr = (str) => { const v = parseFloat((str || '').replace(/[^\\d.]/g, '')); return Number.isFinite(v) ? Math.round(v) : 0; };\nconst fmtInr = (n) => '₹' + Number(n).toLocaleString('en-IN');\n\nconst results = [];\n\n// --- 1. Fetch 1 verified high-discount Amazon.in product deal ---\nfor (let offset = 0; offset < 3; offset++) {\n  const idx = (staticData.categoryIndex + offset) % AMAZON_CATEGORIES.length;\n  const cat = AMAZON_CATEGORIES[idx];\n  try {\n    const html = await this.helpers.httpRequest({ method: 'GET', url: cat.url, headers: BROWSER_HEADERS, timeout: 9000 });\n    const asins = [...new Set([...String(html).matchAll(/\\/dp\\/([A-Z0-9]{10})/g)].map(m => m[1]))];\n    const candidates = asins.filter(a => !staticData.postedIds.includes('amz:' + a));\n\n    let found = null;\n    for (const asin of candidates.slice(0, 6)) {\n      try {\n        const dpHtml = String(await this.helpers.httpRequest({ method: 'GET', url: `https://www.amazon.in/dp/${asin}`, headers: BROWSER_HEADERS, timeout: 9000 }));\n        if (/Type the characters you see|Enter the characters you see/i.test(dpHtml)) continue;\n        const title = decodeHtml(dpHtml.match(/id=\"productTitle\"[^>]*>([\\s\\S]*?)<\\/span>/i)?.[1]);\n        if (!title || title.length < 6) continue;\n        const core = dpHtml.match(/id=\"corePriceDisplay_desktop_feature_div\"[\\s\\S]{0,15000}/i)?.[0] || dpHtml;\n        const dealPrice = parseInr(core.match(/priceToPay[\\s\\S]{0,600}?a-price-whole[^>]*>([^<]+)</i)?.[1] || core.match(/class=\"a-price-whole\"[^>]*>([^<]+)</i)?.[1]);\n        const mrp = parseInr(core.match(/basisPrice[\\s\\S]{0,600}?a-offscreen[^>]*>([^<]+)</i)?.[1]);\n        if (dealPrice <= 0 || mrp <= dealPrice) continue;\n        const pctStr = core.match(/savingsPercentage[^>]*>\\s*([^<]+)/i)?.[1];\n        const parsedPct = parseInt((pctStr || '').replace(/[^\\d]/g, ''), 10) || 0;\n        const discountPct = parsedPct > 0 ? parsedPct : Math.round(((mrp - dealPrice) / mrp) * 100);\n        const minDiscount = dealPrice >= 5000 ? 25 : 40;\n        if (discountPct < minDiscount || discountPct > 95) continue;\n        const rating = decodeHtml(dpHtml.match(/id=\"acrPopover\"[^>]*title=\"([^\"]+)\"/i)?.[1] || '').replace(' out of 5 stars', '★');\n        const reviews = decodeHtml(dpHtml.match(/id=\"acrCustomerReviewText\"[^>]*>([^<]+)</i)?.[1] || '');\n        const imageUrl = dpHtml.match(/\"hiRes\":\"(https:\\/\\/m\\.media-amazon\\.com\\/images\\/I\\/[^\"]+)\"/)?.[1] || dpHtml.match(/\"large\":\"(https:\\/\\/m\\.media-amazon\\.com\\/images\\/I\\/[^\"]+)\"/)?.[1] || null;\n        const affiliateUrl = `https://www.amazon.in/dp/${asin}?tag=${AMAZON_ASSOCIATE_TAG}`;\n        const badge = discountPct >= 60 ? `🚨 <b>MEGA LOOT DEAL — ${discountPct}% OFF!</b> 🚨` : `🔥 <b>PRICE DROP — ${discountPct}% OFF!</b> 🔥`;\n        const message = [\n          badge, '',\n          `🛍️ <b>${escapeHtml(title.slice(0, 140))}</b>`,\n          `🏷️ <i>Category: ${escapeHtml(cat.name)}</i>`, '',\n          `💰 <b>Deal Price: ${fmtInr(dealPrice)}</b>  <s>${fmtInr(mrp)}</s>`,\n          `💸 <b>You Save: ${fmtInr(mrp - dealPrice)} (${discountPct}% Off)</b>`,\n          rating ? `⭐ <b>${escapeHtml(rating)}</b>${reviews ? ` (${escapeHtml(reviews)})` : ''}` : '', '',\n          `👉 <a href=\"${escapeHtml(affiliateUrl)}\"><b>Buy Now on Amazon.in</b></a>`, '',\n          '⚡ <i>Prices change fast! Pin &amp; unmute @loot_era_deals for verified price drops.</i>'\n        ].filter(Boolean).join('\\n');\n        found = { json: { id: 'amz:' + asin, imageUrl, message } };\n        break;\n      } catch (e) {}\n    }\n    if (found) {\n      staticData.postedIds.push(found.json.id);\n      staticData.categoryIndex = (idx + 1) % AMAZON_CATEGORIES.length;\n      results.push(found);\n      break;\n    }\n  } catch (e) {}\n}\n\n// --- 2. Fetch 1 verified Indian retail Cuelinks offer ---\nif (CUELINKS_API_KEY) {\n  try {\n    const offersRes = await this.helpers.httpRequest({\n      method: 'GET',\n      url: `https://developers.cuelinks.com/pub_api/v3/offers?channel_id=${CUELINKS_CID}&per_page=100`,\n      headers: { Authorization: `Token ${CUELINKS_API_KEY}`, Accept: 'application/json' },\n      timeout: 10000\n    });\n    const offers = (typeof offersRes === 'string' ? JSON.parse(offersRes) : offersRes).data || [];\n    const rejectRe = /\\b(usd|\\$|annual plan|transcripts|saas|hosting|domain|vpn|b2b|doba|skillshare|veed|coursera|capcut)\\b|free shipping/i;\n    const retailRe = /\\b(off|flat|save|rs\\.?|₹|code|sale|discount|deal|cashback)\\b/i;\n    const campCache = {};\n\n    for (const o of offers) {\n      const key = 'cue:' + o.id;\n      if (staticData.postedIds.includes(key)) continue;\n      const title = decodeHtml(o.title);\n      const desc = decodeHtml(o.description);\n      if (!title || rejectRe.test(`${title} ${desc} ${o.campaign_name}`)) continue;\n      if (!retailRe.test(`${title} ${o.percent_off || ''}`) && !o.coupon_code) continue;\n      if (!(o.campaign_id in campCache)) {\n        try {\n          const cr = await this.helpers.httpRequest({\n            method: 'GET',\n            url: `https://developers.cuelinks.com/pub_api/v3/campaigns/${o.campaign_id}`,\n            headers: { Authorization: `Token ${CUELINKS_API_KEY}`, Accept: 'application/json' },\n            timeout: 7000\n          });\n          campCache[o.campaign_id] = (typeof cr === 'string' ? JSON.parse(cr) : cr).data || null;\n        } catch (e) { campCache[o.campaign_id] = null; }\n      }\n      const camp = campCache[o.campaign_id];\n      if (!camp) continue;\n      const okStatus = camp.access_status === 'open' || camp.access_status === 'approved';\n      const countries = camp.countries || [];\n      const okIndia = countries.some(c => c.iso === 'IN') && countries.length <= 15;\n      if (!okStatus || !okIndia || !camp.social_media_publishers_allowed) continue;\n\n      const message = [\n        `🏷️ <b>VERIFIED BRAND DEAL — ${escapeHtml(camp.name.toUpperCase())}</b> 🏷️`, '',\n        `🛍️ <b>${escapeHtml(title)}</b>`,\n        desc && desc !== title ? `\\n💡 <i>${escapeHtml(desc.slice(0, 220))}</i>` : '',\n        o.coupon_code ? `🎟️ <b>Coupon Code:</b> <code>${escapeHtml(String(o.coupon_code).trim())}</code> <i>(Tap to copy)</i>` : '',\n        o.end_date ? `⏳ <i>Valid till ${escapeHtml(o.end_date)}</i>` : '', '',\n        `👉 <a href=\"${escapeHtml(o.tracking_url)}\"><b>Claim Offer on ${escapeHtml(camp.name)}</b></a>`, '',\n        '⚡ <i>Join &amp; Pin @loot_era_deals for verified Indian loot deals!</i>'\n      ].filter(Boolean).join('\\n');\n\n      staticData.postedIds.push(key);\n      results.push({ json: { id: key, imageUrl: null, message } });\n      break;\n    }\n  } catch (e) {}\n}\n\nstaticData.postedIds = staticData.postedIds.slice(-600);\nreturn results;"
+      },
+      "id": "code-verified-deals-1",
+      "name": "Fetch Verified Amazon.in + Cuelinks Deals",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "has-image-cond",
+              "leftValue": "={{ $json.imageUrl }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "if-has-photo-1",
+      "name": "Has Product Photo?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        740,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.telegram.org/botYOUR_TELEGRAM_BOT_TOKEN/sendPhoto",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"chat_id\": \"@loot_era_deals\",\n  \"photo\": {{ JSON.stringify($json.imageUrl) }},\n  \"caption\": {{ JSON.stringify($json.message) }},\n  \"parse_mode\": \"HTML\"\n}",
+        "options": {}
+      },
+      "id": "telegram-photo-1",
+      "name": "Post Deal Photo to @loot_era_deals",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1020,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.telegram.org/botYOUR_TELEGRAM_BOT_TOKEN/sendMessage",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"chat_id\": \"@loot_era_deals\",\n  \"text\": {{ JSON.stringify($json.message) }},\n  \"parse_mode\": \"HTML\",\n  \"disable_web_page_preview\": false\n}",
+        "options": {}
+      },
+      "id": "telegram-text-1",
+      "name": "Post Deal Text to @loot_era_deals",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1020,
+        400
+      ]
+    }
+  ],
+  "connections": {
+    "Every 15 Minutes": {
+      "main": [
+        [
+          {
+            "node": "Fetch Verified Amazon.in + Cuelinks Deals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch Verified Amazon.in + Cuelinks Deals": {
+      "main": [
+        [
+          {
+            "node": "Has Product Photo?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Product Photo?": {
+      "main": [
+        [
+          {
+            "node": "Post Deal Photo to @loot_era_deals",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Post Deal Text to @loot_era_deals",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}

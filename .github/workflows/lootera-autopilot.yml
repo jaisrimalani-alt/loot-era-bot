@@ -1,0 +1,46 @@
+name: Loot-era 24x7 Automated Indian Deals Engine
+
+on:
+  schedule:
+    # Runs automatically every 15 minutes on GitHub's cloud servers (₹0/month)
+    - cron: '*/15 * * * *'
+  workflow_dispatch: # Allows 1-click manual test from the Actions tab
+
+concurrency:
+  group: lootera-autopilot
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch & Broadcast Verified Indian Deals to @loot_era_deals
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          AMAZON_ASSOCIATE_TAG: looteradea0b5-21
+          TELEGRAM_CHANNEL: '@loot_era_deals'
+          CUELINKS_CID: '335927'
+          CUELINKS_API_KEY: ${{ secrets.CUELINKS_API_KEY }}
+        run: node run-lootera-now.js
+
+      - name: Save Posted Deal Memory (Prevent Duplicates)
+        run: |
+          git config user.name "loot-era-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add .lootera-posted-deals.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update posted deals history [skip ci]"
+            git pull --rebase --autostash origin HEAD
+            git push
+          fi
