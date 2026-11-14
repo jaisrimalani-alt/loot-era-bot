@@ -2,8 +2,8 @@ name: Loot-era 24x7 Automated Indian Deals Engine
 
 on:
   schedule:
-    # Runs automatically every 15 minutes on GitHub's cloud servers (₹0/month)
-    - cron: '*/15 * * * *'
+    # Runs every 15 minutes at offset minutes (avoids peak :00/:15/:30/:45 scheduler congestion)
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch: # Allows 1-click manual test from the Actions tab
 
 concurrency:
