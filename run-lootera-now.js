@@ -51,7 +51,9 @@ const AMAZON_CATEGORY_URLS = [
 
 const BROWSER_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
-  'Accept-Language': 'en-IN,en;q=0.9'
+  'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+  'Accept-Language': 'en-IN,en;q=0.9',
+  'Upgrade-Insecure-Requests': '1'
 };
 
 function loadState() {
@@ -109,21 +111,30 @@ function formatInr(num) {
   return `₹${Number(num).toLocaleString('en-IN')}`;
 }
 
+function isAmazonCaptcha(html) {
+  return /Type the characters you see|Enter the characters you see|validateCaptcha/i.test(html);
+}
+
 async function fetchAmazonProductDetails(asin, categoryName) {
-  const res = await fetch(`https://www.amazon.in/dp/${asin}`, {
-    headers: BROWSER_HEADERS,
-    signal: AbortSignal.timeout(9000)
-  });
-  if (!res.ok) return null;
+  let res;
+  try {
+    res = await fetch(`https://www.amazon.in/dp/${asin}`, {
+      headers: BROWSER_HEADERS,
+      signal: AbortSignal.timeout(9000)
+    });
+  } catch (e) {
+    return { deal: null, reason: 'timeout_or_net' };
+  }
+  if (!res.ok) return { deal: null, reason: `http_${res.status}` };
 
   const html = await res.text();
-  if (/Type the characters you see|Enter the characters you see/i.test(html)) {
-    return null;
+  if (isAmazonCaptcha(html)) {
+    return { deal: null, reason: 'captcha' };
   }
 
   const rawTitle = html.match(/id="productTitle"[^>]*>([\s\S]*?)<\/span>/i)?.[1];
   const title = decodeHtml(rawTitle);
-  if (!title || title.length < 6) return null;
+  if (!title || title.length < 6) return { deal: null, reason: 'no_title' };
 
   // Prefer core price block over recommended/related carousel prices
   const coreBlock = html.match(/id="corePriceDisplay_desktop_feature_div"[\s\S]{0,15000}/i)?.[0]
@@ -138,7 +149,7 @@ async function fetchAmazonProductDetails(asin, categoryName) {
 
   const dealPrice = parseInrNumber(priceStr);
   const mrp = parseInrNumber(mrpStr);
-  if (dealPrice <= 0 || mrp <= dealPrice) return null;
+  if (dealPrice <= 0 || mrp <= dealPrice) return { deal: null, reason: 'no_mrp' };
 
   const parsedPct = parseInt((pctStr || '').replace(/[^\d]/g, ''), 10) || 0;
   const computedPct = Math.round(((mrp - dealPrice) / mrp) * 100);
@@ -146,7 +157,7 @@ async function fetchAmazonProductDetails(asin, categoryName) {
 
   // Enforce strict deal threshold so only genuine big discounts are posted
   const minDiscount = dealPrice >= 5000 ? 25 : 40;
-  if (discountPct < minDiscount || discountPct > 95) return null;
+  if (discountPct < minDiscount || discountPct > 95) return { deal: null, reason: 'low_discount' };
 
   const rating = decodeHtml(html.match(/id="acrPopover"[^>]*title="([^"]+)"/i)?.[1] || '');
   const reviewCount = decodeHtml(html.match(/id="acrCustomerReviewText"[^>]*>([^<]+)</i)?.[1] || '');
@@ -156,25 +167,28 @@ async function fetchAmazonProductDetails(asin, categoryName) {
     || null;
 
   return {
-    id: `amz:${asin}`,
-    source: 'Amazon.in',
-    categoryName,
-    asin,
-    title: title.length > 140 ? `${title.slice(0, 137)}...` : title,
-    dealPrice,
-    mrp,
-    discountPct,
-    savings: mrp - dealPrice,
-    rating: rating ? rating.replace(' out of 5 stars', '★') : '',
-    reviewCount,
-    imageUrl,
-    affiliateUrl: `https://www.amazon.in/dp/${asin}?tag=${AMAZON_ASSOCIATE_TAG}`
+    deal: {
+      id: `amz:${asin}`,
+      source: 'Amazon.in',
+      categoryName,
+      asin,
+      title: title.length > 140 ? `${title.slice(0, 137)}...` : title,
+      dealPrice,
+      mrp,
+      discountPct,
+      savings: mrp - dealPrice,
+      rating: rating ? rating.replace(' out of 5 stars', '★') : '',
+      reviewCount,
+      imageUrl,
+      affiliateUrl: `https://www.amazon.in/dp/${asin}?tag=${AMAZON_ASSOCIATE_TAG}`
+    },
+    reason: 'matched'
   };
 }
 
 async function fetchOneAmazonDeal(state) {
   const totalCats = AMAZON_CATEGORY_URLS.length;
-  for (let offset = 0; offset < 3; offset++) {
+  for (let offset = 0; offset < 4; offset++) {
     const idx = (state.categoryIndex + offset) % totalCats;
     const cat = AMAZON_CATEGORY_URLS[idx];
     try {
@@ -182,22 +196,34 @@ async function fetchOneAmazonDeal(state) {
         headers: BROWSER_HEADERS,
         signal: AbortSignal.timeout(9000)
       });
-      if (!res.ok) continue;
+      if (!res.ok) {
+        console.log(`[Amazon.in] ${cat.name}: HTTP ${res.status}`);
+        continue;
+      }
 
       const html = await res.text();
+      if (isAmazonCaptcha(html)) {
+        console.log(`[Amazon.in] ${cat.name}: CAPTCHA on bestsellers page`);
+        continue;
+      }
+
       const asins = [...new Set([...html.matchAll(/\/dp\/([A-Z0-9]{10})/g)].map(m => m[1]))];
       const candidates = asins.filter(a => !state.postedIds.includes(`amz:${a}`));
+      const reasons = {};
 
       // Inspect up to 6 candidates per category to find a real steep discount
       for (const asin of candidates.slice(0, 6)) {
-        const deal = await fetchAmazonProductDetails(asin, cat.name);
+        const { deal, reason } = await fetchAmazonProductDetails(asin, cat.name);
+        reasons[reason] = (reasons[reason] || 0) + 1;
         if (deal) {
+          console.log(`[Amazon.in] ${cat.name}: HTTP ${res.status}, ${asins.length} ASINs -> matched ${asin} (${deal.discountPct}% OFF)`);
           state.categoryIndex = (idx + 1) % totalCats;
           return deal;
         }
       }
+      console.log(`[Amazon.in] ${cat.name}: HTTP ${res.status}, ${asins.length} ASINs (${candidates.length} new) -> ${JSON.stringify(reasons)}`);
     } catch (e) {
-      // Try next category
+      console.log(`[Amazon.in] ${cat.name}: fetch error (${e.message})`);
     }
   }
   state.categoryIndex = (state.categoryIndex + 1) % totalCats;
@@ -205,7 +231,10 @@ async function fetchOneAmazonDeal(state) {
 }
 
 async function fetchOneCuelinksDeal(state) {
-  if (!CUELINKS_API_KEY) return null;
+  if (!CUELINKS_API_KEY) {
+    console.log('[Cuelinks] Skipped: CUELINKS_API_KEY not set');
+    return null;
+  }
 
   try {
     const offersRes = await fetch(
@@ -215,7 +244,10 @@ async function fetchOneCuelinksDeal(state) {
         signal: AbortSignal.timeout(10000)
       }
     );
-    if (!offersRes.ok) return null;
+    if (!offersRes.ok) {
+      console.log(`[Cuelinks] Offers API HTTP ${offersRes.status}`);
+      return null;
+    }
 
     const offersJson = await offersRes.json();
     const offers = offersJson.data || [];
@@ -262,6 +294,7 @@ async function fetchOneCuelinksDeal(state) {
         continue;
       }
 
+      console.log(`[Cuelinks] Scanned ${offers.length} offers -> matched ${camp.name} (offer #${offer.id})`);
       return {
         id: offerKey,
         source: camp.name,
@@ -273,6 +306,7 @@ async function fetchOneCuelinksDeal(state) {
         affiliateUrl: offer.tracking_url
       };
     }
+    console.log(`[Cuelinks] Scanned ${offers.length} offers -> 0 new eligible Indian offers`);
   } catch (e) {
     console.error('Cuelinks API warning:', e.message);
   }
