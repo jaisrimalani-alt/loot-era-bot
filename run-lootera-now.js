@@ -39,22 +39,21 @@ if (!TELEGRAM_BOT_TOKEN) {
 }
 
 const AMAZON_CATEGORY_URLS = [
-  { name: 'Electronics', url: 'https://www.amazon.in/gp/bestsellers/electronics' },
-  { name: 'Computers & Accessories', url: 'https://www.amazon.in/gp/bestsellers/computers' },
-  { name: 'Home & Kitchen', url: 'https://www.amazon.in/gp/bestsellers/kitchen' },
-  { name: 'Beauty & Grooming', url: 'https://www.amazon.in/gp/bestsellers/beauty' },
-  { name: 'Watches', url: 'https://www.amazon.in/gp/bestsellers/watches' },
-  { name: 'Shoes & Bags', url: 'https://www.amazon.in/gp/bestsellers/shoes' },
-  { name: 'Home Improvement', url: 'https://www.amazon.in/gp/bestsellers/home-improvement' },
-  { name: 'Health & Personal Care', url: 'https://www.amazon.in/gp/bestsellers/hpc' }
+  { name: 'Electronics', dept: 'electronics', url: 'https://www.amazon.in/gp/bestsellers/electronics' },
+  { name: 'Computers & Accessories', dept: 'computers', url: 'https://www.amazon.in/gp/bestsellers/computers' },
+  { name: 'Home & Kitchen', dept: 'kitchen', url: 'https://www.amazon.in/gp/bestsellers/kitchen' },
+  { name: 'Beauty & Grooming', dept: 'beauty', url: 'https://www.amazon.in/gp/bestsellers/beauty' },
+  { name: 'Watches', dept: 'watches', url: 'https://www.amazon.in/gp/bestsellers/watches' },
+  { name: 'Shoes & Bags', dept: 'shoes', url: 'https://www.amazon.in/gp/bestsellers/shoes' },
+  { name: 'Home Improvement', dept: 'home-improvement', url: 'https://www.amazon.in/gp/bestsellers/home-improvement' },
+  { name: 'Health & Personal Care', dept: 'hpc', url: 'https://www.amazon.in/gp/bestsellers/hpc' }
 ];
 
-const BROWSER_HEADERS = {
-  'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
-  'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
-  'Accept-Language': 'en-IN,en;q=0.9',
-  'Upgrade-Insecure-Requests': '1'
-};
+const USER_AGENTS = [
+  'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36',
+  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.0.0 Safari/537.36',
+  'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36'
+];
 
 function loadState() {
   try {
@@ -115,13 +114,195 @@ function isAmazonCaptcha(html) {
   return /Type the characters you see|Enter the characters you see|validateCaptcha/i.test(html);
 }
 
-async function fetchAmazonProductDetails(asin, categoryName) {
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+function mergeCookies(res, cookieMap) {
+  const setCookies = typeof res.headers.getSetCookie === 'function'
+    ? res.headers.getSetCookie()
+    : (res.headers.get('set-cookie') ? [res.headers.get('set-cookie')] : []);
+  for (const raw of setCookies) {
+    const pair = String(raw || '').split(';')[0];
+    const eq = pair.indexOf('=');
+    if (eq > 0) {
+      cookieMap.set(pair.slice(0, eq).trim(), pair.slice(eq + 1).trim());
+    }
+  }
+}
+
+function buildAmazonHeaders(userAgent, cookieMap, referer = 'https://www.amazon.in/') {
+  const headers = {
+    'User-Agent': userAgent,
+    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
+    'Accept-Language': 'en-IN,en;q=0.9',
+    'Referer': referer,
+    'Upgrade-Insecure-Requests': '1',
+    'Sec-Fetch-Dest': 'document',
+    'Sec-Fetch-Mode': 'navigate',
+    'Sec-Fetch-Site': 'same-origin'
+  };
+  if (cookieMap.size > 0) {
+    headers['Cookie'] = [...cookieMap.entries()].map(([k, v]) => `${k}=${v}`).join('; ');
+  }
+  return headers;
+}
+
+function buildAmazonDealObject({ asin, categoryName, title, dealPrice, mrp, discountPct, rating, reviewCount, imageUrl }) {
+  if (!title || title.length < 6) return { deal: null, reason: 'no_title' };
+  if (dealPrice <= 0 || mrp <= dealPrice) return { deal: null, reason: 'no_mrp' };
+
+  const computedPct = Math.round(((mrp - dealPrice) / mrp) * 100);
+  const pct = discountPct > 0 ? discountPct : computedPct;
+
+  // Enforce strict deal threshold so only genuine big discounts are posted
+  const minDiscount = dealPrice >= 5000 ? 25 : 40;
+  if (pct < minDiscount || pct > 95) return { deal: null, reason: 'low_discount' };
+
+  return {
+    deal: {
+      id: `amz:${asin}`,
+      source: 'Amazon.in',
+      categoryName,
+      asin,
+      title: title.length > 140 ? `${title.slice(0, 137)}...` : title,
+      dealPrice,
+      mrp,
+      discountPct: pct,
+      savings: mrp - dealPrice,
+      rating: rating ? rating.replace(' out of 5 stars', '★') : '',
+      reviewCount: reviewCount || '',
+      imageUrl: imageUrl || null,
+      affiliateUrl: `https://www.amazon.in/dp/${asin}?tag=${AMAZON_ASSOCIATE_TAG}`
+    },
+    reason: 'matched'
+  };
+}
+
+function extractHighestSrcsetUrl(block) {
+  const srcset = block.match(/class="s-image"[^>]*srcset="([^"]+)"/i)?.[1] || '';
+  const urls = srcset
+    .split(',')
+    .map(part => part.trim().split(/\s+/)[0])
+    .filter(url => url.startsWith('https://'));
+  if (urls.length > 0) return urls[urls.length - 1];
+  return block.match(/class="s-image"[^>]*src="(https:[^"]+)"/i)?.[1] || null;
+}
+
+function parseAmazonSearchDeal(html, categoryName, postedIds) {
+  const cardHeaders = [...html.matchAll(/data-asin="([A-Z0-9]{10})"[^>]{0,120}data-index="(\d+)"/g)];
+  const reasons = {};
+  const candidates = [];
+
+  for (let i = 0; i < cardHeaders.length; i++) {
+    const asin = cardHeaders[i][1];
+    if (postedIds.includes(`amz:${asin}`)) {
+      reasons.already_posted = (reasons.already_posted || 0) + 1;
+      continue;
+    }
+
+    const start = cardHeaders[i].index;
+    const end = i + 1 < cardHeaders.length ? Math.min(cardHeaders[i + 1].index, start + 15000) : start + 15000;
+    const block = html.slice(start, end);
+
+    if (/AdHolder|Sponsored Ad/i.test(block.slice(0, 3000))) {
+      reasons.sponsored = (reasons.sponsored || 0) + 1;
+      continue;
+    }
+
+    const title = decodeHtml(
+      block.match(/<h2[^>]*aria-label="([^"]+)"/i)?.[1]
+      || block.match(/<h2[^>]*>[\s\S]*?<span[^>]*>([^<]+)<\/span>/i)?.[1]
+    );
+    const priceStr = block.match(/class="a-price"[^>]*data-a-size="(?:xl|l|medium|b)"[^>]*>\s*<span class="a-offscreen">([^<]+)</i)?.[1]
+      || block.match(/class="a-price"[^>]*>\s*<span class="a-offscreen">([^<]+)</i)?.[1];
+    const mrpStr = block.match(/data-a-strike="true"[^>]*>\s*<span class="a-offscreen">([^<]+)</i)?.[1]
+      || block.match(/class="a-price a-text-price"[^>]*>\s*<span class="a-offscreen">([^<]+)</i)?.[1];
+
+    const dealPrice = parseInrNumber(priceStr);
+    const mrp = parseInrNumber(mrpStr);
+    const badgePct = parseInt(block.match(/\((\d+)%\s*off\)/i)?.[1] || '0', 10) || 0;
+    const ratingText = decodeHtml(
+      block.match(/aria-label="([\d.]+ out of 5 stars)/i)?.[1]
+      || block.match(/class="a-icon-alt">([\d.]+ out of 5 stars)<\/span>/i)?.[1]
+      || ''
+    );
+    const ratingNum = parseFloat(ratingText) || 0;
+    if (ratingNum > 0 && ratingNum < 3.7) {
+      reasons.low_rating = (reasons.low_rating || 0) + 1;
+      continue;
+    }
+
+    const reviewCount = decodeHtml(
+      block.match(/aria-label="([\d,]+)\s+ratings"/i)?.[1]
+      || block.match(/class="a-size-small puis-normal-weight-text[^"]*">\(([\d.,K+]+)\)<\/span>/i)?.[1]
+      || ''
+    );
+
+    const { deal, reason } = buildAmazonDealObject({
+      asin,
+      categoryName,
+      title,
+      dealPrice,
+      mrp,
+      discountPct: badgePct,
+      rating: ratingText,
+      reviewCount,
+      imageUrl: extractHighestSrcsetUrl(block)
+    });
+
+    reasons[reason] = (reasons[reason] || 0) + 1;
+    if (deal) {
+      candidates.push({ deal, ratingNum });
+    }
+  }
+
+  // Prefer strongly rated deals first when multiple organic discounts qualify
+  candidates.sort((a, b) => (b.ratingNum >= 3.8 ? 1 : 0) - (a.ratingNum >= 3.8 ? 1 : 0) || b.deal.discountPct - a.deal.discountPct);
+  return {
+    deal: candidates[0]?.deal || null,
+    totalCards: cardHeaders.length,
+    reasons
+  };
+}
+
+async function fetchAmazonSearchDeal(cat, state, cookieMap, userAgent) {
+  const searchUrl = `https://www.amazon.in/s?i=${encodeURIComponent(cat.dept)}&rh=p_n_pct-off-with-tax%3A2665402031&s=popularity-rank`;
+  try {
+    const res = await fetch(searchUrl, {
+      headers: buildAmazonHeaders(userAgent, cookieMap, 'https://www.amazon.in/'),
+      signal: AbortSignal.timeout(9000)
+    });
+    mergeCookies(res, cookieMap);
+    if (!res.ok) {
+      console.log(`[Amazon.in Search] ${cat.name}: HTTP ${res.status}`);
+      return null;
+    }
+    const html = await res.text();
+    if (isAmazonCaptcha(html)) {
+      console.log(`[Amazon.in Search] ${cat.name}: CAPTCHA`);
+      return null;
+    }
+    const { deal, totalCards, reasons } = parseAmazonSearchDeal(html, cat.name, state.postedIds);
+    if (deal) {
+      console.log(`[Amazon.in Search] ${cat.name}: HTTP ${res.status}, ${totalCards} cards -> matched ${deal.asin} (${deal.discountPct}% OFF)`);
+      return deal;
+    }
+    console.log(`[Amazon.in Search] ${cat.name}: HTTP ${res.status}, ${totalCards} cards -> ${JSON.stringify(reasons)}`);
+  } catch (e) {
+    console.log(`[Amazon.in Search] ${cat.name}: fetch error (${e.message})`);
+  }
+  return null;
+}
+
+async function fetchAmazonProductDetails(asin, categoryName, cookieMap, userAgent, referer) {
   let res;
   try {
     res = await fetch(`https://www.amazon.in/dp/${asin}`, {
-      headers: BROWSER_HEADERS,
+      headers: buildAmazonHeaders(userAgent, cookieMap, referer),
       signal: AbortSignal.timeout(9000)
     });
+    mergeCookies(res, cookieMap);
   } catch (e) {
     return { deal: null, reason: 'timeout_or_net' };
   }
@@ -134,7 +315,6 @@ async function fetchAmazonProductDetails(asin, categoryName) {
 
   const rawTitle = html.match(/id="productTitle"[^>]*>([\s\S]*?)<\/span>/i)?.[1];
   const title = decodeHtml(rawTitle);
-  if (!title || title.length < 6) return { deal: null, reason: 'no_title' };
 
   // Prefer core price block over recommended/related carousel prices
   const coreBlock = html.match(/id="corePriceDisplay_desktop_feature_div"[\s\S]{0,15000}/i)?.[0]
@@ -147,18 +327,6 @@ async function fetchAmazonProductDetails(asin, categoryName) {
     || coreBlock.match(/M\.R\.P\.[\s\S]{0,400}?a-offscreen[^>]*>([^<]+)</i)?.[1];
   const pctStr = coreBlock.match(/savingsPercentage[^>]*>\s*([^<]+)/i)?.[1];
 
-  const dealPrice = parseInrNumber(priceStr);
-  const mrp = parseInrNumber(mrpStr);
-  if (dealPrice <= 0 || mrp <= dealPrice) return { deal: null, reason: 'no_mrp' };
-
-  const parsedPct = parseInt((pctStr || '').replace(/[^\d]/g, ''), 10) || 0;
-  const computedPct = Math.round(((mrp - dealPrice) / mrp) * 100);
-  const discountPct = parsedPct > 0 ? parsedPct : computedPct;
-
-  // Enforce strict deal threshold so only genuine big discounts are posted
-  const minDiscount = dealPrice >= 5000 ? 25 : 40;
-  if (discountPct < minDiscount || discountPct > 95) return { deal: null, reason: 'low_discount' };
-
   const rating = decodeHtml(html.match(/id="acrPopover"[^>]*title="([^"]+)"/i)?.[1] || '');
   const reviewCount = decodeHtml(html.match(/id="acrCustomerReviewText"[^>]*>([^<]+)</i)?.[1] || '');
   const imageUrl = html.match(/"hiRes":"(https:\/\/m\.media-amazon\.com\/images\/I\/[^"]+)"/)?.[1]
@@ -166,64 +334,85 @@ async function fetchAmazonProductDetails(asin, categoryName) {
     || html.match(/id="landingImage"[^>]*src="(https:[^"]+)"/i)?.[1]
     || null;
 
-  return {
-    deal: {
-      id: `amz:${asin}`,
-      source: 'Amazon.in',
-      categoryName,
-      asin,
-      title: title.length > 140 ? `${title.slice(0, 137)}...` : title,
-      dealPrice,
-      mrp,
-      discountPct,
-      savings: mrp - dealPrice,
-      rating: rating ? rating.replace(' out of 5 stars', '★') : '',
-      reviewCount,
-      imageUrl,
-      affiliateUrl: `https://www.amazon.in/dp/${asin}?tag=${AMAZON_ASSOCIATE_TAG}`
-    },
-    reason: 'matched'
-  };
+  return buildAmazonDealObject({
+    asin,
+    categoryName,
+    title,
+    dealPrice: parseInrNumber(priceStr),
+    mrp: parseInrNumber(mrpStr),
+    discountPct: parseInt((pctStr || '').replace(/[^\d]/g, ''), 10) || 0,
+    rating,
+    reviewCount,
+    imageUrl
+  });
+}
+
+async function fetchAmazonBestsellersDeal(cat, state, cookieMap, userAgent, dpBudget) {
+  try {
+    const res = await fetch(cat.url, {
+      headers: buildAmazonHeaders(userAgent, cookieMap, 'https://www.amazon.in/'),
+      signal: AbortSignal.timeout(9000)
+    });
+    mergeCookies(res, cookieMap);
+    if (!res.ok) {
+      console.log(`[Amazon.in Bestsellers] ${cat.name}: HTTP ${res.status}`);
+      return null;
+    }
+
+    const html = await res.text();
+    if (isAmazonCaptcha(html)) {
+      console.log(`[Amazon.in Bestsellers] ${cat.name}: CAPTCHA on bestsellers page`);
+      return null;
+    }
+
+    const asins = [...new Set([...html.matchAll(/\/dp\/([A-Z0-9]{10})/g)].map(m => m[1]))];
+    const candidates = asins.filter(a => !state.postedIds.includes(`amz:${a}`));
+    const reasons = {};
+
+    for (const asin of candidates.slice(0, 6)) {
+      if (dpBudget.remaining <= 0) {
+        reasons.budget_exhausted = (reasons.budget_exhausted || 0) + 1;
+        break;
+      }
+      dpBudget.remaining--;
+      await sleep(450);
+
+      const { deal, reason } = await fetchAmazonProductDetails(asin, cat.name, cookieMap, userAgent, cat.url);
+      reasons[reason] = (reasons[reason] || 0) + 1;
+      if (deal) {
+        console.log(`[Amazon.in Bestsellers] ${cat.name}: HTTP ${res.status}, ${asins.length} ASINs -> matched ${asin} (${deal.discountPct}% OFF)`);
+        return deal;
+      }
+    }
+    console.log(`[Amazon.in Bestsellers] ${cat.name}: HTTP ${res.status}, ${asins.length} ASINs (${candidates.length} new) -> ${JSON.stringify(reasons)}`);
+  } catch (e) {
+    console.log(`[Amazon.in Bestsellers] ${cat.name}: fetch error (${e.message})`);
+  }
+  return null;
 }
 
 async function fetchOneAmazonDeal(state) {
   const totalCats = AMAZON_CATEGORY_URLS.length;
+  const cookieMap = new Map();
+  const dpBudget = { remaining: 14 };
+
   for (let offset = 0; offset < 4; offset++) {
     const idx = (state.categoryIndex + offset) % totalCats;
     const cat = AMAZON_CATEGORY_URLS[idx];
-    try {
-      const res = await fetch(cat.url, {
-        headers: BROWSER_HEADERS,
-        signal: AbortSignal.timeout(9000)
-      });
-      if (!res.ok) {
-        console.log(`[Amazon.in] ${cat.name}: HTTP ${res.status}`);
-        continue;
-      }
+    const userAgent = USER_AGENTS[idx % USER_AGENTS.length];
 
-      const html = await res.text();
-      if (isAmazonCaptcha(html)) {
-        console.log(`[Amazon.in] ${cat.name}: CAPTCHA on bestsellers page`);
-        continue;
-      }
+    // Primary: zero-/dp/ fetch discounted search feed (no individual product CAPTCHAs)
+    const searchDeal = await fetchAmazonSearchDeal(cat, state, cookieMap, userAgent);
+    if (searchDeal) {
+      state.categoryIndex = (idx + 1) % totalCats;
+      return searchDeal;
+    }
 
-      const asins = [...new Set([...html.matchAll(/\/dp\/([A-Z0-9]{10})/g)].map(m => m[1]))];
-      const candidates = asins.filter(a => !state.postedIds.includes(`amz:${a}`));
-      const reasons = {};
-
-      // Inspect up to 6 candidates per category to find a real steep discount
-      for (const asin of candidates.slice(0, 6)) {
-        const { deal, reason } = await fetchAmazonProductDetails(asin, cat.name);
-        reasons[reason] = (reasons[reason] || 0) + 1;
-        if (deal) {
-          console.log(`[Amazon.in] ${cat.name}: HTTP ${res.status}, ${asins.length} ASINs -> matched ${asin} (${deal.discountPct}% OFF)`);
-          state.categoryIndex = (idx + 1) % totalCats;
-          return deal;
-        }
-      }
-      console.log(`[Amazon.in] ${cat.name}: HTTP ${res.status}, ${asins.length} ASINs (${candidates.length} new) -> ${JSON.stringify(reasons)}`);
-    } catch (e) {
-      console.log(`[Amazon.in] ${cat.name}: fetch error (${e.message})`);
+    // Fallback: Bestsellers + cookie-carrying /dp/ASIN inspection
+    const bsDeal = await fetchAmazonBestsellersDeal(cat, state, cookieMap, userAgent, dpBudget);
+    if (bsDeal) {
+      state.categoryIndex = (idx + 1) % totalCats;
+      return bsDeal;
     }
   }
   state.categoryIndex = (state.categoryIndex + 1) % totalCats;
