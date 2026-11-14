@@ -171,7 +171,7 @@ function buildAmazonDealObject({ asin, categoryName, title, dealPrice, mrp, disc
       discountPct: pct,
       savings: mrp - dealPrice,
       rating: rating ? rating.replace(' out of 5 stars', '★') : '',
-      reviewCount: reviewCount || '',
+      reviewCount: (reviewCount || '').replace(/^\((.*)\)$/, '$1').trim(),
       imageUrl: imageUrl || null,
       affiliateUrl: `https://www.amazon.in/dp/${asin}?tag=${AMAZON_ASSOCIATE_TAG}`
     },
