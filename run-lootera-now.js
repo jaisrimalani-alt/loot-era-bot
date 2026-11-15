@@ -55,28 +55,33 @@ const USER_AGENTS = [
   'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36'
 ];
 
+const { upsertDealToFeed, buildSite } = require('./build-site');
+const { crossPostDeal } = require('./cross-post');
+
 function loadState() {
   try {
     if (fs.existsSync(STATE_FILE)) {
       const parsed = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
       if (Array.isArray(parsed)) {
-        return { postedIds: parsed, categoryIndex: 0, recentCuelinksBrands: [] };
+        return { postedIds: parsed, categoryIndex: 0, recentCuelinksBrands: [], postedSocialIds: [] };
       }
       return {
         postedIds: Array.isArray(parsed.postedIds) ? parsed.postedIds : [],
         categoryIndex: Number.isInteger(parsed.categoryIndex) ? parsed.categoryIndex : 0,
-        recentCuelinksBrands: Array.isArray(parsed.recentCuelinksBrands) ? parsed.recentCuelinksBrands : []
+        recentCuelinksBrands: Array.isArray(parsed.recentCuelinksBrands) ? parsed.recentCuelinksBrands : [],
+        postedSocialIds: Array.isArray(parsed.postedSocialIds) ? parsed.postedSocialIds : []
       };
     }
   } catch (e) {}
-  return { postedIds: [], categoryIndex: 0, recentCuelinksBrands: [] };
+  return { postedIds: [], categoryIndex: 0, recentCuelinksBrands: [], postedSocialIds: [] };
 }
 
 function saveState(state) {
   const payload = {
     postedIds: state.postedIds.slice(-600),
     categoryIndex: state.categoryIndex,
-    recentCuelinksBrands: (state.recentCuelinksBrands || []).slice(-6)
+    recentCuelinksBrands: (state.recentCuelinksBrands || []).slice(-6),
+    postedSocialIds: (state.postedSocialIds || []).slice(-300)
   };
   fs.writeFileSync(STATE_FILE, JSON.stringify(payload, null, 2), 'utf8');
 }
@@ -618,7 +623,35 @@ async function postToTelegram(captionOrText, imageUrl = null, replyMarkup = null
   return json.result;
 }
 
+async function safePostGrowthHooks(dealRecord, state) {
+  try {
+    upsertDealToFeed(dealRecord);
+  } catch (err) {
+    console.warn(`⚠️ Feed update skipped: ${err.message}`);
+  }
+  try {
+    const socialRes = await crossPostDeal(dealRecord, state);
+    if (!socialRes.skipped) {
+      if (socialRes.posted.length) {
+        console.log(`📣 Cross-posted to: ${socialRes.posted.map(p => p.platform).join(', ')}`);
+      }
+      if (socialRes.errors.length) {
+        console.warn(`⚠️ Social cross-post warning: ${socialRes.errors.join(' | ')}`);
+      }
+      saveState(state);
+    }
+  } catch (err) {
+    console.warn(`⚠️ Social cross-post skipped: ${err.message}`);
+  }
+}
+
 async function runOnce() {
+  if (process.argv.includes('--site-only')) {
+    const siteRes = buildSite();
+    console.log(`🌐 Site rebuilt (--site-only): ${siteRes.dealCount} deals -> ${siteRes.siteDir}`);
+    return;
+  }
+
   console.log(`[${new Date().toLocaleTimeString()}] Scanning verified Amazon.in & Cuelinks Indian deals...`);
   const state = loadState();
   let postedCount = 0;
@@ -629,11 +662,13 @@ async function runOnce() {
     const caption = buildAmazonMessage(amazonDeal);
     const markup = buildDealReplyMarkup(`🛒 Grab Deal (${amazonDeal.discountPct}% OFF)`, amazonDeal.affiliateUrl);
     const tgResult = await postToTelegram(caption, amazonDeal.imageUrl, markup);
+    const postedAt = new Date().toISOString();
     state.postedIds.push(amazonDeal.id);
     saveState(state);
     postedCount++;
     console.log(`✅ Posted [Amazon.in ${amazonDeal.discountPct}% OFF | msg #${tgResult.message_id}]: ${amazonDeal.title}`);
     console.log(`   Price: ${formatInr(amazonDeal.dealPrice)} (MRP ${formatInr(amazonDeal.mrp)}) -> ${amazonDeal.affiliateUrl}`);
+    await safePostGrowthHooks({ ...amazonDeal, type: 'amazon', source: 'Amazon.in', postedAt }, state);
   }
 
   // 2. Post 1 verified Indian Cuelinks brand offer (open/approved + social-allowed + India-only)
@@ -642,17 +677,26 @@ async function runOnce() {
     const text = buildCuelinksMessage(cuelinksOffer);
     const markup = buildDealReplyMarkup(`🎁 Claim Offer on ${cuelinksOffer.source}`, cuelinksOffer.affiliateUrl);
     const tgResult = await postToTelegram(text, null, markup);
+    const postedAt = new Date().toISOString();
     state.postedIds.push(cuelinksOffer.id);
     state.recentCuelinksBrands = [...(state.recentCuelinksBrands || []), cuelinksOffer.source];
     saveState(state);
     postedCount++;
     console.log(`✅ Posted [Cuelinks - ${cuelinksOffer.source} | msg #${tgResult.message_id}]: ${cuelinksOffer.title}`);
     console.log(`   Affiliate URL: ${cuelinksOffer.affiliateUrl}`);
+    await safePostGrowthHooks({ ...cuelinksOffer, type: 'cuelinks', categoryName: 'Brand Offer', postedAt }, state);
   }
 
   if (postedCount === 0) {
     saveState(state);
     console.log('No new qualifying deals found in this cycle.');
+  }
+
+  try {
+    const siteRes = buildSite();
+    console.log(`🌐 Built static SEO site & RSS feed (${siteRes.dealCount} deals) -> ${siteRes.siteDir}`);
+  } catch (err) {
+    console.warn(`⚠️ Static site build skipped: ${err.message}`);
   }
 }
 
