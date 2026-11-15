@@ -449,8 +449,9 @@ async function fetchOneCuelinksDeal(state) {
     const offers = offersJson.data || [];
     const campaignCache = new Map();
 
-    // Filter out SaaS/USD/generic non-retail offers before checking campaign permissions
-    const rejectRegex = /\b(usd|\$|annual plan|transcripts|saas|hosting|domain|vpn|b2b|doba|skillshare|veed|coursera|capcut)\b|free shipping/i;
+    // Filter out USD/foreign-currency, overseas (- US/- UK) & SaaS offers before checking campaign permissions
+    const foreignCurrencyRegex = /(\$\s*\d|\d\s*\$|\b(?:usd|us\s*dollars?|eur|euro|euros|gbp|cad|aud|sgd|aed|bfcm)\b|[€£¥]|\s+-\s+(?:us|usa|uk|eu|ca|au)\b)/i;
+    const rejectRegex = /\b(annual plan|transcripts|saas|hosting|domain|vpn|b2b|doba|skillshare|veed|coursera|capcut)\b|free shipping/i;
     const retailSignalRegex = /\b(off|flat|save|rs\.?|₹|code|sale|discount|deal|cashback|free\s+(?:mini|gift))\b/i;
     const recentBrandSet = new Set((state.recentCuelinksBrands || []).map(b => String(b).toLowerCase()));
     let fallbackOffer = null;
@@ -460,8 +461,9 @@ async function fetchOneCuelinksDeal(state) {
       if (state.postedIds.includes(offerKey)) continue;
 
       const title = decodeHtml(offer.title);
-      const desc = decodeHtml(offer.description);
-      if (!title || rejectRegex.test(`${title} ${desc} ${offer.campaign_name}`)) continue;
+      const desc = decodeHtml(offer.description).replace(/([.!?])([A-Za-z])/g, '$1 $2');
+      const offerText = `${title} ${desc} ${offer.campaign_name || ''} ${offer.coupon_code || ''}`;
+      if (!title || foreignCurrencyRegex.test(offerText) || rejectRegex.test(offerText)) continue;
       if (!retailSignalRegex.test(`${title} ${offer.percent_off || ''}`) && !offer.coupon_code) continue;
 
       // Verify campaign is active, India-focused, open/approved, and Telegram-friendly
@@ -487,7 +489,7 @@ async function fetchOneCuelinksDeal(state) {
       if (!camp) continue;
       const isAllowedStatus = camp.access_status === 'open' || camp.access_status === 'approved';
       const countries = camp.countries || [];
-      const isIndianBrand = countries.some(c => c.iso === 'IN') && countries.length <= 15;
+      const isIndianBrand = countries.some(c => c.iso === 'IN') && countries.length <= 6;
       if (!isAllowedStatus || !isIndianBrand || !camp.social_media_publishers_allowed) {
         continue;
       }
