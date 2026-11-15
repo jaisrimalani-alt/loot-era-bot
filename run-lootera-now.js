@@ -60,21 +60,23 @@ function loadState() {
     if (fs.existsSync(STATE_FILE)) {
       const parsed = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
       if (Array.isArray(parsed)) {
-        return { postedIds: parsed, categoryIndex: 0 };
+        return { postedIds: parsed, categoryIndex: 0, recentCuelinksBrands: [] };
       }
       return {
         postedIds: Array.isArray(parsed.postedIds) ? parsed.postedIds : [],
-        categoryIndex: Number.isInteger(parsed.categoryIndex) ? parsed.categoryIndex : 0
+        categoryIndex: Number.isInteger(parsed.categoryIndex) ? parsed.categoryIndex : 0,
+        recentCuelinksBrands: Array.isArray(parsed.recentCuelinksBrands) ? parsed.recentCuelinksBrands : []
       };
     }
   } catch (e) {}
-  return { postedIds: [], categoryIndex: 0 };
+  return { postedIds: [], categoryIndex: 0, recentCuelinksBrands: [] };
 }
 
 function saveState(state) {
   const payload = {
     postedIds: state.postedIds.slice(-600),
-    categoryIndex: state.categoryIndex
+    categoryIndex: state.categoryIndex,
+    recentCuelinksBrands: (state.recentCuelinksBrands || []).slice(-6)
   };
   fs.writeFileSync(STATE_FILE, JSON.stringify(payload, null, 2), 'utf8');
 }
@@ -445,6 +447,8 @@ async function fetchOneCuelinksDeal(state) {
     // Filter out SaaS/USD/generic non-retail offers before checking campaign permissions
     const rejectRegex = /\b(usd|\$|annual plan|transcripts|saas|hosting|domain|vpn|b2b|doba|skillshare|veed|coursera|capcut)\b|free shipping/i;
     const retailSignalRegex = /\b(off|flat|save|rs\.?|₹|code|sale|discount|deal|cashback|free\s+(?:mini|gift))\b/i;
+    const recentBrandSet = new Set((state.recentCuelinksBrands || []).map(b => String(b).toLowerCase()));
+    let fallbackOffer = null;
 
     for (const offer of offers) {
       const offerKey = `cue:${offer.id}`;
@@ -483,8 +487,7 @@ async function fetchOneCuelinksDeal(state) {
         continue;
       }
 
-      console.log(`[Cuelinks] Scanned ${offers.length} offers -> matched ${camp.name} (offer #${offer.id})`);
-      return {
+      const candidate = {
         id: offerKey,
         source: camp.name,
         title,
@@ -494,6 +497,17 @@ async function fetchOneCuelinksDeal(state) {
         endDate: offer.end_date || null,
         affiliateUrl: offer.tracking_url
       };
+
+      if (!recentBrandSet.has(camp.name.toLowerCase())) {
+        console.log(`[Cuelinks] Scanned ${offers.length} offers -> matched fresh brand ${camp.name} (offer #${offer.id})`);
+        return candidate;
+      }
+      if (!fallbackOffer) fallbackOffer = candidate;
+    }
+
+    if (fallbackOffer) {
+      console.log(`[Cuelinks] Scanned ${offers.length} offers -> fallback brand ${fallbackOffer.source} (${fallbackOffer.id})`);
+      return fallbackOffer;
     }
     console.log(`[Cuelinks] Scanned ${offers.length} offers -> 0 new eligible Indian offers`);
   } catch (e) {
@@ -548,18 +562,34 @@ function buildCuelinksMessage(offer) {
   ].filter(Boolean).join('\n');
 }
 
-async function postToTelegram(captionOrText, imageUrl = null) {
+function buildDealReplyMarkup(ctaLabel, dealUrl) {
+  const shareUrl = 'https://t.me/share/url?url='
+    + encodeURIComponent('https://t.me/loot_era_deals')
+    + '&text='
+    + encodeURIComponent('Verified Amazon India & Indian brand loot deals (up to 90% OFF) posted every 15 mins!');
+  return {
+    inline_keyboard: [
+      [{ text: ctaLabel, url: dealUrl }],
+      [{ text: '⚡ Share @loot_era_deals with Friends', url: shareUrl }]
+    ]
+  };
+}
+
+async function postToTelegram(captionOrText, imageUrl = null, replyMarkup = null) {
   if (imageUrl) {
     try {
+      const photoPayload = {
+        chat_id: TELEGRAM_CHANNEL,
+        photo: imageUrl,
+        caption: captionOrText,
+        parse_mode: 'HTML'
+      };
+      if (replyMarkup) photoPayload.reply_markup = replyMarkup;
+
       const res = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendPhoto`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          chat_id: TELEGRAM_CHANNEL,
-          photo: imageUrl,
-          caption: captionOrText,
-          parse_mode: 'HTML'
-        })
+        body: JSON.stringify(photoPayload)
       });
       const json = await res.json();
       if (json.ok) return json.result;
@@ -568,15 +598,18 @@ async function postToTelegram(captionOrText, imageUrl = null) {
     }
   }
 
+  const msgPayload = {
+    chat_id: TELEGRAM_CHANNEL,
+    text: captionOrText,
+    parse_mode: 'HTML',
+    disable_web_page_preview: false
+  };
+  if (replyMarkup) msgPayload.reply_markup = replyMarkup;
+
   const res = await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      chat_id: TELEGRAM_CHANNEL,
-      text: captionOrText,
-      parse_mode: 'HTML',
-      disable_web_page_preview: false
-    })
+    body: JSON.stringify(msgPayload)
   });
   const json = await res.json();
   if (!json.ok) {
@@ -594,7 +627,8 @@ async function runOnce() {
   const amazonDeal = await fetchOneAmazonDeal(state);
   if (amazonDeal && postedCount < MAX_DEALS_PER_RUN) {
     const caption = buildAmazonMessage(amazonDeal);
-    const tgResult = await postToTelegram(caption, amazonDeal.imageUrl);
+    const markup = buildDealReplyMarkup(`🛒 Grab Deal (${amazonDeal.discountPct}% OFF)`, amazonDeal.affiliateUrl);
+    const tgResult = await postToTelegram(caption, amazonDeal.imageUrl, markup);
     state.postedIds.push(amazonDeal.id);
     saveState(state);
     postedCount++;
@@ -606,8 +640,10 @@ async function runOnce() {
   const cuelinksOffer = await fetchOneCuelinksDeal(state);
   if (cuelinksOffer && postedCount < MAX_DEALS_PER_RUN) {
     const text = buildCuelinksMessage(cuelinksOffer);
-    const tgResult = await postToTelegram(text, null);
+    const markup = buildDealReplyMarkup(`🎁 Claim Offer on ${cuelinksOffer.source}`, cuelinksOffer.affiliateUrl);
+    const tgResult = await postToTelegram(text, null, markup);
     state.postedIds.push(cuelinksOffer.id);
+    state.recentCuelinksBrands = [...(state.recentCuelinksBrands || []), cuelinksOffer.source];
     saveState(state);
     postedCount++;
     console.log(`✅ Posted [Cuelinks - ${cuelinksOffer.source} | msg #${tgResult.message_id}]: ${cuelinksOffer.title}`);
