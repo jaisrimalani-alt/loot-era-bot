@@ -32,15 +32,46 @@ jobs:
           TELEGRAM_CHANNEL: '@loot_era_deals'
           CUELINKS_CID: '335927'
           CUELINKS_API_KEY: ${{ secrets.CUELINKS_API_KEY }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL || 'https://jaisrimalani-alt.github.io/loot-era-deals' }}
+          BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: node run-lootera-now.js
 
-      - name: Save Posted Deal Memory (Prevent Duplicates)
+      - name: Save Posted Deal & Feed Memory (Prevent Duplicates)
         run: |
           git config user.name "loot-era-bot"
           git config user.email "bot@users.noreply.github.com"
           git add .lootera-posted-deals.json
+          if [ -f .lootera-deals-feed.json ]; then
+            git add .lootera-deals-feed.json
+          fi
           if ! git diff --staged --quiet; then
             git commit -m "chore: update posted deals history [skip ci]"
             git pull --rebase --autostash origin HEAD
             git push
+          fi
+
+      - name: Publish Static SEO Site & RSS Feed to Public Pages Repo
+        if: ${{ secrets.SITE_DEPLOY_TOKEN != '' }}
+        env:
+          SITE_DEPLOY_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
+          SITE_REPO: ${{ vars.SITE_REPO || 'jaisrimalani-alt/loot-era-deals' }}
+        run: |
+          if [ ! -f site/index.html ]; then
+            node build-site.js
+          fi
+          rm -rf /tmp/loot-era-site-repo
+          git clone "https://x-access-token:${SITE_DEPLOY_TOKEN}@github.com/${SITE_REPO}.git" /tmp/loot-era-site-repo
+          cd /tmp/loot-era-site-repo
+          git config user.name "loot-era-bot"
+          git config user.email "bot@users.noreply.github.com"
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          cp -R "${GITHUB_WORKSPACE}/site/." .
+          git add -A
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update live deals site & rss [skip ci]"
+            git push origin HEAD:main
           fi
