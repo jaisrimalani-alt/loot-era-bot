@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F7HCGKR3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "ORTHO JOY Doctor Orthopedic Soft Slippers For Ladies Daily Use/mcr chappals for women/ortho slippers women",
+    "description": "",
+    "dealPrice": 416,
+    "mrp": 999,
+    "savings": 583,
+    "discountPct": 58,
+    "rating": null,
+    "reviewCount": "6,583",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61D0pn6EzNL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F7HCGKR3?tag=looteradea0b5-21",
+    "postedAt": "2026-11-16T23:21:56.474Z"
+  },
+  {
     "id": "amz:B0C65RV6WH",
     "type": "amazon",
     "source": "Amazon.in",
