@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FN7ZQ16J",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics 2.5\" SSD/HDD Enclosure, Max. 4TB Storage, Upto 5Gbps Transfer Speed, Tool-Free Slide Design, USB to Micro B Connector, Windows,...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 1299,
+    "savings": 1000,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "2,204",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61yYxfezonL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FN7ZQ16J?tag=looteradea0b5-21",
+    "postedAt": "2026-11-16T17:36:52.282Z"
+  },
+  {
     "id": "amz:B0GDTRYXYF",
     "type": "amazon",
     "source": "Amazon.in",
