@@ -282,6 +282,7 @@ function renderCardHtml(deal) {
 function buildIndexHtml(deals, baseUrl, channelUrl, updatedIso) {
   const bestDiscount = deals.reduce((max, d) => Math.max(max, Number(d.discountPct) || 0), 0);
   const logoUrl = `${baseUrl}/logo.jpg`;
+  const gscVerification = String(process.env.GSC_SITE_VERIFICATION || 'TCyhPs6LyEGt_MNRZGUr1jXXjcToarafrsC6hjjUe2s').trim();
   const cardsHtml = deals.length
     ? deals.map(renderCardHtml).join('\n')
     : '<p class="empty-msg">Live deals are updating shortly — join <a href="https://t.me/loot_era_deals">@loot_era_deals</a> for instant drops.</p>';
@@ -305,6 +306,7 @@ function buildIndexHtml(deals, baseUrl, channelUrl, updatedIso) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  ${gscVerification ? `<meta name="google-site-verification" content="${escapeHtml(gscVerification)}" />` : ''}
   <title>Loot-era Deals — Verified Indian Amazon.in Price Drops &amp; Brand Offers</title>
   <meta name="description" content="Live 24x7 Indian loot deals tracker: up to ${bestDiscount || 90}% OFF on Amazon.in bestsellers, electronics price drops &amp; D2C brand coupons. Join @loot_era_deals on Telegram." />
   <link rel="canonical" href="${escapeHtml(baseUrl)}/" />
