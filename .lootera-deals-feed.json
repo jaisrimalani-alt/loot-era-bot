@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C4Q178LG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "5 FT Steel Wool Fine Wire Roll Pad for Glass Furniture Tray Metal Precision Hardware Cloth, Gap Blocker, Keep Mice Away from Holes/Siding...",
+    "description": "",
+    "dealPrice": 188,
+    "mrp": 1299,
+    "savings": 1111,
+    "discountPct": 86,
+    "rating": null,
+    "reviewCount": "32",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81qxs80EFZL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C4Q178LG?tag=looteradea0b5-21",
+    "postedAt": "2026-11-16T13:06:49.847Z"
+  },
+  {
     "id": "amz:B0BTPKF5B1",
     "type": "amazon",
     "source": "Amazon.in",
