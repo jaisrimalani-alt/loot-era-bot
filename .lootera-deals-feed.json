@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DR5T2DVP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "3 Pieces Kids Unicorn Watch Rabbit Watch Unicorn Bracelet Waterproof Toddler Analog Watch Light Watch Unicorn Christmas Valentine Day Gif...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 1999,
+    "savings": 1600,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "747",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51PG0juxrEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DR5T2DVP?tag=looteradea0b5-21",
+    "postedAt": "2026-11-16T18:21:50.199Z"
+  },
+  {
     "id": "amz:B0G2H8SGPR",
     "type": "amazon",
     "source": "Amazon.in",
