@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GWPZ5TSL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "AGARO Dual Channel TENS and EMS Unit TM2421, 24 Modes, 20 Intensity Levels, Rechargeable, Full Body Muscle Relaxation Device, 10 Gel Pads...",
+    "description": "",
+    "dealPrice": 1599,
+    "mrp": 4999,
+    "savings": 3400,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "3,480",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71MuxW2JiwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GWPZ5TSL?tag=looteradea0b5-21",
+    "postedAt": "2026-11-16T11:21:48.606Z"
+  },
+  {
     "id": "amz:B0H4MB7J19",
     "type": "amazon",
     "source": "Amazon.in",
