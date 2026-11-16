@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BTPKF5B1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Shoe Wipes (80 + 80 Wipes) Sneaker Wipes Instant Sneaker Cleaner Shoe Cleaning Wipes Sneaker Wipes for Shoes Quick Remove Dirt Stain Shoe...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "1,576",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71nVS0gocwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BTPKF5B1?tag=looteradea0b5-21",
+    "postedAt": "2026-11-16T12:51:51.767Z"
+  },
+  {
     "id": "amz:B07MDGSP8F",
     "type": "amazon",
     "source": "Amazon.in",
