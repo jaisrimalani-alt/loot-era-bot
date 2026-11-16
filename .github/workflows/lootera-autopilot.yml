@@ -55,11 +55,14 @@ jobs:
           fi
 
       - name: Publish Static SEO Site & RSS Feed to Public Pages Repo
-        if: ${{ secrets.SITE_DEPLOY_TOKEN != '' }}
         env:
           SITE_DEPLOY_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
           SITE_REPO: ${{ vars.SITE_REPO || 'jaisrimalani-alt/loot-era-deals' }}
         run: |
+          if [ -z "${SITE_DEPLOY_TOKEN}" ]; then
+            echo "SITE_DEPLOY_TOKEN not set, skipping site deployment"
+            exit 0
+          fi
           if [ ! -f site/index.html ]; then
             node build-site.js
           fi
