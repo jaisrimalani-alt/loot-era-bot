@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08NT854TM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Ceptics India Australia, India to China, Australia, New Zealand & More - Type I - CE Certified - Rohs Compliant - White Adapter - 2 Pack ...",
+    "description": "",
+    "dealPrice": 439,
+    "mrp": 999,
+    "savings": 560,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "10,130",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51n07j1rqdL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08NT854TM?tag=looteradea0b5-21",
+    "postedAt": "2026-11-17T06:06:48.301Z"
+  },
+  {
     "id": "amz:B0H2F8Q17H",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71MuxW2JiwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GWPZ5TSL?tag=looteradea0b5-21",
     "postedAt": "2026-11-16T11:21:48.606Z"
-  },
-  {
-    "id": "amz:B0H4MB7J19",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Wall Mounted Soap Holder Box with Lid and Pull-Out Drain Tray, Adhesive Wall Installation Soap Case with Hook, Bathroom Bar Soap Storage ...",
-    "description": "",
-    "dealPrice": 169,
-    "mrp": 599,
-    "savings": 430,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "222",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51bIyLGKNEL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4MB7J19?tag=looteradea0b5-21",
-    "postedAt": "2026-11-16T11:06:53.297Z"
   }
 ]
