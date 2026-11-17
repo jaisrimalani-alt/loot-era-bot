@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09DPZFXMQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Premium Series Analog-Digital Wrist Watches for Men CT_IGP",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 3999,
+    "savings": 3000,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "1,434",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71RlAIwzj5L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09DPZFXMQ?tag=looteradea0b5-21",
+    "postedAt": "2026-11-17T02:36:56.943Z"
+  },
+  {
     "id": "amz:B0GN7Y3CB1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1445,18 +1464,5 @@
     "imageUrl": "https://cdn4.telesco.pe/file/JFb4TIie42xRCwl9qAMpOtCBJP9bewyDlWyksOJEbryqezy14KWbXc0xY8X9EJBFuDFJVoRKrM-JYouqVzlEdce4pTUSOaRHKLBYU6jUwZAYNxHwHIU5jVIYlvpvycYAVw608xF7SPqY6he8Ba4hCMencLcAd4hLNo7gfbrOjYLmf2orF6mPXDkVcg4DWpxlGiWy701dru0woo8AZN-tSPTDT_krKe86CGmvn5eBTBmgbavBp3l9SQdn9i8HWXuKmAwvo9t_Gl5gjTJ8Pegnci4V_i3_hX3p_7BdCyJY8aGu5jpsv-zGfse9pMWSUH2qoO_tlZQCp4QHVb7XuHNEYA.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DSKMV3ZC?tag=looteradea0b5-21",
     "postedAt": "2026-11-14T23:02:48+00:00"
-  },
-  {
-    "id": "seed-cue:19",
-    "type": "cuelinks",
-    "source": "Plush",
-    "categoryName": "Brand Offer",
-    "title": "Flat 16% OFF on Plush Underarm Sweat Pads Today!",
-    "description": "Just Rs. 249 for a worry-free experience! Featuring triple layer protection for unbeatable comfort. Keep your confidence high, even on heavy days. Don’t wait, shop now.",
-    "couponCode": "",
-    "validTill": "2027-05-31",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.plushforher.com%2Fproducts%2Funderarm-sweat-pads-20-pcs",
-    "postedAt": "2026-11-14T21:37:35+00:00"
   }
 ]
