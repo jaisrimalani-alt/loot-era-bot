@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FN89KT94",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "TheGiftKart for iPhone 17 Case | Clear Hard Back Cover | Hybrid Shockproof Transparent Back Cover Case with Camera & Screen Protection (P...",
+    "description": "",
+    "dealPrice": 284,
+    "mrp": 999,
+    "savings": 715,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "8,943",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51vTuExAndL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FN89KT94?tag=looteradea0b5-21",
+    "postedAt": "2026-11-17T01:37:05.092Z"
+  },
+  {
     "id": "amz:B0CK2DD4RN",
     "type": "amazon",
     "source": "Amazon.in",
