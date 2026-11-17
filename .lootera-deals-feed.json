@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GFLNQHGK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Premium Stainless Steel Gua Sha,Metal Gua Sha Facial Tool. Firm Face Muscles, Reduce Puffiness, Facial Tension, Helps Lymphatic Drainage....",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 299,
+    "savings": 150,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "684",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51mYk6bW-JL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GFLNQHGK?tag=looteradea0b5-21",
+    "postedAt": "2026-11-17T07:06:46.904Z"
+  },
+  {
     "id": "amz:B01DGVKBC6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71qbRKvVhWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HKY1SS74?tag=looteradea0b5-21",
     "postedAt": "2026-11-16T12:06:49.953Z"
-  },
-  {
-    "id": "amz:B07XCM6T4N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "STRIFF Adjustable Laptop Tabletop Stand Patented Riser Ventilated Portable Foldable Compatible with MacBook Notebook Tablet Tray Desk Tab...",
-    "description": "",
-    "dealPrice": 240,
-    "mrp": 1499,
-    "savings": 1259,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "55,620",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Zf9uUp+GL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07XCM6T4N?tag=looteradea0b5-21",
-    "postedAt": "2026-11-16T11:51:51.609Z"
   }
 ]
