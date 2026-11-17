@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D6MV32Y8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Faux Leather Watch Box Organizer,Watchcase Box For Unisex,Storage Tray,Wristwatch Collection Holder 12 Slots,Sleek & Durable Display Case...",
+    "description": "",
+    "dealPrice": 725,
+    "mrp": 2499,
+    "savings": 1774,
+    "discountPct": 71,
+    "rating": null,
+    "reviewCount": "1,683",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/816BMgd4pAL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D6MV32Y8?tag=looteradea0b5-21",
+    "postedAt": "2026-11-17T09:21:46.539Z"
+  },
+  {
     "id": "amz:B0FLDTJQJ8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uvM-Uix+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C2D7QMKV?tag=looteradea0b5-21",
     "postedAt": "2026-11-16T14:36:47.014Z"
-  },
-  {
-    "id": "amz:B0HJ1RFP76",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Aqueria Saver Pack Serum Infused Brightening Body Wash 875ml | Removes Body Acne, Tan & Uneven Skin Tone | With Salicylic Acid, Lactic Ac...",
-    "description": "",
-    "dealPrice": 246,
-    "mrp": 1499,
-    "savings": 1253,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "73",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51+x0a5bvlL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HJ1RFP76?tag=looteradea0b5-21",
-    "postedAt": "2026-11-16T14:21:48.879Z"
   }
 ]
