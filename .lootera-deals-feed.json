@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GWW7V4KG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "SANDISK 128GB Ultra Go microSD Card UHS-I, Up to 190MB/s, Full HD Video, Memory Card for Android Smartphones, Tablets, 10-Year Warranty",
+    "description": "",
+    "dealPrice": 2270,
+    "mrp": 6000,
+    "savings": 3730,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "412",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71hf50mnZfL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GWW7V4KG?tag=looteradea0b5-21",
+    "postedAt": "2026-11-17T01:51:51.299Z"
+  },
+  {
     "id": "amz:B0FN89KT94",
     "type": "amazon",
     "source": "Amazon.in",
