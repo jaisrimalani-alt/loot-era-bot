@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GYPTK3D9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Foot Alignment Socks women 5 Finger Toe Separator for Men & Women (Free Size | Black) Plantar Fasciitis Leg Foot Pain Relief Bunion Corre...",
+    "description": "",
+    "dealPrice": 249,
+    "mrp": 499,
+    "savings": 250,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "753",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51--0vhVZWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GYPTK3D9?tag=looteradea0b5-21",
+    "postedAt": "2026-11-18T08:52:14.289Z"
+  },
+  {
     "id": "amz:B0FPQSN47V",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/813+q4XvYhL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HBBN6LHR?tag=looteradea0b5-21",
     "postedAt": "2026-11-17T15:36:59.816Z"
-  },
-  {
-    "id": "amz:B0DB86NTG3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Reginald Men Apollo - Hydrating Face & Beard Wash | Deep Clean, Acne & Tan Control with 8 Actives Face Wash (100 g)-For oily, combination...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 699,
-    "savings": 300,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "401",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61lDLKhTaZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DB86NTG3?tag=looteradea0b5-21",
-    "postedAt": "2026-11-17T15:22:05.277Z"
   }
 ]
