@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:132624",
+    "type": "cuelinks",
+    "source": "Boat",
+    "categoryName": "Brand Offer",
+    "title": "Unbeatable Offer: Grab 50% Off on All Boat Items Today!",
+    "description": "Exclusive limited-time sale—act fast! Shop Boat’s collection of earbuds, speakers, and more. Enter the promo code at checkout to save. Transform your audio lifestyle now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "DROP50",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fcollections%2Fhalf-price-steals",
+    "postedAt": "2026-11-18T14:22:37.569Z"
+  },
+  {
     "id": "cue:132626",
     "type": "cuelinks",
     "source": "Bella Vita",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71m1FTKIjhL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G25S6HTH?tag=looteradea0b5-21",
     "postedAt": "2026-11-17T21:36:54.544Z"
-  },
-  {
-    "id": "amz:B0FTQ5Q7BZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "One94Store 5 Meter Smart LED Strip Light with App & Remote Control, Music Sync RGB Lights, 16 Million Colors, Flexible SMD Rope Light for...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 999,
-    "savings": 400,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "1,514",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Yopyki0VL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FTQ5Q7BZ?tag=looteradea0b5-21",
-    "postedAt": "2026-11-17T21:22:01.662Z"
   }
 ]
