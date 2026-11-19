@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BVYZ7K6K",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Liberty Boys School Uniform Shoe",
+    "description": "",
+    "dealPrice": 509,
+    "mrp": 1299,
+    "savings": 790,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "2,747",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Cab5jGLXL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BVYZ7K6K?tag=looteradea0b5-21",
+    "postedAt": "2026-11-19T08:07:20.829Z"
+  },
+  {
     "id": "amz:B0B6Y3FNV7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61UQTwbpnsL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CN3B5GQJ?tag=looteradea0b5-21",
     "postedAt": "2026-11-18T10:36:49.356Z"
-  },
-  {
-    "id": "amz:B0GFN87SXK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "PHILIPS 5W VION White LED Desk Light | 3-in-1 Study & Table Lamp | EyeComfort Technology | Adjustable Design | Energy Efficient LED Lamp ...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 1018,
-    "savings": 419,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "418",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51343DtSvAL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GFN87SXK?tag=looteradea0b5-21",
-    "postedAt": "2026-11-18T10:21:50.945Z"
   }
 ]
