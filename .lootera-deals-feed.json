@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FSSPZH8K",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "New Hair Color Comb Stick, Waterproof and Sweat-Proof Instant Hair Dye Stick Grey Hair Coverage for Men & Women, Easy Application (BLACK",
+    "description": "",
+    "dealPrice": 129,
+    "mrp": 299,
+    "savings": 170,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "1,526",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/7125Z1FC1AL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FSSPZH8K?tag=looteradea0b5-21",
+    "postedAt": "2026-11-19T00:52:01.382Z"
+  },
+  {
     "id": "amz:B08MC2RWRS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2Fsearchresult%3Fsale%3D4%26brandid%3D208%26searchstring%3Dbrand%40%40%40%401%400%26rating%3D%26sort%3DBestSeller%26c%3DPGN45%26ban_name_r%3DPigeon_Nov%26hpos_r%3D11%26tmp_name_r%3Dtid34%26ban_seg_id_r%3DNA%26param11%3Dhomepage%26ref2%3Dtid34_Pigeon_Nov_combo0_ncl_seq11_d__PGN45",
     "postedAt": "2026-11-18T06:22:04.774Z"
-  },
-  {
-    "id": "amz:B0FMR16CSW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt Type A to C 65W Fast Charging Cable with 480 Mbps Data Transfer, Tangle-Free Cable in Premium Nylon Braided Design & Durable Alumini...",
-    "description": "",
-    "dealPrice": 219,
-    "mrp": 799,
-    "savings": 580,
-    "discountPct": 73,
-    "rating": null,
-    "reviewCount": "28,382",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61npnRlzG-L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FMR16CSW?tag=looteradea0b5-21",
-    "postedAt": "2026-11-18T06:21:51.594Z"
   }
 ]
