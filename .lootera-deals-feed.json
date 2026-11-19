@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GHMNPT4Y",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "THR3E STROKES Essentials Cat Eye Magnetic for Nails Double-Head Nail Magnet Sturdy Cat Eye Magnet for Nails with Round Magnetic Bead Mult...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 1999,
+    "savings": 1800,
+    "discountPct": 90,
+    "rating": null,
+    "reviewCount": "126",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61yAigpY34L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GHMNPT4Y?tag=looteradea0b5-21",
+    "postedAt": "2026-11-19T19:52:30.458Z"
+  },
+  {
     "id": "amz:B0FTRGFH4F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81qrqvi4c5L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H26N88Z6?tag=looteradea0b5-21",
     "postedAt": "2026-11-18T15:22:01.735Z"
-  },
-  {
-    "id": "cue:132622",
-    "type": "cuelinks",
-    "source": "Boat",
-    "categoryName": "Brand Offer",
-    "title": "Special Rs. 1000 Discount on Boat Speakers, Headphones & Trimmers Awaits!",
-    "description": "No minimum spending needed to enjoy this exclusive discount. Available on select Boat Speakers, Headphones, and Trimmers. Just enter the coupon code and save Rs. 1000! Shop quickly before it’s gone!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "GRAB1000",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fcollections%2Fget-extra-1000-off",
-    "postedAt": "2026-11-18T15:07:14.210Z"
   }
 ]
