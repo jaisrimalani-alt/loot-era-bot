@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FF4XBM5N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ZEBRONICS Wireless Mouse, 2.4GHz, 3200 DPI, 3 Buttons, Comfortable & Ergonomic, USB Nano Receiver, Power-Saving Mode, Works on Most Surfa...",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 699,
+    "savings": 470,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "4,385",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61aOe5y2ARL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FF4XBM5N?tag=looteradea0b5-21",
+    "postedAt": "2026-11-20T09:22:17.692Z"
+  },
+  {
     "id": "cue:132710",
     "type": "cuelinks",
     "source": "Cashify",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lBkEtHr0L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7RPRGK4?tag=looteradea0b5-21",
     "postedAt": "2026-11-18T21:06:50.461Z"
-  },
-  {
-    "id": "amz:B0DJQXCDPW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Men's Synthetic Leather Lightweight Comfortable Trendy Outdoor Casual Shoes Slip On Chelsea Boots",
-    "description": "",
-    "dealPrice": 498,
-    "mrp": 1999,
-    "savings": 1501,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "1,594",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71A-T7rYeGL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DJQXCDPW?tag=looteradea0b5-21",
-    "postedAt": "2026-11-18T20:51:51.359Z"
   }
 ]
