@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:132710",
+    "type": "cuelinks",
+    "source": "Cashify",
+    "categoryName": "Brand Offer",
+    "title": "Get the Premium Refurbished Apple iPhone 12 at Just Rs. 21,199!",
+    "description": "Level up with a refurbished Apple iPhone 12 packed with advanced features. This unbeatable price is available to everyone! Enjoy the quality and reliability of Apple for less. Shop now to unlock this exclusive opportunit",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.cashify.in%2Fbuy-refurbished-mobile-phones%2Frenewed-apple-iphone-12%2Fsale%2F217902",
+    "postedAt": "2026-11-20T08:37:39.730Z"
+  },
+  {
     "id": "amz:B0H599HQWG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71A-T7rYeGL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DJQXCDPW?tag=looteradea0b5-21",
     "postedAt": "2026-11-18T20:51:51.359Z"
-  },
-  {
-    "id": "amz:B0FN4GMKG4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Modern Analog Watch, Silver and Black Two-Tone Stainless Steel Band, Octagonal Case, White Dial for Men",
-    "description": "",
-    "dealPrice": 418,
-    "mrp": 1199,
-    "savings": 781,
-    "discountPct": 65,
-    "rating": null,
-    "reviewCount": "652",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51BGiIthBAL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FN4GMKG4?tag=looteradea0b5-21",
-    "postedAt": "2026-11-18T20:36:49.203Z"
   }
 ]
