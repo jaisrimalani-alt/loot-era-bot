@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C1SZS2VQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
+    "description": "",
+    "dealPrice": 2297,
+    "mrp": 4595,
+    "savings": 2298,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "215",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DIPG018mL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C1SZS2VQ?tag=looteradea0b5-21",
+    "postedAt": "2026-11-21T14:37:05.811Z"
+  },
+  {
     "id": "amz:B0FN7XTVLH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71bGSvPHeNL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F5HNW218?tag=looteradea0b5-21",
     "postedAt": "2026-11-19T15:22:07.163Z"
-  },
-  {
-    "id": "amz:B0GDG2JFDK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Zebronics USB Extension Cable, 1.5 Meter Length, 480Mbps Data Transfer, Full Copper Core, Nickel-Plated Connectors, Durable Build, For TV...",
-    "description": "",
-    "dealPrice": 129,
-    "mrp": 599,
-    "savings": 470,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "798",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Sm3PYWxZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GDG2JFDK?tag=looteradea0b5-21",
-    "postedAt": "2026-11-19T14:37:21.873Z"
   }
 ]
