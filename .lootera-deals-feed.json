@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:132753",
+    "type": "cuelinks",
+    "source": "Bacca Bucci",
+    "categoryName": "Brand Offer",
+    "title": "Get 60% Off on Founder Edition Shoes",
+    "description": "Discover the perfect pair that screams style and comfort! Only Rs. 1999 Expertly crafted to reflect your unique personality. Shop now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbaccabucci.com%2Fcollections%2Fshoes-for-men-bacca-bucci-trendy-footwear-accessories%2Fproducts%2Ffounder-edition-low-top-lifestyle-sneakers-2",
+    "postedAt": "2026-11-21T11:22:40.138Z"
+  },
+  {
     "id": "amz:B07B9CK88C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscletech.in%2Fshop%2Fmuscletech-platinum-creatine-monohydrate%2F",
     "postedAt": "2026-11-19T10:36:48.700Z"
-  },
-  {
-    "id": "amz:B07QVSQP7Z",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Classics Analog Couple Watches Set, Round Dial, Water Resistant, Wrist Watch, Couple Gifts for Wedding & Anniversary",
-    "description": "",
-    "dealPrice": 2692,
-    "mrp": 4895,
-    "savings": 2203,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "538",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/711WuyQVdHL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07QVSQP7Z?tag=looteradea0b5-21",
-    "postedAt": "2026-11-19T10:36:47.137Z"
   }
 ]
