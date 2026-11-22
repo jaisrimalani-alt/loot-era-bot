@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FCFXML6Z",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Parachute SkinPure Hyaluron Body Lotion with Virgin Coconut Oil | Deep Hydration for All Skin Types | Moisturises for up to 72 Hours* | C...",
+    "description": "",
+    "dealPrice": 189,
+    "mrp": 465,
+    "savings": 276,
+    "discountPct": 59,
+    "rating": null,
+    "reviewCount": "341",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61p-qN8WCLL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FCFXML6Z?tag=looteradea0b5-21",
+    "postedAt": "2026-11-22T05:37:12.900Z"
+  },
+  {
     "id": "amz:B0D78XSMSM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61llQegf+nL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G1YVBFBY?tag=looteradea0b5-21",
     "postedAt": "2026-11-20T04:52:26.713Z"
-  },
-  {
-    "id": "amz:B0DJQXHKZQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Men's Synthetic Leather Lightweight Comfortable Trendy Outdoor Casual Shoes Slip On Chelsea Boots",
-    "description": "",
-    "dealPrice": 498,
-    "mrp": 1999,
-    "savings": 1501,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "1,601",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71A-T7rYeGL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DJQXHKZQ?tag=looteradea0b5-21",
-    "postedAt": "2026-11-20T04:37:18.909Z"
   }
 ]
