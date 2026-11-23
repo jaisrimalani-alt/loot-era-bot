@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FLJMYR9F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Hairline Powder Instantly Conceals Hair Root Touch Up Hair Powder, Hair Toppers for Women & Men, Hair Fibers for Thinning Hair Non Sticky...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 440,
+    "savings": 291,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "430",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/613oiWteChL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FLJMYR9F?tag=looteradea0b5-21",
+    "postedAt": "2026-11-23T14:37:01.585Z"
+  },
+  {
     "id": "cue:132825",
     "type": "cuelinks",
     "source": "Sugar Cosmetics",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71jk6kcCw7L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FLQCZS3N?tag=looteradea0b5-21",
     "postedAt": "2026-11-21T05:21:47.238Z"
-  },
-  {
-    "id": "amz:B0FBFXPY1N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Careforce Ortho Slippers for Women Daily Use, EVA Cushioned Anti-Slip Sliders & Flip Flops | Arch Support Chappal for Daily Comfort & All...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 799,
-    "savings": 600,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "275",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/510sE7C5XYL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXPY1N?tag=looteradea0b5-21",
-    "postedAt": "2026-11-21T05:07:05.855Z"
   }
 ]
