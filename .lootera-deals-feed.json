@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GNRF626K",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Havells 8 in 1 Grooming Kit |2-in-1 Special Blade|Nose & Ear Attachment|4 Beard & 2 Hair Combs|Type C Turbo Charge|No Nicks & Cuts|2 Year...",
+    "description": "",
+    "dealPrice": 1099,
+    "mrp": 1999,
+    "savings": 900,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "2,880",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81pnsfWB2mL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GNRF626K?tag=looteradea0b5-21",
+    "postedAt": "2026-11-23T21:36:49.557Z"
+  },
+  {
     "id": "amz:B0CLR9LP6T",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uzojwvB5L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GSVWPN7W?tag=looteradea0b5-21",
     "postedAt": "2026-11-21T05:52:05.455Z"
-  },
-  {
-    "id": "amz:B0HN8ZC2JN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "ASUS ExpertBook P1 with 1 Yr ADP (i3 14th Gen) Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1503CVAI-S70005WS Thin and Light La...",
-    "description": "",
-    "dealPrice": 54990,
-    "mrp": 99990,
-    "savings": 45000,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51gEEu7splL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HN8ZC2JN?tag=looteradea0b5-21",
-    "postedAt": "2026-11-21T05:37:21.961Z"
   }
 ]
