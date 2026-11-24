@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:132831",
+    "type": "cuelinks",
+    "source": "Muscleblaze",
+    "categoryName": "Brand Offer",
+    "title": "Grab Biozyme Gold Whey 2 kg for Only Rs. 8599 + Snag an Extra 6% MB Cashback Today!",
+    "description": "Check out the amazing price on Biozyme Gold Whey 2 kg! Shop at MuscleBlaze's website or mobile version now. Prices begin at an attractive Rs. 8599. And, get rewarded with a 6% MB Cashback!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fsale%2Fbiozyme-gold-whey-2-kg-range",
+    "postedAt": "2026-11-24T05:37:42.493Z"
+  },
+  {
     "id": "amz:B0G15T6GFX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61+l5bzv9hL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07WYMJPVS?tag=looteradea0b5-21",
     "postedAt": "2026-11-21T10:22:06.326Z"
-  },
-  {
-    "id": "cue:132752",
-    "type": "cuelinks",
-    "source": "Bacca Bucci",
-    "categoryName": "Brand Offer",
-    "title": "Avail EaseOn Walking Shoes at Flat 60% Off – Now Rs. 1999!",
-    "description": "Enjoy 60% discount on EaseOn Walking Shoes! Grab them for just Rs. 1999! Lightweight EVA cushioning designed for all-day comfort. Don’t wait, order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbaccabucci.com%2Fproducts%2Feaseon",
-    "postedAt": "2026-11-21T09:52:37.280Z"
   }
 ]
