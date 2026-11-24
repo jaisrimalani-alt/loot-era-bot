@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:132888",
+    "type": "cuelinks",
+    "source": "Gonoise",
+    "categoryName": "Brand Offer",
+    "title": "Experience Ultimate Sound with Clutch HP-P01 Gaming Headphones for Rs. 4,949!",
+    "description": "Check out the amazing Clutch HP-P01 Gaming Headphones at a special price! Yours for just Rs. 4,949 – don’t miss this chance! Limited offer – act now to secure yours! This deal is for everyone; grab it while you can!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.gonoise.com%2Fproducts%2Fnoise-clutch-hp-p01-gaming-headphone",
+    "postedAt": "2026-11-24T12:22:40.358Z"
+  },
+  {
     "id": "cue:132889",
     "type": "cuelinks",
     "source": "Gonoise",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fcollections%2Fmists-serums",
     "postedAt": "2026-11-21T13:22:38.761Z"
-  },
-  {
-    "id": "cue:132762",
-    "type": "cuelinks",
-    "source": "Adventuras",
-    "categoryName": "Brand Offer",
-    "title": "Limited Time Offer: Up to 20% Off on Women’s Fleece Jackets!",
-    "description": "Take advantage of this amazing 20% discount! Fleece jackets from just Rs. 2599. Explore multiple color options to suit your taste. Claim this deal while it lasts!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.adventuras.in%2Fcollections%2Fwomen-fleece",
-    "postedAt": "2026-11-21T13:07:39.666Z"
   }
 ]
