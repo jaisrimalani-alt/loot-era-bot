@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G5PH7QLV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "NIVEA Derma Control Eventone, 0% Alcohol, Pure Hyaluron & VitC Underarm Deo SprayWomen 150ml",
+    "description": "",
+    "dealPrice": 119,
+    "mrp": 299,
+    "savings": 180,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "52",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61KJb+gPb4L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G5PH7QLV?tag=looteradea0b5-21",
+    "postedAt": "2026-11-26T20:07:24.828Z"
+  },
+  {
     "id": "amz:B0GNRN5619",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/614HEjkTWfL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DJY485RB?tag=looteradea0b5-21",
     "postedAt": "2026-11-23T04:37:16.228Z"
-  },
-  {
-    "id": "amz:B073VKKNN9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Kaspersky | Premium - Total Security (Ultimate Security) | 1 Device | 1 Year | Email Delivery in 1 Hour - No CD",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 3999,
-    "savings": 3500,
-    "discountPct": 88,
-    "rating": null,
-    "reviewCount": "14,684",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81aqZ5uIHEL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B073VKKNN9?tag=looteradea0b5-21",
-    "postedAt": "2026-11-23T04:21:51.621Z"
   }
 ]
