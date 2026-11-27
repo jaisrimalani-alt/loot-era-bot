@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D78Y3KRP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "pTron Bassbuds Astra in-Ear TWS Earbuds w/Stereo Sound, 50Hrs Playtime, Stereo Calls, Custom EQ, Mobile App, BTv5.3 Headphones, Touch Con...",
+    "description": "",
+    "dealPrice": 599,
+    "mrp": 2899,
+    "savings": 2300,
+    "discountPct": 79,
+    "rating": null,
+    "reviewCount": "4,046",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/511a5xoskhL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D78Y3KRP?tag=looteradea0b5-21",
+    "postedAt": "2026-11-27T04:52:00.682Z"
+  },
+  {
     "id": "amz:B0FR5DJGWW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Lqe-zOjWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FJLQL4TW?tag=looteradea0b5-21",
     "postedAt": "2026-11-23T10:22:05.350Z"
-  },
-  {
-    "id": "amz:B0DK1CJKM3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Jio Original & Genuine Bluetooth Voice Remote for JioFiber Set-Top Box | 43-Key Universal Replacement | Easy Pairing | 6-Month Warranty",
-    "description": "",
-    "dealPrice": 480,
-    "mrp": 799,
-    "savings": 319,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "841",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61R6eRGisYL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DK1CJKM3?tag=looteradea0b5-21",
-    "postedAt": "2026-11-23T10:07:21.913Z"
   }
 ]
