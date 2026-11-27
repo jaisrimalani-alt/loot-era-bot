@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G6KFL1T7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Megharsh Wall Mounted Toothbrush Holder for Bathroom - Stickable Brush Stand with Cover Tooth Brush & Paste Holder for Bathroom Multi.",
+    "description": "",
+    "dealPrice": 189,
+    "mrp": 499,
+    "savings": 310,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "654",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51qVcZ1lIDL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G6KFL1T7?tag=looteradea0b5-21",
+    "postedAt": "2026-11-27T18:52:26.713Z"
+  },
+  {
     "id": "amz:B0GV3VYZM6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61alOJS4bEL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CXLQGJ7R?tag=looteradea0b5-21",
     "postedAt": "2026-11-24T10:37:27.629Z"
-  },
-  {
-    "id": "cue:132863",
-    "type": "cuelinks",
-    "source": "GharSoaps",
-    "categoryName": "Brand Offer",
-    "title": "Black Friday Offer: Enjoy Up to 60% Off + Mix & Match 3 for ₹699, 4 for ₹999, or 5 for ₹1299!",
-    "description": "Take advantage of up to 60% off on your must-have Ghar Soaps products! Choose any 3 for just ₹699, any 4 for ₹999, or treat yourself to 5 for ₹1299. These fantastic offers are time-limited – don’t wait! All customers can",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "DEAL-ACTIVATED",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.gharsoaps.shop%2F",
-    "postedAt": "2026-11-24T10:22:27.049Z"
   }
 ]
