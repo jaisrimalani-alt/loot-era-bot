@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CX221RTT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Homesake® 6 Watt, 3 in 1 Multicolor Led Bulb, Cool White, Warm White, Neutral White LED Bulb, E27,",
+    "description": "",
+    "dealPrice": 78,
+    "mrp": 800,
+    "savings": 722,
+    "discountPct": 90,
+    "rating": null,
+    "reviewCount": "855",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61pmoKHqMTL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CX221RTT?tag=looteradea0b5-21",
+    "postedAt": "2026-11-27T23:22:30.112Z"
+  },
+  {
     "id": "amz:B0H2JFDXXY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.hkvitals.com%2Fsv%2Fhk-vitals-liposomal-berberine%2FSP-141055%3FnavKey%3DVRNT-285453",
     "postedAt": "2026-11-24T11:22:39.437Z"
-  },
-  {
-    "id": "cue:132872",
-    "type": "cuelinks",
-    "source": "Hkvitals",
-    "categoryName": "Brand Offer",
-    "title": "Grab 21% Off on Tasty Marine Collagen Today!",
-    "description": "Enjoy 21% discount—Marine Collagen at just Rs. 1,799! Relish the fresh Green Mango flavor with every serving. Each pack contains 50 easy-to-use sachets. Act fast—limited-time offer available to all!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.hkvitals.com%2Fsv%2Fhk-vitals-melt-in-mouth-marine-collagen%2FSP-145243%3FnavKey%3DVRNT-296001",
-    "postedAt": "2026-11-24T11:07:37.591Z"
   }
 ]
