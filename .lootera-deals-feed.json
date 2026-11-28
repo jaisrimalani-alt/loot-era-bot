@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08RWR63JD",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Sling Bag for Men & Women, Water Resistant Crossbody Messenger Bag with Adjustable Strap, Bottle Holder & Multiple Pockets, Shoulder Bag ...",
+    "description": "",
+    "dealPrice": 319,
+    "mrp": 899,
+    "savings": 580,
+    "discountPct": 65,
+    "rating": null,
+    "reviewCount": "1,880",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/91GJE5hsgDL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08RWR63JD?tag=looteradea0b5-21",
+    "postedAt": "2026-11-28T05:07:04.540Z"
+  },
+  {
     "id": "amz:B07VLKB66C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/815IEApVGvL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2B251KD?tag=looteradea0b5-21",
     "postedAt": "2026-11-24T18:22:33.257Z"
-  },
-  {
-    "id": "cue:132892",
-    "type": "cuelinks",
-    "source": "The Formal Club",
-    "categoryName": "Brand Offer",
-    "title": "The Formal Club Black Friday Sale | 25% Off 4 Shirts + Free Gifts",
-    "description": "Save 25% on your purchase of 4 stylish shirts. Free gifts included with your order! Made from natural fabrics for your comfort. Limited-time deal, don't miss out!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Ftheformalclub.in%2Fcollections%2Fblack-friday-sales",
-    "postedAt": "2026-11-24T12:52:34.714Z"
   }
 ]
