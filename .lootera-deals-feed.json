@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GQSRQRF8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Gel Insole for Shoes | Dual Gel Technology for All Day Comfort | Trimmable Sole for Walking, Running, Sports, Formal and Safety Shoes (Si...",
+    "description": "",
+    "dealPrice": 395,
+    "mrp": 1299,
+    "savings": 904,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "12,937",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81JKYjlviJL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GQSRQRF8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T08:22:04.553Z"
+  },
+  {
     "id": "amz:B0HRNQXLMK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61dBOoZfwRL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FR5DJGWW?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T04:37:19.818Z"
-  },
-  {
-    "id": "amz:B0756HZPSP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Blueseal Original Pure Petroleum Jelly, 50ml",
-    "description": "",
-    "dealPrice": 166,
-    "mrp": 300,
-    "savings": 134,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "22,863",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61XU4-MWG2L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0756HZPSP?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T04:21:48.681Z"
   }
 ]
