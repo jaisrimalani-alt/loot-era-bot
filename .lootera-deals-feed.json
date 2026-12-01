@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BTPKF5B1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Shoe Wipes (80 + 80 Wipes) Sneaker Wipes Instant Sneaker Cleaner Shoe Cleaning Wipes Sneaker Wipes for Shoes Quick Remove Dirt Stain Shoe...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "1,614",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71nVS0gocwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BTPKF5B1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T13:22:04.860Z"
+  },
+  {
     "id": "amz:B07VKM2HR5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-VJoyV5JL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GLPF5GBP?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T13:37:27.946Z"
-  },
-  {
-    "id": "cue:133047",
-    "type": "cuelinks",
-    "source": "Denver",
-    "categoryName": "Brand Offer",
-    "title": "Flat 35% Off on Denver Luxury Perfumes",
-    "description": "Take advantage of a flat 35% discount on luxury perfumes. Prices beginning from just Rs. 1300. Luxury fragrances tailored specifically for men. Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fdenverformen.com%2Fcollections%2Fluxury-perfumes",
-    "postedAt": "2026-11-27T12:51:13.881Z"
   }
 ]
