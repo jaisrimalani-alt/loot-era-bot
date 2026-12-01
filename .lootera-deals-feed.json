@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133222",
+    "type": "cuelinks",
+    "source": "Denver",
+    "categoryName": "Brand Offer",
+    "title": "Flat 59% OFF on Denver’s Luxury Pack of 5 Scents",
+    "description": "Get 59% discount on Denver’s enticing Pack of 5 Perfumes. This bundle includes Hamilton, Black Code, Honour, Goal, and Champ. Your price? Just Rs. 999! Order now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fdenverformen.com%2Fproducts%2Fpack-of-5-perfumes-hamilton-black-code-honour-goal-champ-70ml-each",
+    "postedAt": "2026-12-01T10:52:32.575Z"
+  },
+  {
     "id": "cue:133220",
     "type": "cuelinks",
     "source": "Denver",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Funder-699%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
     "postedAt": "2026-11-27T09:52:45.240Z"
-  },
-  {
-    "id": "cue:133020",
-    "type": "cuelinks",
-    "source": "Libas",
-    "categoryName": "Brand Offer",
-    "title": "Elevate Your Winter Look: Up to 60% Off on Libas Women's Wear!",
-    "description": "Fashionable winter wear at unbeatable prices! Starting at just Rs. 1849. Discover options in various styles, including knitted and velvet. Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Fwinter-wonders%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
-    "postedAt": "2026-11-27T09:37:43.443Z"
   }
 ]
