@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07VKM2HR5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "NIVEA Nourishing Body Milk 600ml Body Lotion with Hyaluronic Acid | 72Hr Hydration | Deep Moisture Care for Very Dry Skin | Enriched with...",
+    "description": "",
+    "dealPrice": 383,
+    "mrp": 860,
+    "savings": 477,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "68,243",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/4125gF+XmHL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07VKM2HR5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T13:06:57.536Z"
+  },
+  {
     "id": "amz:B07XCM6T4N",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fdenverformen.com%2Fcollections%2Fluxury-perfumes",
     "postedAt": "2026-11-27T12:51:13.881Z"
-  },
-  {
-    "id": "cue:133048",
-    "type": "cuelinks",
-    "source": "Kindlife",
-    "categoryName": "Brand Offer",
-    "title": "kindlife's Black Friday Bonanza: Up to 70% Off Awaits You!",
-    "description": "Enjoy hassle-free shopping—no minimum order amount! Take advantage of up to 70% off on selected Korean skincare. Exclusive for everyone—hurry, don’t miss this chance! Grab this deal and choose kindness for your skin!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.kindlife.in%2F",
-    "postedAt": "2026-11-27T12:37:31.880Z"
   }
 ]
