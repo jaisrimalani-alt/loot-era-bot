@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FMRLJ9LF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Type C to C 65W Fast Charging Cable with 480 Mbps Data Transfer, Tangle-Free Cable in Premium Nylon Braided Design (Martian Red)",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 799,
+    "savings": 600,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "2,054",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61wXjeWobPL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FMRLJ9LF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T02:36:51.436Z"
+  },
+  {
     "id": "amz:B0F9YQF74H",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51aYYcrQ+UL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G1C3PNMS?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T04:51:47.603Z"
-  },
-  {
-    "id": "amz:B0CD49ZRT9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Zapcase Back Case Cover for iPhone 15 | Compatible for iPhone 15 Back Cover | Liquid Silicon Magic Case with Camera Protection | Black",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 899,
-    "savings": 600,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "39,163",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71DzOfEIl3L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CD49ZRT9?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T03:37:15.067Z"
   }
 ]
