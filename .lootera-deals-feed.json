@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D7MFV54Q",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Radiant FX2 2.04\" AMOLED Smart Watch with BT Calling, Voice Assistant, Functional Crown, Metal Alloy Case, 100+ Sports Modes, SpO2, AOD –...",
+    "description": "",
+    "dealPrice": 4999,
+    "mrp": 9995,
+    "savings": 4996,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "136",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71vzcEJp9iL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D7MFV54Q?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T22:22:30.895Z"
+  },
+  {
     "id": "amz:B0HN7PD99J",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/415YKnGt7HL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CJY4RL6Y?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T09:07:16.458Z"
-  },
-  {
-    "id": "amz:B0FRG77LZ9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Conscious Chemist® Blackhead Melting Water | 130ml | Gentle Pore treatment with Succinic, Glycolic Acid & CICA Exosome | Unclogs Pores, D...",
-    "description": "",
-    "dealPrice": 152,
-    "mrp": 499,
-    "savings": 347,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "316",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61hmO7enETL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FRG77LZ9?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T07:52:19.445Z"
   }
 ]
