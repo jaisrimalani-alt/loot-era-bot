@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F9YQF74H",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Spotzero By Milton Non-Scratch Wire Dish Cloth (Pack of 6) I Multipurpose Scrubber for Kitchen Utensils, Sinks, Counter & More I Wet and ...",
+    "description": "",
+    "dealPrice": 75,
+    "mrp": 499,
+    "savings": 424,
+    "discountPct": 85,
+    "rating": null,
+    "reviewCount": "430",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ClUWvNS7L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F9YQF74H?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T02:21:52.916Z"
+  },
+  {
     "id": "amz:B0HJDCLBRC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71DzOfEIl3L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CD49ZRT9?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T03:37:15.067Z"
-  },
-  {
-    "id": "amz:B0FTS37337",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Silicone Clear Rubber Door Bumper Stopers Wall Protectors for Furniture, 6Piece Pack Self Adhesive Door Handle Knob Wall Shield Bumper Gu...",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 999,
-    "savings": 770,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "599",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-9mYLznIL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FTS37337?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T03:22:29.716Z"
   }
 ]
