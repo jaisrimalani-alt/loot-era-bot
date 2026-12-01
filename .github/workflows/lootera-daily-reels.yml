@@ -1,0 +1,84 @@
+name: Loot-era Daily Shorts, Reels & WhatsApp Pack
+
+on:
+  schedule:
+    # Runs twice daily at peak Indian shopping times: 1:00 PM IST (07:30 UTC) & 7:30 PM IST (14:00 UTC)
+    - cron: '30 7,14 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: lootera-daily-reels
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish-daily-reels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Ensure FFmpeg & Chrome Available
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+          if ! command -v google-chrome >/dev/null 2>&1 && ! command -v chromium >/dev/null 2>&1 && ! command -v chromium-browser >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y chromium-browser || sudo apt-get install -y chromium
+          fi
+
+      - name: Render 1080x1920 Vertical Deal MP4 & Captions
+        env:
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL || 'https://jaisrimalani-alt.github.io/loot-era-deals' }}
+        run: node social-media-publisher.js --prepare-daily
+
+      - name: Stage Public Reel MP4 to GitHub Pages (for Instagram Graph API)
+        if: ${{ secrets.SITE_DEPLOY_TOKEN != '' }}
+        env:
+          SITE_DEPLOY_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
+          SITE_REPO: ${{ vars.SITE_REPO || 'jaisrimalani-alt/loot-era-deals' }}
+        run: |
+          if [ -d site/media ]; then
+            rm -rf /tmp/loot-era-site-media
+            git clone "https://x-access-token:${SITE_DEPLOY_TOKEN}@github.com/${SITE_REPO}.git" /tmp/loot-era-site-media
+            cd /tmp/loot-era-site-media
+            git config user.name "loot-era-bot"
+            git config user.email "bot@users.noreply.github.com"
+            mkdir -p media
+            cp -R "${GITHUB_WORKSPACE}/site/media/." media/
+            git add media
+            if ! git diff --staged --quiet; then
+              git commit -m "chore: update daily reel media [skip ci]"
+              git push origin HEAD:main
+            fi
+          fi
+
+      - name: Publish to YouTube Shorts, Instagram Reels & Owner WhatsApp Pack
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_TELEGRAM_CHAT_ID: ${{ secrets.OWNER_TELEGRAM_CHAT_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL || 'https://jaisrimalani-alt.github.io/loot-era-deals' }}
+        run: node social-media-publisher.js --publish-daily
+
+      - name: Save Posted Reel History (Prevent Repeat Videos)
+        run: |
+          git config user.name "loot-era-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add .lootera-posted-deals.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update daily reel history [skip ci]"
+            git pull --rebase --autostash origin HEAD
+            git push
+          fi

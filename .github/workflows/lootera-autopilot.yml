@@ -37,6 +37,8 @@ jobs:
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: node run-lootera-now.js
 
@@ -55,14 +57,11 @@ jobs:
           fi
 
       - name: Publish Static SEO Site & RSS Feed to Public Pages Repo
+        if: ${{ secrets.SITE_DEPLOY_TOKEN != '' }}
         env:
           SITE_DEPLOY_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
           SITE_REPO: ${{ vars.SITE_REPO || 'jaisrimalani-alt/loot-era-deals' }}
         run: |
-          if [ -z "${SITE_DEPLOY_TOKEN}" ]; then
-            echo "SITE_DEPLOY_TOKEN not set, skipping site deployment"
-            exit 0
-          fi
           if [ ! -f site/index.html ]; then
             node build-site.js
           fi
@@ -71,7 +70,7 @@ jobs:
           cd /tmp/loot-era-site-repo
           git config user.name "loot-era-bot"
           git config user.email "bot@users.noreply.github.com"
-          find . -mindepth 1 -maxdepth 1 ! -name '.git' -exec rm -rf {} +
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name 'media' -exec rm -rf {} +
           cp -R "${GITHUB_WORKSPACE}/site/." .
           git add -A
           if ! git diff --staged --quiet; then
