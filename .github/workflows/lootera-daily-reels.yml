@@ -40,11 +40,14 @@ jobs:
         run: node social-media-publisher.js --prepare-daily
 
       - name: Stage Public Reel MP4 to GitHub Pages (for Instagram Graph API)
-        if: ${{ secrets.SITE_DEPLOY_TOKEN != '' }}
         env:
           SITE_DEPLOY_TOKEN: ${{ secrets.SITE_DEPLOY_TOKEN }}
           SITE_REPO: ${{ vars.SITE_REPO || 'jaisrimalani-alt/loot-era-deals' }}
         run: |
+          if [ -z "${SITE_DEPLOY_TOKEN}" ]; then
+            echo "SITE_DEPLOY_TOKEN not set; skipping Pages media deploy"
+            exit 0
+          fi
           if [ -d site/media ]; then
             rm -rf /tmp/loot-era-site-media
             git clone "https://x-access-token:${SITE_DEPLOY_TOKEN}@github.com/${SITE_REPO}.git" /tmp/loot-era-site-media
