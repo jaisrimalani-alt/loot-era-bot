@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3KYYLJY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Flip Cover for Motorola Moto G37 Power 5G Leather Finish | Inside TPU with Card Pockets | Wallet Stand and Shock Proof | Complete ...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "59,139",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71UF5PJFPwL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3KYYLJY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T04:22:12.917Z"
+  },
+  {
     "id": "amz:B0FS1VB862",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/413JK02Kc4L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08YY28JDD?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T18:52:28.478Z"
-  },
-  {
-    "id": "amz:B0GS5BHX4N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Havells 1000W Foldable Hair Dryer|Blow Dry for Men & Women|2 Temperature Settings|Travel Friendly|360° Radial Inlet| ThermoProtect Featur...",
-    "description": "",
-    "dealPrice": 699,
-    "mrp": 1300,
-    "savings": 601,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "4,161",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/714qsLukJDL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GS5BHX4N?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T18:37:04.736Z"
   }
 ]
