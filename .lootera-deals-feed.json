@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09SZKHFPJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Accuprints Pack of 25 Envelopes Wine Size - 6 by 9 inch | with 25 gold stickers",
+    "description": "",
+    "dealPrice": 294,
+    "mrp": 599,
+    "savings": 305,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "220",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61pA0FC5wVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09SZKHFPJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T18:52:07.780Z"
+  },
+  {
     "id": "amz:B0C2D7QMKV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/7141dij9hIL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H2HVVNXN?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T03:36:28.572Z"
-  },
-  {
-    "id": "amz:B0CCDG2LY6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Godrej Professional Probio Honey Moisture Duo All Hair Type (250Ml, 200G),1 Count",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 1050,
-    "savings": 551,
-    "discountPct": 52,
-    "rating": null,
-    "reviewCount": "266",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/416Hr6SIcuL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CCDG2LY6?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T02:22:03.833Z"
   }
 ]
