@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HN7PD99J",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Magic Eraser | Pack of 4 | No Scratch Multi-Surface Cleaning Sponge | Removes 100+ Tough Stains | Just Add Water | Walls, Kitchen, Bathro...",
+    "description": "",
+    "dealPrice": 169,
+    "mrp": 325,
+    "savings": 156,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "40",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Un+bRpOvL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HN7PD99J?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T21:37:31.642Z"
+  },
+  {
     "id": "amz:B0GDTRYXYF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61hmO7enETL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FRG77LZ9?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T07:52:19.445Z"
-  },
-  {
-    "id": "amz:B0G4MZ85QG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Kratos Selfie Stick with Tripod Stand,Extendable Selfie Stick for Mobile Phone with Bluetooth Remote,3-in-1 Multifunctional Design for Re...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 659,
-    "savings": 460,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "4,043",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61YUCBUcpPL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G4MZ85QG?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T07:37:25.067Z"
   }
 ]
