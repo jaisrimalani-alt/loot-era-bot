@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0GTN5JVJR",
-    "cue:132266",
     "amz:B0CQRNWJM2",
     "cue:132248",
     "amz:B0BBFCG66M",
@@ -599,16 +597,18 @@
     "amz:B0H25YRKN5",
     "cue:133124",
     "amz:B0CVS3V7MH",
-    "cue:133091"
+    "cue:133091",
+    "amz:B0BC8MH6YY",
+    "cue:133069"
   ],
-  "categoryIndex": 6,
+  "categoryIndex": 7,
   "recentCuelinksBrands": [
-    "Denver",
     "HealthKart",
     "Hichkie",
     "Bella Vita",
     "Boat",
-    "Beyoung"
+    "Beyoung",
+    "Bla Bli Blu"
   ],
   "postedSocialIds": []
 }
