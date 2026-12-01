@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GDTRYXYF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "HAMMER Airflow Neo Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voice Assistan...",
+    "description": "",
+    "dealPrice": 649,
+    "mrp": 2499,
+    "savings": 1850,
+    "discountPct": 74,
+    "rating": null,
+    "reviewCount": "3,127",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51vASaeUnxL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GDTRYXYF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T20:52:06.260Z"
+  },
+  {
     "id": "amz:B0CCM8L54V",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61YUCBUcpPL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G4MZ85QG?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T07:37:25.067Z"
-  },
-  {
-    "id": "amz:B00TGXJBNE",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Philips India's No.1 Hair Styling Brand Selfie Hair Straightener, Minimized Heat Damage,SilkPro Care, Ceramic Plates,Smooth Shiny Straigh...",
-    "description": "",
-    "dealPrice": 861,
-    "mrp": 1495,
-    "savings": 634,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "58,417",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51KpNo662AL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00TGXJBNE?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T07:07:19.712Z"
   }
 ]
