@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H74D986X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR HEALTH SUPER SOFT Women’s Orthopedic Soft Platform Slippers | Ultra-Cushioned Shock Absorbing Footbed | Lightweight Anti-Skid Ever...",
+    "description": "",
+    "dealPrice": 581,
+    "mrp": 2499,
+    "savings": 1918,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "2,094",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71HJPMhPOTL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H74D986X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T03:52:09.934Z"
+  },
+  {
     "id": "amz:B0CV42PXQN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61eKx6-Dn4L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CWGMLVRD?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T14:51:55.174Z"
-  },
-  {
-    "id": "amz:B0H8YVK6SZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Microfiber Feather Duster with Extendable Long Pole (100 Inches), Bendable Head for Cleaning High Ceiling Fans, Interior Roof, Cobwebs – ...",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 799,
-    "savings": 620,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "225",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-RN-+OjOL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H8YVK6SZ?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T12:37:31.980Z"
   }
 ]
