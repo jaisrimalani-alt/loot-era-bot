@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJZWJ6PQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "NATURALTEIN Ultimate Omega 3 6X Strength Fish Oil Softgels with EPA DHA Vitamin A D3 E K2, High Potency, 60 Softgels",
+    "description": "",
+    "dealPrice": 1299,
+    "mrp": 3000,
+    "savings": 1701,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "27",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71cQgF+SpUL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJZWJ6PQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T05:52:03.106Z"
+  },
+  {
     "id": "amz:B0CYSS21S6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71GyfHYIR+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B086K654H9?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T21:22:23.920Z"
-  },
-  {
-    "id": "amz:B0G5PH7QLV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "NIVEA Derma Control Eventone, 0% Alcohol, Pure Hyaluron & VitC Underarm Deo SprayWomen 150ml",
-    "description": "",
-    "dealPrice": 119,
-    "mrp": 299,
-    "savings": 180,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "52",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61KJb+gPb4L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G5PH7QLV?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T20:07:24.828Z"
   }
 ]
