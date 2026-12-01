@@ -1,15 +1,18 @@
 'use strict';
 
 const { formatInr, prettifySourceName } = require('./build-site');
+const { publishInstagramPhoto } = require('./social-media-publisher');
 
 const DEFAULT_TG_URL = 'https://t.me/loot_era_deals';
 const BSKY_SERVICE = 'https://bsky.social';
 const FB_GRAPH_BASE = 'https://graph.facebook.com/v20.0';
+const IG_FEED_COOLDOWN_MS = 4 * 60 * 60 * 1000;
 
 function getConfiguredChannels() {
   return {
     bluesky: Boolean(process.env.BLUESKY_HANDLE && process.env.BLUESKY_APP_PASSWORD),
     facebook: Boolean(process.env.FB_PAGE_ID && process.env.FB_PAGE_TOKEN),
+    instagram: Boolean(process.env.IG_USER_ID && process.env.IG_ACCESS_TOKEN),
     discord: Boolean(process.env.DISCORD_WEBHOOK_URL)
   };
 }
@@ -273,9 +276,23 @@ async function postToDiscord(deal) {
   return { platform: 'discord', status: res.status };
 }
 
+function shouldPostInstagramFeed(deal, state) {
+  if (!deal || deal.type !== 'amazon' || !deal.imageUrl) return false;
+  if (Number(deal.discountPct || 0) < Number(process.env.IG_MIN_DISCOUNT || 75)) return false;
+  const lastAt = state && state.lastIgFeedAt ? Date.parse(state.lastIgFeedAt) : 0;
+  if (Number.isFinite(lastAt) && lastAt > 0 && Date.now() - lastAt < IG_FEED_COOLDOWN_MS) return false;
+  return true;
+}
+
+async function postToInstagramFeed(deal) {
+  const headline = buildSocialCopy(deal, 450);
+  const caption = `${headline}\n\n🔗 Live Link in Bio & Telegram: ${DEFAULT_TG_URL}\n#indiadeals #amazonindia #lootdeals #stealdeal #onlineshoppingindia\n\n(Paid affiliate link — prices subject to change.)`;
+  return publishInstagramPhoto(deal.imageUrl, caption);
+}
+
 async function crossPostDeal(deal, state) {
   const channels = getConfiguredChannels();
-  if (!channels.bluesky && !channels.facebook && !channels.discord) {
+  if (!channels.bluesky && !channels.facebook && !channels.instagram && !channels.discord) {
     return { skipped: true, reason: 'no_channels_configured', posted: [] };
   }
 
@@ -287,6 +304,7 @@ async function crossPostDeal(deal, state) {
   const tasks = [];
   if (channels.bluesky) tasks.push(postToBluesky(deal));
   if (channels.facebook) tasks.push(postToFacebookPage(deal));
+  if (channels.instagram && shouldPostInstagramFeed(deal, state)) tasks.push(postToInstagramFeed(deal));
   if (channels.discord) tasks.push(postToDiscord(deal));
 
   const settled = await Promise.allSettled(tasks);
@@ -296,6 +314,9 @@ async function crossPostDeal(deal, state) {
   for (const outcome of settled) {
     if (outcome.status === 'fulfilled') {
       posted.push(outcome.value);
+      if (outcome.value && outcome.value.platform === 'instagram' && state) {
+        state.lastIgFeedAt = new Date().toISOString();
+      }
     } else {
       errors.push(outcome.reason ? outcome.reason.message : 'Unknown error');
     }
@@ -310,6 +331,7 @@ async function crossPostDeal(deal, state) {
 module.exports = {
   getConfiguredChannels,
   shouldCrossPost,
+  shouldPostInstagramFeed,
   buildSocialCopy,
   buildBlueskyFacets,
   buildBlueskyPostPayload,

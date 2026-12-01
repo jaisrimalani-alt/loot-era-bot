@@ -63,17 +63,19 @@ function loadState() {
     if (fs.existsSync(STATE_FILE)) {
       const parsed = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
       if (Array.isArray(parsed)) {
-        return { postedIds: parsed, categoryIndex: 0, recentCuelinksBrands: [], postedSocialIds: [] };
+        return { postedIds: parsed, categoryIndex: 0, recentCuelinksBrands: [], postedSocialIds: [], postedReelIds: [], lastIgFeedAt: null };
       }
       return {
         postedIds: Array.isArray(parsed.postedIds) ? parsed.postedIds : [],
         categoryIndex: Number.isInteger(parsed.categoryIndex) ? parsed.categoryIndex : 0,
         recentCuelinksBrands: Array.isArray(parsed.recentCuelinksBrands) ? parsed.recentCuelinksBrands : [],
-        postedSocialIds: Array.isArray(parsed.postedSocialIds) ? parsed.postedSocialIds : []
+        postedSocialIds: Array.isArray(parsed.postedSocialIds) ? parsed.postedSocialIds : [],
+        postedReelIds: Array.isArray(parsed.postedReelIds) ? parsed.postedReelIds : [],
+        lastIgFeedAt: parsed.lastIgFeedAt || null
       };
     }
   } catch (e) {}
-  return { postedIds: [], categoryIndex: 0, recentCuelinksBrands: [], postedSocialIds: [] };
+  return { postedIds: [], categoryIndex: 0, recentCuelinksBrands: [], postedSocialIds: [], postedReelIds: [], lastIgFeedAt: null };
 }
 
 function saveState(state) {
@@ -81,7 +83,9 @@ function saveState(state) {
     postedIds: state.postedIds.slice(-600),
     categoryIndex: state.categoryIndex,
     recentCuelinksBrands: (state.recentCuelinksBrands || []).slice(-6),
-    postedSocialIds: (state.postedSocialIds || []).slice(-300)
+    postedSocialIds: (state.postedSocialIds || []).slice(-300),
+    postedReelIds: (state.postedReelIds || []).slice(-60),
+    lastIgFeedAt: state.lastIgFeedAt || null
   };
   fs.writeFileSync(STATE_FILE, JSON.stringify(payload, null, 2), 'utf8');
 }

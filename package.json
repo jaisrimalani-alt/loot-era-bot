@@ -1,13 +1,16 @@
 {
   "name": "loot-era-bot",
   "version": "1.0.0",
-  "description": "Loot-era 24x7 Automated Indian Deals Engine for @loot_era_deals (Amazon.in + Cuelinks API v3 + SEO/RSS + Social Cross-Post)",
+  "description": "Loot-era 24x7 Automated Indian Deals Engine for @loot_era_deals (Amazon.in + Cuelinks + SEO/RSS + YouTube Shorts + Instagram Reels + WhatsApp Queue)",
   "main": "run-lootera-now.js",
   "scripts": {
     "start": "node run-lootera-now.js",
     "daemon": "node run-lootera-now.js --daemon",
     "build:site": "node build-site.js",
-    "reels": "node generate-reels-pack.js"
+    "reels": "node generate-reels-pack.js",
+    "whatsapp": "node social-media-publisher.js --whatsapp",
+    "prepare:reel": "node social-media-publisher.js --prepare-daily",
+    "publish:reel": "node social-media-publisher.js --publish-daily"
   },
   "engines": {
     "node": ">=20.0.0"

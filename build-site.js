@@ -254,6 +254,13 @@ function renderCardHtml(deal) {
   }
   const ctaLabel = isAmz ? 'Grab Deal on Amazon.in →' : `Claim on ${deal.source} →`;
   const searchHaystack = `${deal.title} ${deal.source} ${deal.categoryName} ${deal.couponCode || ''}`.toLowerCase();
+  const waShareText = [
+    disc > 0 ? `🔥 ${disc}% OFF: ${deal.title}` : `🏷️ ${deal.source}: ${deal.title}`,
+    deal.dealPrice && deal.mrp ? `Deal: ${formatInr(deal.dealPrice)} (MRP ${formatInr(deal.mrp)})` : '',
+    deal.affiliateUrl,
+    'More live drops: https://t.me/loot_era_deals'
+  ].filter(Boolean).join('\n');
+  const waHref = `https://wa.me/?text=${encodeURIComponent(waShareText)}`;
 
   return `
     <article class="deal-card" data-group="${escapeHtml(group)}" data-discount="${disc}" data-search="${escapeHtml(searchHaystack)}">
@@ -274,7 +281,10 @@ function renderCardHtml(deal) {
         </h2>
         ${pricingHtml}
         ${metaBits.length ? `<div class="meta-line">${escapeHtml(metaBits.join('  •  '))}</div>` : ''}
-        <a class="cta-btn" href="${escapeHtml(deal.affiliateUrl)}" target="_blank" rel="sponsored noopener noreferrer">${escapeHtml(ctaLabel)}</a>
+        <div class="card-actions">
+          <a class="cta-btn" href="${escapeHtml(deal.affiliateUrl)}" target="_blank" rel="sponsored noopener noreferrer">${escapeHtml(ctaLabel)}</a>
+          <a class="wa-btn" href="${escapeHtml(waHref)}" target="_blank" rel="noopener noreferrer" title="Share on WhatsApp">📲</a>
+        </div>
       </div>
     </article>`;
 }
@@ -565,8 +575,14 @@ function buildIndexHtml(deals, baseUrl, channelUrl, updatedIso) {
       font-size: 0.84rem;
     }
     .meta-line { font-size: 0.8rem; color: var(--muted); }
-    .cta-btn {
+    .card-actions {
       margin-top: auto;
+      display: flex;
+      gap: 8px;
+      align-items: stretch;
+    }
+    .cta-btn {
+      flex: 1;
       text-align: center;
       background: var(--surface-2);
       border: 1px solid rgba(245, 183, 0, 0.35);
@@ -577,6 +593,17 @@ function buildIndexHtml(deals, baseUrl, channelUrl, updatedIso) {
       border-radius: 10px;
     }
     .cta-btn:hover { background: var(--gold); color: #0b132b; }
+    .wa-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 13px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      font-size: 1rem;
+    }
+    .wa-btn:hover { background: rgba(16, 185, 129, 0.28); }
     footer {
       border-top: 1px solid var(--border);
       padding: 26px 0 42px;
@@ -598,6 +625,7 @@ function buildIndexHtml(deals, baseUrl, channelUrl, updatedIso) {
         </div>
       </a>
       <div class="top-actions">
+        <a class="btn-rss" href="./whatsapp.html">📲 WhatsApp Share</a>
         <a class="btn-rss" href="./rss.xml">RSS Feed</a>
         <a class="btn-tg" href="${escapeHtml(channelUrl)}" target="_blank" rel="noopener">⚡ Join Telegram Channel</a>
       </div>
@@ -709,6 +737,76 @@ ${cardsHtml}
 `;
 }
 
+function buildWhatsAppQueueHtml(deals, updatedIso) {
+  const top15 = deals.slice(0, 15);
+  const rows = top15.map(d => {
+    const disc = Number(d.discountPct || 0);
+    const header = disc >= 70
+      ? `🚨 *${disc}% OFF MEGA LOOT*`
+      : disc > 0
+        ? `🔥 *${disc}% OFF PRICE DROP*`
+        : `🏷️ *${d.source.toUpperCase()} OFFER*`;
+    const price = d.dealPrice && d.mrp ? `\n💰 *Deal:* ${formatInr(d.dealPrice)} (~${formatInr(d.mrp)}~)` : (d.couponCode ? `\n🎟️ *Code:* ${d.couponCode}` : '');
+    const msg = `${header}\n*${d.title}*${price}\n👉 ${d.affiliateUrl}\n⚡ More drops: https://t.me/loot_era_deals\n_Affiliate link — prices change fast._`;
+    const waHref = `https://wa.me/?text=${encodeURIComponent(msg)}`;
+    return `
+      <div class="wa-item">
+        <div class="wa-meta">${escapeHtml(d.source)} • ${escapeHtml(d.categoryName)} ${disc ? `• ${disc}% OFF` : ''}</div>
+        <pre class="wa-pre">${escapeHtml(msg)}</pre>
+        <div class="wa-actions">
+          <button type="button" class="copy-wa-btn" data-text="${escapeHtml(msg)}">📋 Copy for WhatsApp Channel</button>
+          <a class="open-wa-btn" href="${escapeHtml(waHref)}" target="_blank" rel="noopener">📲 Open in WhatsApp</a>
+        </div>
+      </div>`;
+  }).join('\n');
+
+  return `<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loot-era — WhatsApp Channel Broadcast Queue</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <style>
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#070d1d; color:#f8fafc; padding:18px; }
+    .wrap { max-width:760px; margin:0 auto; }
+    h1 { font-size:1.35rem; margin:0 0 6px; color:#f5b700; }
+    p { color:#94a3b8; font-size:0.9rem; margin:0 0 18px; }
+    a.back { color:#93c5fd; font-size:0.86rem; display:inline-block; margin-bottom:14px; }
+    .wa-item { background:#0f172a; border:1px solid rgba(255,255,255,0.1); border-radius:14px; padding:14px; margin-bottom:14px; }
+    .wa-meta { font-size:0.78rem; color:#94a3b8; margin-bottom:8px; }
+    .wa-pre { white-space:pre-wrap; word-break:break-word; font-family:inherit; background:#070d1d; padding:12px; border-radius:10px; border:1px solid rgba(255,255,255,0.08); margin:0 0 10px; font-size:0.88rem; line-height:1.45; }
+    .wa-actions { display:flex; gap:10px; flex-wrap:wrap; }
+    .copy-wa-btn, .open-wa-btn { border:0; border-radius:10px; padding:10px 14px; font-weight:700; font-size:0.85rem; cursor:pointer; text-decoration:none; }
+    .copy-wa-btn { background:#f5b700; color:#0b132b; }
+    .open-wa-btn { background:#10b981; color:#062319; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="./">← Back to Live Deals Site</a>
+    <h1>📲 WhatsApp Channel 1-Tap Broadcast Queue</h1>
+    <p>Updated ${escapeHtml(new Date(updatedIso).toUTCString())}. Tap Copy and paste into your WhatsApp Channel, or tap Open in WhatsApp on mobile.</p>
+    ${rows}
+  </div>
+  <script>
+    document.querySelectorAll('.copy-wa-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var txt = btn.getAttribute('data-text') || '';
+        if (navigator.clipboard && txt) {
+          navigator.clipboard.writeText(txt).then(function () {
+            btn.textContent = '✅ Copied!';
+            setTimeout(function () { btn.textContent = '📋 Copy for WhatsApp Channel'; }, 1600);
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+`;
+}
+
 function buildSite(options = {}) {
   const baseUrl = String(options.baseUrl || process.env.SITE_BASE_URL || DEFAULT_BASE_URL).replace(/\/+$/, '');
   const channelUrl = String(options.channelUrl || DEFAULT_TG_URL);
@@ -728,6 +826,7 @@ function buildSite(options = {}) {
   fs.writeFileSync(path.join(SITE_DIR, 'sitemap.xml'), buildSitemapXml(baseUrl, updatedIso), 'utf8');
   fs.writeFileSync(path.join(SITE_DIR, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${baseUrl}/sitemap.xml\n`, 'utf8');
   fs.writeFileSync(path.join(SITE_DIR, 'index.html'), buildIndexHtml(deals, baseUrl, channelUrl, updatedIso), 'utf8');
+  fs.writeFileSync(path.join(SITE_DIR, 'whatsapp.html'), buildWhatsAppQueueHtml(deals, updatedIso), 'utf8');
 
   return { siteDir: SITE_DIR, dealCount: deals.length, baseUrl };
 }

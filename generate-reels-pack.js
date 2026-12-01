@@ -48,14 +48,19 @@ function hasFfmpeg() {
   }
 }
 
-function selectTopDealsForReels(count = 3) {
-  const deals = loadFeed().filter(d => d && d.type === 'amazon' && d.imageUrl && d.dealPrice && d.mrp);
+function selectTopDealsForReels(limit = 50, skipIds = []) {
+  const skipSet = new Set(Array.isArray(skipIds) ? skipIds : []);
+  const allAmz = loadFeed().filter(d => d && d.type === 'amazon' && d.imageUrl && d.dealPrice && d.mrp);
+  const filtered = allAmz.filter(d => !skipSet.has(d.id));
+  const deals = filtered.length ? filtered : allAmz;
   deals.sort((a, b) => {
-    const scoreA = (Number(a.discountPct) || 0) + ((Number(a.savings) || 0) >= 5000 ? 35 : 0);
-    const scoreB = (Number(b.discountPct) || 0) + ((Number(b.savings) || 0) >= 5000 ? 35 : 0);
+    const isPermA = String(a.imageUrl).includes('media-amazon.com') ? 100 : 0;
+    const isPermB = String(b.imageUrl).includes('media-amazon.com') ? 100 : 0;
+    const scoreA = isPermA + (Number(a.discountPct) || 0) + ((Number(a.savings) || 0) >= 5000 ? 35 : 0);
+    const scoreB = isPermB + (Number(b.discountPct) || 0) + ((Number(b.savings) || 0) >= 5000 ? 35 : 0);
     return scoreB - scoreA;
   });
-  return deals.slice(0, count);
+  return deals.slice(0, limit);
 }
 
 function buildPosterHtml(deal, logoDataUri) {
@@ -254,10 +259,16 @@ function buildPosterHtml(deal, logoDataUri) {
 `;
 }
 
-function buildCaptionBlock(deal, idx, fileBase) {
-  const shortName = String(deal.title || '').replace(/\s+/g, ' ').slice(0, 62).trim();
+function buildCaptionTexts(deal) {
   const disc = Number(deal.discountPct || 0);
-  const ytTitle = `${disc}% OFF! ${shortName} at ${formatInr(deal.dealPrice)} 😱 #shorts #lootdeals`.slice(0, 99);
+  const suffix = ` at ${formatInr(deal.dealPrice)} 😱 #shorts #lootdeals`;
+  const prefix = `${disc}% OFF! `;
+  const titleBudget = Math.max(20, 99 - prefix.length - suffix.length);
+  const rawTitle = String(deal.title || '').replace(/\s+/g, ' ').trim();
+  const shortName = rawTitle.length <= titleBudget
+    ? rawTitle
+    : (rawTitle.slice(0, titleBudget).replace(/\s+\S*$/, '') || rawTitle.slice(0, titleBudget)).trim();
+  const ytTitle = `${prefix}${shortName}${suffix}`;
   const pinnedComment = [
     `🛒 Direct Deal Link: ${deal.affiliateUrl}`,
     `⚡ Get 24×7 instant price-drop alerts before stock ends: https://t.me/loot_era_deals`,
@@ -270,11 +281,17 @@ function buildCaptionBlock(deal, idx, fileBase) {
     `💰 Deal Price: ${formatInr(deal.dealPrice)} (MRP ${formatInr(deal.mrp)})`,
     `⭐ ${deal.rating ? `${deal.rating}★ on Amazon.in` : 'Top Rated on Amazon.in'}`,
     ``,
-    `👇 Comment "LOOT" or tap the Link in Bio (@loot_era_deals on Telegram) to grab it before price jumps back!`,
+    `👇 Grab live link on our Telegram @loot_era_deals or https://jaisrimalani-alt.github.io/loot-era-deals/`,
     ``,
     `Disclosure: Paid affiliate link. Prices change fast.`,
     `#indiadeals #amazonindia #lootdeals #stealdeal #budgetshopping #smartshopping #onlineshoppingindia #lootera`
   ].join('\n');
+
+  return { ytTitle, pinnedComment, igCaption };
+}
+
+function buildCaptionBlock(deal, idx, fileBase) {
+  const { ytTitle, pinnedComment, igCaption } = buildCaptionTexts(deal);
 
   return [
     `==================================================`,
@@ -313,9 +330,19 @@ async function fetchAsDataUri(imageUrl) {
   }
 }
 
-async function generateReelsPack(count = 3) {
-  const deals = selectTopDealsForReels(count);
+async function generateReelsPack(countOrOpts = 3) {
+  const opts = typeof countOrOpts === 'object' && countOrOpts !== null ? countOrOpts : { count: countOrOpts };
+  const count = Math.max(1, Number(opts.count) || 3);
+  const skipIds = Array.isArray(opts.skipIds) ? opts.skipIds : [];
+  const stageSite = Boolean(opts.stageSite);
+
+  const candidates = selectTopDealsForReels(50, skipIds);
   if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR, { recursive: true });
+  for (const existing of fs.readdirSync(OUT_DIR)) {
+    if (existing.startsWith('reel-')) {
+      fs.unlinkSync(path.join(OUT_DIR, existing));
+    }
+  }
 
   const chromeBin = findChromeBinary();
   const ffmpegAvailable = hasFfmpeg();
@@ -326,17 +353,19 @@ async function generateReelsPack(count = 3) {
   const captionBlocks = [];
   const generated = [];
 
-  for (let i = 0; i < deals.length; i++) {
-    const deal = deals[i];
-    const cleanId = String(deal.id || `deal-${i + 1}`).replace(/[^a-zA-Z0-9_-]/g, '_');
-    const fileBase = `reel-${i + 1}-${cleanId}`;
+  for (const deal of candidates) {
+    if (generated.length >= count) break;
+    const inlineImg = await fetchAsDataUri(deal.imageUrl);
+    if (!inlineImg) continue;
+
+    const idx = generated.length;
+    const cleanId = String(deal.id || `deal-${idx + 1}`).replace(/[^a-zA-Z0-9_-]/g, '_');
+    const fileBase = `reel-${idx + 1}-${cleanId}`;
     const htmlPath = path.join(OUT_DIR, `${fileBase}.html`);
     const pngPath = path.join(OUT_DIR, `${fileBase}.png`);
     const mp4Path = path.join(OUT_DIR, `${fileBase}.mp4`);
 
-    const inlineImg = await fetchAsDataUri(deal.imageUrl);
-    const dealForRender = inlineImg ? { ...deal, imageUrl: inlineImg } : deal;
-    fs.writeFileSync(htmlPath, buildPosterHtml(dealForRender, logoDataUri), 'utf8');
+    fs.writeFileSync(htmlPath, buildPosterHtml({ ...deal, imageUrl: inlineImg }, logoDataUri), 'utf8');
 
     let pngCreated = false;
     if (chromeBin) {
@@ -344,9 +373,9 @@ async function generateReelsPack(count = 3) {
       if (!fs.existsSync(chromeProfile)) fs.mkdirSync(chromeProfile, { recursive: true });
       execFileSync(chromeBin, [
         '--headless=new',
-        '--disable-gpu',
         '--no-sandbox',
         '--hide-scrollbars',
+        '--run-all-compositor-stages-before-draw',
         '--force-device-scale-factor=1',
         '--virtual-time-budget=4500',
         `--user-data-dir=${chromeProfile}`,
@@ -362,21 +391,36 @@ async function generateReelsPack(count = 3) {
       execFileSync('ffmpeg', [
         '-y',
         '-loop', '1',
+        '-framerate', '30',
         '-i', pngPath,
-        '-t', '6',
-        '-vf', 'scale=1080:1920',
+        '-f', 'lavfi',
+        '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100',
+        '-t', '7',
+        '-vf', 'scale=1080:1920,format=yuv420p',
         '-c:v', 'libx264',
+        '-profile:v', 'high',
+        '-level', '4.0',
         '-pix_fmt', 'yuv420p',
+        '-g', '60',
+        '-r', '30',
+        '-c:a', 'aac',
+        '-b:a', '128k',
+        '-ar', '44100',
+        '-movflags', '+faststart',
+        '-shortest',
         mp4Path
       ], { stdio: 'ignore' });
       mp4Created = fs.existsSync(mp4Path);
     }
 
-    captionBlocks.push(buildCaptionBlock(deal, i, fileBase));
+    const captions = buildCaptionTexts(deal);
+    captionBlocks.push(buildCaptionBlock(deal, idx, fileBase));
     generated.push({
       id: deal.id,
       title: deal.title,
       discountPct: deal.discountPct,
+      deal,
+      ...captions,
       htmlPath,
       pngPath: pngCreated ? pngPath : null,
       mp4Path: mp4Created ? mp4Path : null
@@ -385,6 +429,13 @@ async function generateReelsPack(count = 3) {
 
   const captionsPath = path.join(OUT_DIR, 'captions.txt');
   fs.writeFileSync(captionsPath, captionBlocks.join('\n'), 'utf8');
+
+  if (stageSite && generated[0]) {
+    const mediaDir = path.join(ROOT_DIR, 'site', 'media');
+    if (!fs.existsSync(mediaDir)) fs.mkdirSync(mediaDir, { recursive: true });
+    if (generated[0].pngPath) fs.copyFileSync(generated[0].pngPath, path.join(mediaDir, 'reel-latest.png'));
+    if (generated[0].mp4Path) fs.copyFileSync(generated[0].mp4Path, path.join(mediaDir, 'reel-latest.mp4'));
+  }
 
   return {
     outDir: OUT_DIR,
@@ -399,11 +450,12 @@ if (require.main === module) {
   loadEnvFile();
   const countArg = process.argv.find(a => a.startsWith('--count='));
   const count = countArg ? Math.max(1, Number(countArg.split('=')[1]) || 3) : 3;
-  generateReelsPack(count)
+  const stageSite = process.argv.includes('--stage-site');
+  generateReelsPack({ count, stageSite })
     .then(res => {
       console.log(`🎬 Generated ${res.items.length} vertical 1080x1920 deal promo assets in ${res.outDir}`);
       for (const item of res.items) {
-        console.log(`   • [${item.discountPct}% OFF] ${item.pngPath || item.htmlPath}`);
+        console.log(`   • [${item.discountPct}% OFF] ${item.mp4Path || item.pngPath || item.htmlPath}`);
       }
       console.log(`📝 Ready-to-paste titles & captions: ${res.captionsPath}`);
     })
@@ -413,4 +465,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { generateReelsPack, selectTopDealsForReels };
+module.exports = { generateReelsPack, selectTopDealsForReels, buildCaptionTexts };
