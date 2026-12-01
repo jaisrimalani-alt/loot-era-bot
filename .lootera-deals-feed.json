@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07MDGSP8F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Day Date Functioning Stainless Steel Chain Watch for Men",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 1799,
+    "savings": 1500,
+    "discountPct": 83,
+    "rating": null,
+    "reviewCount": "17,601",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81nj6IlZpVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07MDGSP8F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T14:07:06.986Z"
+  },
+  {
     "id": "amz:B0HKY1SS74",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71R8NU5Mu7L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B092SXPTZM?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T14:22:18.184Z"
-  },
-  {
-    "id": "cue:133058",
-    "type": "cuelinks",
-    "source": "HealthKart",
-    "categoryName": "Brand Offer",
-    "title": "Black Friday Special: Extra 15% Off on Tees, Hoodies, and More!",
-    "description": "No min. purchase limit! Get 15% off on your favorite Tees, Hoodies, Joggers, and beyond! This offer is valid only on select itemsAct quickly and grab your favorites!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "ZBLACK",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Fzverse-range",
-    "postedAt": "2026-11-27T13:52:30.465Z"
   }
 ]
