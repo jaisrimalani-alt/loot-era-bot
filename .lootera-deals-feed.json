@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F5GS19M1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Lyrovo Travel Crossbody Crescent Bags for Women Over Shoulder Purse with Zipper Half Moon Sling Bag & Waist Bag Unisex Chest Bag",
+    "description": "",
+    "dealPrice": 479,
+    "mrp": 999,
+    "savings": 520,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "1,315",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71sdmaWiDOL._SL1424_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F5GS19M1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T03:07:04.965Z"
+  },
+  {
     "id": "amz:B0CFFWP1QS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71hUPwNiLfL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DB5RV1YQ?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T10:22:18.741Z"
-  },
-  {
-    "id": "amz:B0GSRJ7D2Q",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Shatras Magic Eraser Cleaning Sponge – Multipurpose Melamine Foam Stain Remover Foam for Walls, Kitchen, Bathroom, Tiles & Shoes | Just A...",
-    "description": "",
-    "dealPrice": 189,
-    "mrp": 1299,
-    "savings": 1110,
-    "discountPct": 85,
-    "rating": null,
-    "reviewCount": "427",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71rbBeNMv7L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GSRJ7D2Q?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T06:37:04.249Z"
   }
 ]
