@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07XCM6T4N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "STRIFF Adjustable Laptop Tabletop Stand Patented Riser Ventilated Portable Foldable Compatible with MacBook Notebook Tablet Tray Desk Tab...",
+    "description": "",
+    "dealPrice": 249,
+    "mrp": 1499,
+    "savings": 1250,
+    "discountPct": 83,
+    "rating": null,
+    "reviewCount": "55,933",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Zf9uUp+GL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07XCM6T4N?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T12:51:57.963Z"
+  },
+  {
     "id": "amz:B0FLF44GTQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.kindlife.in%2F",
     "postedAt": "2026-11-27T12:37:31.880Z"
-  },
-  {
-    "id": "amz:B0CG17DT8T",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute Advansed Coco Nourish Body Lotion with Pure Coconut Milk, 600ml",
-    "description": "",
-    "dealPrice": 168,
-    "mrp": 600,
-    "savings": 432,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "6,398",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51L6VMKVyfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CG17DT8T?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T12:22:28.693Z"
   }
 ]
