@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FJRH1BYH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Zebronics 3 Pin Multiplug Travel Adapter With Universal Socket | 1440 Watts | 6 Amps | Compact & Durable Converter Plug for Travel, Home ...",
+    "description": "",
+    "dealPrice": 119,
+    "mrp": 399,
+    "savings": 280,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "1,761",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51MSC21w+bL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FJRH1BYH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T09:22:04.019Z"
+  },
+  {
     "id": "amz:B0BQRNY6FM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fpages%2Fblack-friday-sale",
     "postedAt": "2026-11-27T05:52:32.213Z"
-  },
-  {
-    "id": "amz:B09XJ33TYD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Women's Tinsel Frame Clutch | Ladies Purse Handbag",
-    "description": "",
-    "dealPrice": 559,
-    "mrp": 2499,
-    "savings": 1940,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "301",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81jz2Dal-TL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09XJ33TYD?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T05:22:26.086Z"
   }
 ]
