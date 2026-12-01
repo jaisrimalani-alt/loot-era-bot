@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FS1VB862",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "ShineXPro Microfiber Cleaning Cloth Roll, 20Pcs, 4000 Times Washable - 10X Cheaper Than Paper Kitchen Towel Roll - Ultra Absorbent Lint F...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 500,
+    "savings": 201,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "3,176",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81zwlei7RyL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FS1VB862?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T04:06:51.153Z"
+  },
+  {
     "id": "amz:B0H74D986X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/714qsLukJDL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GS5BHX4N?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T18:37:04.736Z"
-  },
-  {
-    "id": "amz:B0CWGMLVRD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Godrej Fab Liquid Detergent Refill Pouch for Machine & Bucket Wash (800g) (Pack of 1)",
-    "description": "",
-    "dealPrice": 99,
-    "mrp": 199,
-    "savings": 100,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "14,695",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61eKx6-Dn4L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CWGMLVRD?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T14:51:55.174Z"
   }
 ]
