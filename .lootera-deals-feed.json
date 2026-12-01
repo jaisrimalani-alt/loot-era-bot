@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F43W1KL1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Optimus 2 Pro Smart Watch,1.43'' AMOLED Display, Advanced Blazing Fast UI, AOD, Metal Case, IP68 Water & Dust Resistant, Single Sync BT C...",
+    "description": "",
+    "dealPrice": 2205,
+    "mrp": 4499,
+    "savings": 2294,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "104",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rN6gIfPzL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F43W1KL1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T19:36:49.980Z"
+  },
+  {
     "id": "amz:B08M4QF7V9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51wqZYWGr+L._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B000LQUA6M?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T06:07:23.457Z"
-  },
-  {
-    "id": "amz:B08RWR63JD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Sling Bag for Men & Women, Water Resistant Crossbody Messenger Bag with Adjustable Strap, Bottle Holder & Multiple Pockets, Shoulder Bag ...",
-    "description": "",
-    "dealPrice": 319,
-    "mrp": 899,
-    "savings": 580,
-    "discountPct": 65,
-    "rating": null,
-    "reviewCount": "1,880",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/91GJE5hsgDL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08RWR63JD?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T05:07:04.540Z"
   }
 ]
