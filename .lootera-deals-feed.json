@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CCM8L54V",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Zulaxy Photo Frame Hooks for Wall Without Drilling, 10 Pack Self Adhesive Hooks for Wall Heavy Duty Strong Nail Free for Hanging Photo Fr...",
+    "description": "",
+    "dealPrice": 248,
+    "mrp": 1299,
+    "savings": 1051,
+    "discountPct": 81,
+    "rating": null,
+    "reviewCount": "11,623",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61WnmpLwAQL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CCM8L54V?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T20:37:35.298Z"
+  },
+  {
     "id": "amz:B0FS7N1DX1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51KpNo662AL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00TGXJBNE?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T07:07:19.712Z"
-  },
-  {
-    "id": "amz:B0H8TG6ZM2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Motorola g37 Power (Pantone Impenetrable, 4GB RAM, 64GB Storage) | MediaTek Dimensity 6400 Octa-Core Processor | 50MP AI Rear Camera | 8M...",
-    "description": "",
-    "dealPrice": 14899,
-    "mrp": 26499,
-    "savings": 11600,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "109",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61iP3Z2jTuL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H8TG6ZM2?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T06:52:03.148Z"
   }
 ]
