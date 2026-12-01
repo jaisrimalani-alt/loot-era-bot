@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CFFWP1QS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Endurance Series Analog-Digital Wrist Watches for Men CT9105",
+    "description": "",
+    "dealPrice": 998,
+    "mrp": 6999,
+    "savings": 6001,
+    "discountPct": 86,
+    "rating": null,
+    "reviewCount": "3,607",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61AmbQ9vg0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CFFWP1QS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T02:52:22.534Z"
+  },
+  {
     "id": "amz:B0FMRLJ9LF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71rbBeNMv7L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GSRJ7D2Q?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T06:37:04.249Z"
-  },
-  {
-    "id": "amz:B0G1C3PNMS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Walking Shoes for Men Lightweight Men Shoes for Walk Flexible Shoe for man Stylish Breathable Sports Shoe for man Walking Running and Out...",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 2499,
-    "savings": 2000,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "346",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51aYYcrQ+UL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G1C3PNMS?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T04:51:47.603Z"
   }
 ]
