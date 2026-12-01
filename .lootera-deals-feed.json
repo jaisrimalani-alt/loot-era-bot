@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJ1RFP76",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Aqueria 875ml Saver Pack Serum Infused Brightening Body Wash 875ml | Removes Body Acne, Tan & Uneven Skin Tone | With Salicylic Acid, Lac...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 1499,
+    "savings": 1300,
+    "discountPct": 87,
+    "rating": null,
+    "reviewCount": "102",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51+x0a5bvlL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJ1RFP76?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T16:37:29.369Z"
+  },
+  {
     "id": "amz:B0G9MQKMRR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41RULsEgnsL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FY5QH8T5?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T00:52:04.060Z"
-  },
-  {
-    "id": "amz:B0CX221RTT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Homesake® 6 Watt, 3 in 1 Multicolor Led Bulb, Cool White, Warm White, Neutral White LED Bulb, E27,",
-    "description": "",
-    "dealPrice": 78,
-    "mrp": 800,
-    "savings": 722,
-    "discountPct": 90,
-    "rating": null,
-    "reviewCount": "855",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61pmoKHqMTL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CX221RTT?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T23:22:30.112Z"
   }
 ]
