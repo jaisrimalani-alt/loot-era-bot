@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0000TIIVE",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Men's Expedition Metal Field 39mm Watch",
+    "description": "",
+    "dealPrice": 3654,
+    "mrp": 6995,
+    "savings": 3341,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "5,071",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71gj9aIdDdL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0000TIIVE?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T12:07:30.531Z"
+  },
+  {
     "id": "amz:B0GWPZ5TSL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51BOPVJTUCL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G4R3MXRT?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T11:37:23.734Z"
-  },
-  {
-    "id": "cue:133037",
-    "type": "cuelinks",
-    "source": "Denver",
-    "categoryName": "Brand Offer",
-    "title": "Denver Black Friday Sale | Buy 3 Perfumes for Rs. 1000 + Chance to Win an iPhone",
-    "description": "Pick any 3 perfumes for just Rs. 1000! Get a chance to win an iPhone in our exciting draw! Limited period offer. Order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fdenverformen.com%2Fproducts%2Fpack-of-3-110mls-byob",
-    "postedAt": "2026-11-27T11:07:31.521Z"
   }
 ]
