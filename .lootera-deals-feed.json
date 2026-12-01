@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G59KX7XM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Nutrabay Pure Pea Protein Isolate | 25.69g Protein, 5.6g BCAA | Easy to Digest Plant Protein for Muscle Growth & Recovery | No Sugar - 2 ...",
+    "description": "",
+    "dealPrice": 1399,
+    "mrp": 2399,
+    "savings": 1000,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "1,331",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71PsXWbGLYL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G59KX7XM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T05:07:31.234Z"
+  },
+  {
     "id": "amz:B0GY11K7X1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71LnFIFr0CL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DWLXNY1Z?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T19:37:29.805Z"
-  },
-  {
-    "id": "amz:B0GZN9ZPRG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt 2026 Launch Airdopes Prime 800D, Surround Sound by Dolby Audio, 45H Battery, Quad Mic AI-ENx™, 11mm Drivers, ASAP™ Charge,App Suppor...",
-    "description": "",
-    "dealPrice": 1399,
-    "mrp": 4599,
-    "savings": 3200,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "5,401",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51nH84daelL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GZN9ZPRG?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T19:22:05.260Z"
   }
 ]
