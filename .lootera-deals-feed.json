@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FH24SJMQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "GLUN® Heatless Hair Curler 3 Counts Brown, Non-Damaging Overnight Curler with Hook, No Heat Curls Curling Strips for All Types, Easy Styl...",
+    "description": "",
+    "dealPrice": 159,
+    "mrp": 499,
+    "savings": 340,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "122",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/716f1drq2ZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FH24SJMQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T07:22:02.792Z"
+  },
+  {
     "id": "amz:B0D2R2MXXJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Mjb36wVRL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08BXXFCKM?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T01:22:27.862Z"
-  },
-  {
-    "id": "amz:B00DUCIMCI",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Chronograph Black Dial Men's Watch-CH2891",
-    "description": "",
-    "dealPrice": 7797,
-    "mrp": 12995,
-    "savings": 5198,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "18,026",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71VWBUEea+L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00DUCIMCI?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T01:07:27.144Z"
   }
 ]
