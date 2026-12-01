@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GK7MNLBT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "mCaffeine 3-in-1 Perfume Body Wash - Odour Control, 2% Salicylic acid & Long Lasting Aqua Fresh Fragrance | Exfoliates & Smoothens Skin |...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 499,
+    "savings": 200,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "1,796",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/619xjIp1a1L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GK7MNLBT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T17:52:26.778Z"
+  },
+  {
     "id": "amz:B0GG9ZTCFG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61W8xeZTwxL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B098NS6PVG?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T02:06:53.182Z"
-  },
-  {
-    "id": "amz:B0FPG86ZS9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "DIZORO Compatible with iPhone 17 Case 6.3, Slim Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Cases Protective Back Cover 6...",
-    "description": "",
-    "dealPrice": 295,
-    "mrp": 1299,
-    "savings": 1004,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "6,570",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51FJGnIz9wL._SL1264_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FPG86ZS9?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T01:52:01.139Z"
   }
 ]
