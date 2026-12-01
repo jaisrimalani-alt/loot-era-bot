@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BX9Y5QP4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "AIPL Masking Tape - 20 Meter Length 24MM / 1\" Inch - 2 Rolls Per Pack - Easy Tear Tape Best for Carpenter Labelling Painting and leaves n...",
+    "description": "",
+    "dealPrice": 80,
+    "mrp": 400,
+    "savings": 320,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "2,458",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51PSXE9QTsL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BX9Y5QP4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T06:52:04.081Z"
+  },
+  {
     "id": "amz:B0F54GKQ38",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/716EIp28NCL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00H2ZDX00?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T23:52:22.379Z"
-  },
-  {
-    "id": "amz:B00DUCIUDY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Decker Rose Gold Watch ES3352",
-    "description": "",
-    "dealPrice": 7197,
-    "mrp": 11995,
-    "savings": 4798,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "749",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51FhFiGfZVL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00DUCIUDY?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T22:37:22.711Z"
   }
 ]
