@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BQRNY6FM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Rose Gold Plated Mesh Chain Analog Wrist Watch for Women (Black/Blue/Rose Gold Dial) | RG162",
+    "description": "",
+    "dealPrice": 379,
+    "mrp": 2599,
+    "savings": 2220,
+    "discountPct": 85,
+    "rating": null,
+    "reviewCount": "3,363",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71R7AfsSLuL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BQRNY6FM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T09:07:32.634Z"
+  },
+  {
     "id": "amz:B0F7Y67F6C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81jz2Dal-TL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09XJ33TYD?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T05:22:26.086Z"
-  },
-  {
-    "id": "amz:B0D78Y3KRP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "pTron Bassbuds Astra in-Ear TWS Earbuds w/Stereo Sound, 50Hrs Playtime, Stereo Calls, Custom EQ, Mobile App, BTv5.3 Headphones, Touch Con...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 2899,
-    "savings": 2300,
-    "discountPct": 79,
-    "rating": null,
-    "reviewCount": "4,046",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/511a5xoskhL._SL1200_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D78Y3KRP?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T04:52:00.682Z"
   }
 ]
