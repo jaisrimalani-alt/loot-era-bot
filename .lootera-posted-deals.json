@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0D2R2MXXJ",
     "cue:132209",
     "amz:B0D7S9J66J",
     "cue:132190",
@@ -599,9 +598,10 @@
     "amz:B0CV42PXQN",
     "amz:B0H74D986X",
     "amz:B0FS1VB862",
-    "amz:B0H3KYYLJY"
+    "amz:B0H3KYYLJY",
+    "amz:B0G2S6FRWS"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 2,
   "recentCuelinksBrands": [
     "Hichkie",
     "Bella Vita",
@@ -610,5 +610,7 @@
     "Bla Bli Blu",
     "Beyoung"
   ],
-  "postedSocialIds": []
+  "postedSocialIds": [],
+  "postedReelIds": [],
+  "lastIgFeedAt": null
 }

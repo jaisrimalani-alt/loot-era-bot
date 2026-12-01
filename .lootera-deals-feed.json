@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G2S6FRWS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Portronics Bubble 3.0 Wireless Keyboard with Bluetooth + 2.4 GHz USB Receiver, Rechargeable Battery, Dual Height Adjustment, Multimedia H...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 2999,
+    "savings": 2000,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "2,599",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/7145-Bby56L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G2S6FRWS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T04:39:03.145Z"
+  },
+  {
     "id": "amz:B0H3KYYLJY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81DEF+TfCTL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00DUCIK7U?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T19:07:03.754Z"
-  },
-  {
-    "id": "amz:B08YY28JDD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Lip Care | Cocoa Butter Lip Balm Stick | Up to 48Hr Moisturization | with Cocoa & Shea Butter | Made in South Korea | 4.8g",
-    "description": "",
-    "dealPrice": 132,
-    "mrp": 229,
-    "savings": 97,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "403",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/413JK02Kc4L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08YY28JDD?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T18:52:28.478Z"
   }
 ]
