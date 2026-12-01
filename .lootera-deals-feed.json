@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CQRNWJM2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ZEBRONICS Blanc Slim Wireless Mouse with Rechargeable Battery, BT + 2.4GHz, 4 Buttons, 800/1200/1600 DPI, Silent Operation, Multicolor LE...",
+    "description": "",
+    "dealPrice": 429,
+    "mrp": 799,
+    "savings": 370,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "10,374",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51vMo-pHZ5L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CQRNWJM2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T01:36:48.566Z"
+  },
+  {
     "id": "cue:133090",
     "type": "cuelinks",
     "source": "Beyoung",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61utX8kBDlL._SL1100_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01N66F4CH?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T02:22:13.121Z"
-  },
-  {
-    "id": "amz:B0FCFSX424",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute SkinPure Body Lotion with Vitamin C & Virgin Coconut Oil | Brightening Daily Moisturizer for Glowing Skin | Long-Lasting Hydrat...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 465,
-    "savings": 266,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "513",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61peQyMuNsL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FCFSX424?tag=looteradea0b5-21",
-    "postedAt": "2026-11-25T21:51:48.748Z"
   }
 ]
