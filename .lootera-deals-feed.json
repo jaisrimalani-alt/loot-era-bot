@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D7S9J66J",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ETZIN USB-C to Micro USB Adapter, USB Type C Female to Micro USB Male Converter USB C to Micro B 2.0 Charge & Data Sync Compatible with S...",
+    "description": "",
+    "dealPrice": 99,
+    "mrp": 499,
+    "savings": 400,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "488",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51KTt7srLyL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D7S9J66J?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T23:52:21.626Z"
+  },
+  {
     "id": "amz:B0FN7ZQ16J",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fhichkie.com%2Fcollections%2Fall",
     "postedAt": "2026-12-01T00:07:26.753Z"
-  },
-  {
-    "id": "amz:B0B9LDCX89",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "STRIFF Desk Pad Protector, Mouse Pad, Office Desk Mat, Non-Slip PU Leather Desk Blotter (Mpad Mouse Mat)",
-    "description": "",
-    "dealPrice": 99,
-    "mrp": 1299,
-    "savings": 1200,
-    "discountPct": 92,
-    "rating": null,
-    "reviewCount": "31,208",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61zroMjd9FL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0B9LDCX89?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T00:07:22.710Z"
   }
 ]
