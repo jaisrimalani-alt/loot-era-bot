@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FLF44GTQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports Modes, IP68, HR, Sp...",
+    "description": "",
+    "dealPrice": 1390,
+    "mrp": 6999,
+    "savings": 5609,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "27,677",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71UdDIKDlEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FLF44GTQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T12:37:06.510Z"
+  },
+  {
     "id": "amz:B0F6LXSHNH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51L6VMKVyfL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CG17DT8T?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T12:22:28.693Z"
-  },
-  {
-    "id": "amz:B0CB5M4G8M",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "ELECTOMANIA ® 500ML Plastic Retractable Handheld Bidet Portable of Antislip, Bidet Angled Nozzle Spray with Travel Bag (Purple)",
-    "description": "",
-    "dealPrice": 319,
-    "mrp": 999,
-    "savings": 680,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "2,037",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61T35J8ZuJL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CB5M4G8M?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T11:52:18.478Z"
   }
 ]
