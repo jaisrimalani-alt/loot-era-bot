@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GN36R8HW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics HDMI 2.0 Cable with ARC, 4K@60Hz UHD, 1.5 Meter Cable, 18 Gbps High Speed Data Transmission, Supports 3D, CEC, 32 Audio Channel...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 699,
+    "savings": 550,
+    "discountPct": 79,
+    "rating": null,
+    "reviewCount": "1,307",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61tfrifc32L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GN36R8HW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T19:06:49.830Z"
+  },
+  {
     "id": "amz:B09SZKHFPJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41wX0MSGVwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07VLKB66C?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T04:52:28.265Z"
-  },
-  {
-    "id": "amz:B0H2HVVNXN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Bombay Shaving Company Sensi Smart 3 Annual Shave Pack (1 Razor + 12 Blades) | Shaving Razor and Cartridges for Man | Aloe and Argan Oil ...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 999,
-    "savings": 400,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "247",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/7141dij9hIL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H2HVVNXN?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T03:36:28.572Z"
   }
 ]
