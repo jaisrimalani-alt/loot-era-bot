@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C2D7QMKV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Premium White Dial Diamond Pink Analog Watch Love Heart Diamond Bracelet for Girls Best Design Butterfly Combo 3 Pack of 3",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 1999,
+    "savings": 1600,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "1,823",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61uvM-Uix+L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C2D7QMKV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T18:06:50.357Z"
+  },
+  {
     "id": "amz:B0GK7MNLBT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/416Hr6SIcuL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CCDG2LY6?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T02:22:03.833Z"
-  },
-  {
-    "id": "amz:B098NS6PVG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Ambrane Unbreakable 3A Fast Charging 1.5m Braided Type C Cable for Smartphones, Tablets & other Type C devices, 480Mbps Data Sync, Quick ...",
-    "description": "",
-    "dealPrice": 170,
-    "mrp": 349,
-    "savings": 179,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "39,511",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61W8xeZTwxL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B098NS6PVG?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T02:06:53.182Z"
   }
 ]
