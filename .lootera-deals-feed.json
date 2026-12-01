@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GY11K7X1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "LUMONY® Ice Face Bowl Silicone Face Ice Bowl For Ice With Built-In Ice Tray Collapsible Face Tub For Ice Bath, Facial Ice Plunge Bowl Ice...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 599,
+    "savings": 450,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "2,102",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/715BI9lCswL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GY11K7X1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T04:52:04.491Z"
+  },
+  {
     "id": "amz:B0G2S6FRWS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51nH84daelL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GZN9ZPRG?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T19:22:05.260Z"
-  },
-  {
-    "id": "amz:B00DUCIK7U",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Decker Brown Watch",
-    "description": "",
-    "dealPrice": 5397,
-    "mrp": 8995,
-    "savings": 3598,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "4,283",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81DEF+TfCTL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00DUCIK7U?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T19:07:03.754Z"
   }
 ]
