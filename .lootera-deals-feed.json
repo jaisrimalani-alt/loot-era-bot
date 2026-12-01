@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJDCLBRC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Winter Slippers for Man & Woman Unisex Warm Plush Slides Anti Skid Soft Flip Flop Fluffy Sliders for Men & Women for Home, Bedroom & Indo...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 799,
+    "savings": 400,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "41",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/714qVKV2M4L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJDCLBRC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T02:07:08.489Z"
+  },
+  {
     "id": "amz:B0HHFYFL7G",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-9mYLznIL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FTS37337?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T03:22:29.716Z"
-  },
-  {
-    "id": "amz:B0DCZ3WDTB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Xiaomi Power Bank 4i 20000mAh 33W Super Fast Charging PD |Smart 12 Layer Protection|Type C Input & Output|Triple Output Ports|Supports An...",
-    "description": "",
-    "dealPrice": 2149,
-    "mrp": 3999,
-    "savings": 1850,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "16,511",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41vBAaU8clL._SL1024_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DCZ3WDTB?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T02:37:00.246Z"
   }
 ]
