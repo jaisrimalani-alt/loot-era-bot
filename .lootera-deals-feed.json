@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F6LXSHNH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "10 Pcs Dishcloths | 12x16 Inches | Bulk Cotton Kitchen Cleaning Dish Cloths | Scrubbing Wash Cloth Sets | Multipurpose Cloth | 100% Cotto...",
+    "description": "",
+    "dealPrice": 197,
+    "mrp": 700,
+    "savings": 503,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "1,060",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71aAtoJvYyL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F6LXSHNH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T12:22:01.727Z"
+  },
+  {
     "id": "amz:B0000TIIVE",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61T35J8ZuJL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CB5M4G8M?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T11:52:18.478Z"
-  },
-  {
-    "id": "amz:B0G4R3MXRT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Fogg Black Night Wave |No Gas| Long Lasting Perfume Deodorant Spray for Men & Women-120 ML",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 399,
-    "savings": 200,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "347",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51BOPVJTUCL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G4R3MXRT?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T11:37:23.734Z"
   }
 ]
