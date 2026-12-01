@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G2H3FW4X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Cable World Dual Tips 24 Colors Markers Set, Art Markers for Adult Coloring Books, Artist Drawing Sketch Markers Set with Fine & Brush Ti...",
+    "description": "",
+    "dealPrice": 179,
+    "mrp": 999,
+    "savings": 820,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "4,799",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71nZoEffTiL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G2H3FW4X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T15:37:33.496Z"
+  },
+  {
     "id": "amz:B083JXPXPZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71jPxGvibcL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H2JFDXXY?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T21:22:21.530Z"
-  },
-  {
-    "id": "amz:B0G6KFL1T7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Megharsh Wall Mounted Toothbrush Holder for Bathroom - Stickable Brush Stand with Cover Tooth Brush & Paste Holder for Bathroom Multi.",
-    "description": "",
-    "dealPrice": 189,
-    "mrp": 499,
-    "savings": 310,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "654",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51qVcZ1lIDL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G6KFL1T7?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T18:52:26.713Z"
   }
 ]
