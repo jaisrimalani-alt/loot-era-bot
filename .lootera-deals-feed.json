@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BSNNDDKQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Redmi Note 12 5G Back Cover Soft Matte Liquid Silicone TPU | Shockproof Slim Back Case for Redmi Note 12 5G (Black)",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "21,074",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51hhQmg61+L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BSNNDDKQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T09:37:06.354Z"
+  },
+  {
     "id": "amz:B0FJRH1BYH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.gonoise.com%2Fcollections%2Fblack-friday-sale-2026",
     "postedAt": "2026-11-27T06:36:48.360Z"
-  },
-  {
-    "id": "cue:132989",
-    "type": "cuelinks",
-    "source": "Boat",
-    "categoryName": "Brand Offer",
-    "title": "Grab Boat's Black Friday Savings: Up to 80% Off Select Audio Products + 5% Extra Discount!",
-    "description": "Explore fabulous discounts on boAt earbuds, headphones, and travel gadgets. Everyone can use the coupon code for extra savings! Enjoy an additional 5% Off your total order! No minimum shopping amount needed—just dive in!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "BLKFRIDAY",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fpages%2Fblack-friday-sale",
-    "postedAt": "2026-11-27T05:52:32.213Z"
   }
 ]
