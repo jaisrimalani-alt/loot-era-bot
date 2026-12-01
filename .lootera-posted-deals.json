@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0CFFWP1QS",
-    "cue:132325",
     "amz:B0CVS3V7MH",
     "cue:132307",
     "amz:B0BX9Y5QP4",
@@ -599,16 +597,18 @@
     "amz:B00TGXJBNE",
     "amz:B0G4MZ85QG",
     "amz:B0FRG77LZ9",
-    "amz:B0CJY4RL6Y"
+    "amz:B0CJY4RL6Y",
+    "amz:B0B9LDCX89",
+    "cue:133139"
   ],
-  "categoryIndex": 5,
+  "categoryIndex": 1,
   "recentCuelinksBrands": [
-    "Muscleblaze",
     "Jaypore",
     "Denver",
     "Kindlife",
     "Denver",
-    "HealthKart"
+    "HealthKart",
+    "Hichkie"
   ],
   "postedSocialIds": []
 }
