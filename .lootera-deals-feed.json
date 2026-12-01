@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GWPZ5TSL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "AGARO Dual Channel TENS and EMS Unit TM2421, 24 Modes, 20 Intensity Levels, Rechargeable, Full Body Muscle Relaxation Device, 10 Gel Pads...",
+    "description": "",
+    "dealPrice": 1599,
+    "mrp": 4999,
+    "savings": 3400,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "3,485",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71MuxW2JiwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GWPZ5TSL?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T11:37:05.364Z"
+  },
+  {
     "id": "amz:B0CVTJ9SZR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fdenverformen.com%2Fproducts%2Fpack-of-3-110mls-byob",
     "postedAt": "2026-11-27T11:07:31.521Z"
-  },
-  {
-    "id": "cue:133035",
-    "type": "cuelinks",
-    "source": "Jaypore",
-    "categoryName": "Brand Offer",
-    "title": "Jaypore's Spectacular Black Friday Sale | Get Up to 60% Off on Select Styles Now!",
-    "description": "Don’t miss out on fabulous savings of up to 60%! Find your perfect ethnic outfits, dazzling jewelry, and more. This sale is for a limited time only! Shop before it's too late!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.jaypore.com%2F%3Futm_source%3Daffiliate%26utm_medium%3Dicubeswire_10674_20261127clsf2ryrew4r",
-    "postedAt": "2026-11-27T10:52:32.881Z"
   }
 ]
