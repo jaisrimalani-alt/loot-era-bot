@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B073CWSQ51",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Color Wow Dream Coat Supernatural Spray Slays Humidity And Prevents Frizz, 6. 7 Fl. Oz.",
+    "description": "",
+    "dealPrice": 4366,
+    "mrp": 14047,
+    "savings": 9681,
+    "discountPct": 69,
+    "rating": null,
+    "reviewCount": "97,922",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51O5M4kuzVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B073CWSQ51?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T05:22:05.549Z"
+  },
+  {
     "id": "amz:B0G59KX7XM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/814a5kgKdJL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GNRN5619?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T19:52:20.759Z"
-  },
-  {
-    "id": "amz:B0DWLXNY1Z",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
-    "description": "",
-    "dealPrice": 2529,
-    "mrp": 4995,
-    "savings": 2466,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "168",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71LnFIFr0CL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DWLXNY1Z?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T19:37:29.805Z"
   }
 ]
