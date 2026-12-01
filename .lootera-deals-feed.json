@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H4MB7J19",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "RERANT Wall Mounted Soap Holder Box with Lid and Pull-Out Drain Tray, Adhesive Wall Installation Soap Case with Hook, Bathroom Bar Soap S...",
+    "description": "",
+    "dealPrice": 169,
+    "mrp": 599,
+    "savings": 430,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "283",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51bIyLGKNEL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H4MB7J19?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T14:22:06.569Z"
+  },
+  {
     "id": "amz:B07MDGSP8F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61pt5hmBFaL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09YJ2YDGS?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T15:07:05.000Z"
-  },
-  {
-    "id": "amz:B092SXPTZM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Milton Appliances Go Electric Kettle 1.5 Litre I 3X Protection - Dry Boil, Auto Shut Off, Overheat I 1350 Watt I Super Fast Boiling I Sta...",
-    "description": "",
-    "dealPrice": 730,
-    "mrp": 1399,
-    "savings": 669,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "12,218",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71R8NU5Mu7L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B092SXPTZM?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T14:22:18.184Z"
   }
 ]
