@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0G9MQKMRR",
-    "cue:132449",
     "amz:B0H4MB7J19",
     "amz:B0GWPZ5TSL",
     "amz:B0FLF44GTQ",
@@ -599,16 +597,18 @@
     "amz:B095YWP668",
     "amz:B0FPR25FS4",
     "amz:B0CVN4DNWY",
-    "cue:133217"
+    "cue:133217",
+    "amz:B00CBRJ34E",
+    "cue:133220"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 4,
   "recentCuelinksBrands": [
-    "Boat",
     "Beyoung",
     "Bla Bli Blu",
     "Beyoung",
     "Hkvitals",
-    "Gonoise"
+    "Gonoise",
+    "Denver"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
