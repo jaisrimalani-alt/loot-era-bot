@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FQPDGX5D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "ETSAP Portable Paper Soap Travel Combo - 2 Test Tubes Flower Soap Flakes & 2 Cases Scented Soap Strips - Mini Disposable Hand Wash Sheets...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 299,
+    "savings": 150,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "475",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61FCCiTqY4L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FQPDGX5D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T14:37:04.205Z"
+  },
+  {
     "id": "amz:B0H4MB7J19",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/813IbZitr5L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GV3VYZM6?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T17:22:35.194Z"
-  },
-  {
-    "id": "amz:B09YJ2YDGS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Lifelong LLYM94 Yoga mat for Women & Men EVA Material 6mm Anti-Slip Yoga-Mat with Strap for Gym Workout|Exercise Mat For Home Gym Workout...",
-    "description": "",
-    "dealPrice": 429,
-    "mrp": 799,
-    "savings": 370,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "13,577",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61pt5hmBFaL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09YJ2YDGS?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T15:07:05.000Z"
   }
 ]
