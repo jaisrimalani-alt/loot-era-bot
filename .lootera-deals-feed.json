@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B095YWP668",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Premium Brand - A Digital Watch Shockproof Multi-Functional Automatic 5 Color Army Strap Waterproof Digital Sports Watch for Men's Kids W...",
+    "description": "",
+    "dealPrice": 325,
+    "mrp": 1999,
+    "savings": 1674,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "3,732",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61wP1+eh4+S._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B095YWP668?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T09:52:26.897Z"
+  },
+  {
     "id": "amz:B0BSNNDDKQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61noLIFcPqL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DDYZMLFQ?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T06:52:22.149Z"
-  },
-  {
-    "id": "cue:132997",
-    "type": "cuelinks",
-    "source": "Gonoise",
-    "categoryName": "Brand Offer",
-    "title": "Go Noise's Epic Black Friday: Save Up to 80% + Additional 10% Off",
-    "description": "Shop now for earbuds, headphones, and cutting-edge smartwatches at discounts of up to 80%! Use the promo code for an extra 10% Off your total. This offer is open to all—join the fun! Act fast, as this limited-time sale w",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "GN10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.gonoise.com%2Fcollections%2Fblack-friday-sale-2026",
-    "postedAt": "2026-11-27T06:36:48.360Z"
   }
 ]
