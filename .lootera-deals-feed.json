@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FN7ZQ16J",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics 2.5\" SSD/HDD Enclosure, Max. 4TB Storage, Upto 5Gbps Transfer Speed, Tool-Free Slide Design, USB to Micro B Connector, Windows,...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 1299,
+    "savings": 1000,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "2,297",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61yYxfezonL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FN7ZQ16J?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T22:52:26.245Z"
+  },
+  {
     "id": "amz:B0D7MFV54Q",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61zroMjd9FL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0B9LDCX89?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T00:07:22.710Z"
-  },
-  {
-    "id": "amz:B0CJY4RL6Y",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "LADOR Perfect Hair Fill Up 3 Seconds Intensive Keratin Hair Mask Rinse Off Treatment for Bleached Frizzy Damaged Dry Hair, Deep Condition...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 2300,
-    "savings": 2001,
-    "discountPct": 87,
-    "rating": null,
-    "reviewCount": "988",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/415YKnGt7HL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CJY4RL6Y?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T09:07:16.458Z"
   }
 ]
