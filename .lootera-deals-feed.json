@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FS7N1DX1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "12-in-1 Tubeless Tyre Puncture Repair Kit for Cars & Bikes | Heavy-Duty T-Handle Tools & 10 High-Grip Repair Strips | with Plier, Solutio...",
+    "description": "",
+    "dealPrice": 308,
+    "mrp": 1250,
+    "savings": 942,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "2,166",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81OZUJUO2-L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FS7N1DX1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T20:07:18.851Z"
+  },
+  {
     "id": "amz:B0H2Q5N3KS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61iP3Z2jTuL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8TG6ZM2?tag=looteradea0b5-21",
     "postedAt": "2026-11-28T06:52:03.148Z"
-  },
-  {
-    "id": "amz:B0FBGTCN41",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Shoe Cleaner Shoe Wipes, Fast & Easy Cleanup, Resealable Travel Friendly Shoe Cleaning Wipes, Multi-Use Sneaker Wipes for All Shoes, Bags...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 599,
-    "savings": 400,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "425",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61dzrRDylnL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FBGTCN41?tag=looteradea0b5-21",
-    "postedAt": "2026-11-28T06:22:01.088Z"
   }
 ]
