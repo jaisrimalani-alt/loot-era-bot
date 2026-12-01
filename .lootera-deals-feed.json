@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D2R2MXXJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Samsung Original 25W USB Type-C Travel Adaptor Without Cable for Google Pixel, Xiaomi, Motorola, iPhone, Samsung Galaxy Tab S/A Series, G...",
+    "description": "",
+    "dealPrice": 419,
+    "mrp": 1699,
+    "savings": 1280,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "25,683",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/512UVkoMMEL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D2R2MXXJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T07:06:49.835Z"
+  },
+  {
     "id": "amz:B0BX9Y5QP4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71VWBUEea+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00DUCIMCI?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T01:07:27.144Z"
-  },
-  {
-    "id": "amz:B00H2ZDX00",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "End of Season Dean Analog Off-White Dial Men's Watch - FS4867",
-    "description": "",
-    "dealPrice": 8697,
-    "mrp": 14495,
-    "savings": 5798,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "2,157",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/716EIp28NCL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00H2ZDX00?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T23:52:22.379Z"
   }
 ]
