@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HRNQXLMK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Alternate Scents Liberal Lady Eau de Parfum for Women, 40ml | Premium French Fragrance | 30% Perfume Oil Concentration | Long Lasting Flo...",
+    "description": "",
+    "dealPrice": 320,
+    "mrp": 999,
+    "savings": 679,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "1",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61cy8PNkiXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HRNQXLMK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T08:07:04.434Z"
+  },
+  {
     "id": "cue:133201",
     "type": "cuelinks",
     "source": "Hkvitals",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61XU4-MWG2L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0756HZPSP?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T04:21:48.681Z"
-  },
-  {
-    "id": "amz:B0G2B1S4YL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Redmi 15C 5G Prime Edition (Dusk Purple, 4GB + 128GB) | Massive 6000mAh Battery | Segment's Largest 17.53cm Display Up to 120Hz | MediaTe...",
-    "description": "",
-    "dealPrice": 15999,
-    "mrp": 26999,
-    "savings": 11000,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "903",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/711q7oij2qL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G2B1S4YL?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T03:52:02.125Z"
   }
 ]
