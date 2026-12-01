@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CV42PXQN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Portronics Konnect X 60W Type C to Type C Unbreakable Nylon Braided Cable, 1M Fast Charging Cable for iPhone 15 series, iPad, Samsung Gal...",
+    "description": "",
+    "dealPrice": 159,
+    "mrp": 699,
+    "savings": 540,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "8,974",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71hWHCvPCLL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CV42PXQN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T03:36:58.889Z"
+  },
+  {
     "id": "amz:B0H8TCFL8X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-RN-+OjOL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8YVK6SZ?tag=looteradea0b5-21",
     "postedAt": "2026-11-26T12:37:31.980Z"
-  },
-  {
-    "id": "amz:B08GSKD5M7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Home Play Football for Kids, Soft & Lightweight Toy Ball, Safe for Indoor Play, Size - 3 (Yellow), Pack of 1",
-    "description": "",
-    "dealPrice": 157,
-    "mrp": 285,
-    "savings": 128,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "845",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81EEhu1wFlL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08GSKD5M7?tag=looteradea0b5-21",
-    "postedAt": "2026-11-26T11:22:06.800Z"
   }
 ]
