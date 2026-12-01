@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B083JXPXPZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Round 44mm Silver Dial Automatic Men Watch - TWEG17502",
+    "description": "",
+    "dealPrice": 5865,
+    "mrp": 9995,
+    "savings": 4130,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "58",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71dKLV+N0rL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B083JXPXPZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T14:52:11.613Z"
+  },
+  {
     "id": "amz:B0FQPDGX5D",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51qVcZ1lIDL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G6KFL1T7?tag=looteradea0b5-21",
     "postedAt": "2026-11-27T18:52:26.713Z"
-  },
-  {
-    "id": "amz:B0GV3VYZM6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Gizga Pro Series 3-in-1 Laptop Cleaning Kit | 100ml Screen Cleaner Spray, Microfiber Cloth & Cleaning Brush | Alcohol-Free Laptop Screen ...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 299,
-    "savings": 150,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "1,590",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/813IbZitr5L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GV3VYZM6?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T17:22:35.194Z"
   }
 ]
