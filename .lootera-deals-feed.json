@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CQ4HSR2D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Noise Twist Go Round dial Smartwatch with BT Calling, 1.39&#34; Display, Metal Build, 100+ Watch Faces, IP68, Sleep Tracking, 100+ Sports...",
+    "description": "",
+    "dealPrice": 1899,
+    "mrp": 4999,
+    "savings": 3100,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "58,413",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81oS2scJ5GL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CQ4HSR2D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T11:07:20.165Z"
+  },
+  {
     "id": "cue:133222",
     "type": "cuelinks",
     "source": "Denver",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2F",
     "postedAt": "2026-11-27T10:37:29.915Z"
-  },
-  {
-    "id": "cue:133019",
-    "type": "cuelinks",
-    "source": "Libas",
-    "categoryName": "Brand Offer",
-    "title": "Ethnic Fashion for Women: Stylish Finds Under Rs. 699!",
-    "description": "Get ethnic outfits without breaking the bank. Get your order delivered quickly and efficiently. Browse a fabulous selection of kurtas and more. Claim your stylish pieces now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Funder-699%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
-    "postedAt": "2026-11-27T09:52:45.240Z"
   }
 ]
