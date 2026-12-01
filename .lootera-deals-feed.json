@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FPR25FS4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "BLACK OLIVE® Portable Cordless Heating Pad for Menstrual Cramps Relief, for Stomach, 3-Speed Temperature Adjustment and 4-Speed Massage M...",
+    "description": "",
+    "dealPrice": 549,
+    "mrp": 1999,
+    "savings": 1450,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "30,351",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51T3pO9aIZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FPR25FS4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-01T10:07:18.824Z"
+  },
+  {
     "id": "amz:B095YWP668",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fperforacare.com%2Fcollections%2Fall",
     "postedAt": "2026-11-27T06:52:24.040Z"
-  },
-  {
-    "id": "amz:B0DDYZMLFQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Women's Home Flip-Flops & Slippers Winter Indoor Non-Slip Soft Fur Home Flip Flop Slides And Slippers Cute Bear Flip Flops for Women-Purp...",
-    "description": "",
-    "dealPrice": 274,
-    "mrp": 999,
-    "savings": 725,
-    "discountPct": 73,
-    "rating": null,
-    "reviewCount": "19",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61noLIFcPqL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DDYZMLFQ?tag=looteradea0b5-21",
-    "postedAt": "2026-11-27T06:52:22.149Z"
   }
 ]
