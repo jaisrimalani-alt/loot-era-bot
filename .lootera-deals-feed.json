@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FLDTJQJ8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "ETSAP (PACK OF 2) 500 ML SPRAY BOTTAL,Transparent Clear Empty Water Spray Bottles,Water Liquid Sprayer Set for Face, Hair, Garden, Saniti...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 440,
+    "savings": 291,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "1,908",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41i5Ms4OsZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FLDTJQJ8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T21:22:01.556Z"
+  },
+  {
     "id": "amz:B0FGVQBNSB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Un+bRpOvL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HN7PD99J?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T21:37:31.642Z"
-  },
-  {
-    "id": "amz:B0GDTRYXYF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "HAMMER Airflow Neo Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voice Assistan...",
-    "description": "",
-    "dealPrice": 649,
-    "mrp": 2499,
-    "savings": 1850,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "3,127",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51vASaeUnxL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GDTRYXYF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T20:52:06.260Z"
   }
 ]
