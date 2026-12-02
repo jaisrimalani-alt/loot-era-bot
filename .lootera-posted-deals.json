@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B01DGVKBC6",
-    "amz:B0GFLNQHGK",
     "amz:B0FMR7GHFF",
     "cue:132504",
     "amz:B08X1HCVWF",
@@ -599,15 +597,17 @@
     "amz:B0BW3RBC3K",
     "cue:133303",
     "amz:B0H751H8RS",
-    "cue:133313"
+    "cue:133313",
+    "amz:B0G25M2NXY",
+    "cue:133311"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 4,
   "recentCuelinksBrands": [
-    "HealthKart",
     "Muscleblaze",
     "HealthKart",
     "Strch",
     "Firstcry",
+    "R for Rabbit",
     "R for Rabbit"
   ],
   "postedSocialIds": [],
