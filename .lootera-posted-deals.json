@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0FY67CG6W",
-    "amz:B0GN7Y3CB1",
     "amz:B09DPZFXMQ",
     "amz:B09RV5JVMM",
     "amz:B0GD7VF6T4",
@@ -599,15 +597,17 @@
     "amz:B0FB8VST2G",
     "cue:133256",
     "amz:B0F63BY6LT",
-    "cue:133261"
+    "cue:133261",
+    "amz:B0C65RV6WH",
+    "cue:133258"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 5,
   "recentCuelinksBrands": [
-    "HealthKart",
     "Beyoung",
     "Muscleblaze",
     "R for Rabbit",
     "Libas",
+    "Muscleblaze",
     "Muscleblaze"
   ],
   "postedSocialIds": [],
