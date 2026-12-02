@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0G2BZQNYY",
-    "amz:B0C65RV6WH",
     "amz:B0F7HCGKR3",
     "amz:B0FB8VST2G",
     "amz:B0HGG3M3S5",
@@ -599,13 +597,15 @@
     "amz:B0CQ4KTCH1",
     "cue:133242",
     "amz:B0H6RYY9GJ",
-    "cue:133241"
+    "cue:133241",
+    "amz:B0BNHD7MM3",
+    "cue:133249"
   ],
-  "categoryIndex": 4,
+  "categoryIndex": 5,
   "recentCuelinksBrands": [
-    "Gonoise",
     "Denver",
     "Denver",
+    "HealthKart",
     "HealthKart",
     "HealthKart",
     "HealthKart"
