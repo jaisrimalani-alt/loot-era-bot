@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FNWNZZ1B",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Samsung Galaxy Tab S10 Lite [Smartchoice], 10.9-inch (27.7 CM), LCD Display, 6GB RAM, 128GB ROM, Wi-Fi, Dual Speakers, S Pen, Gray, AI En...",
+    "description": "",
+    "dealPrice": 32859,
+    "mrp": 57999,
+    "savings": 25140,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "710",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61CEEuPRM9L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FNWNZZ1B?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T14:07:34.631Z"
+  },
+  {
     "id": "amz:B078XJ45KB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61FCCiTqY4L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FQPDGX5D?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T14:37:04.205Z"
-  },
-  {
-    "id": "amz:B0H4MB7J19",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "RERANT Wall Mounted Soap Holder Box with Lid and Pull-Out Drain Tray, Adhesive Wall Installation Soap Case with Hook, Bathroom Bar Soap S...",
-    "description": "",
-    "dealPrice": 169,
-    "mrp": 599,
-    "savings": 430,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "283",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51bIyLGKNEL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4MB7J19?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T14:22:06.569Z"
   }
 ]
