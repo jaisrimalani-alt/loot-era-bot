@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H63CZQ2R",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "LUMONY® Spray Bottle 300ml-Refillable Empty Mist Water Spray Bottle for Taming Hair in Morning, Hairstyling, Plants, Hair, Face, Garden, ...",
+    "description": "",
+    "dealPrice": 179,
+    "mrp": 599,
+    "savings": 420,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "1,590",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41Y24yw6paL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H63CZQ2R?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T23:07:01.777Z"
+  },
+  {
     "id": "amz:B0HBBGL6C2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/614fZ-1+aQL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2H8SGPR?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T01:37:23.411Z"
-  },
-  {
-    "id": "amz:B0DR5T2DVP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "3 Pieces Kids Unicorn Watch Rabbit Watch Unicorn Bracelet Waterproof Toddler Analog Watch Light Watch Unicorn Christmas Valentine Day Gif...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 1999,
-    "savings": 1600,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "784",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51PG0juxrEL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DR5T2DVP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T00:22:04.300Z"
   }
 ]
