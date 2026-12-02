@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GVT5NF8W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics Type-C Fast Charging Cable, Upto 480 Mbps, 36W Rapid Charge, 3A Output, Charge & Sync Data Cable, 1 Meter Length, Tangle-Free D...",
+    "description": "",
+    "dealPrice": 109,
+    "mrp": 399,
+    "savings": 290,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "604",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ORJVB+IFL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GVT5NF8W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T19:37:03.802Z"
+  },
+  {
     "id": "amz:B0GCNF4KXH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71WKx0Jqf1L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H2Q5N3KS?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T19:52:23.684Z"
-  },
-  {
-    "id": "amz:B0F43W1KL1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Optimus 2 Pro Smart Watch,1.43'' AMOLED Display, Advanced Blazing Fast UI, AOD, Metal Case, IP68 Water & Dust Resistant, Single Sync BT C...",
-    "description": "",
-    "dealPrice": 2205,
-    "mrp": 4499,
-    "savings": 2294,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "104",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71rN6gIfPzL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F43W1KL1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T19:36:49.980Z"
   }
 ]
