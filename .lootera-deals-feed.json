@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01DGVKBC6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "FEDUS Cat6 Ethernet Cable, 10M High Speed 550MHZ / 10 Gigabit Speed UTP LAN Cable, Network Cable Internet Cable RJ45 Cable LAN Wire, Patc...",
+    "description": "",
+    "dealPrice": 289,
+    "mrp": 499,
+    "savings": 210,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "21,717",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81sGkqckhDL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01DGVKBC6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T13:36:57.065Z"
+  },
+  {
     "id": "amz:B0GFLNQHGK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81nj6IlZpVL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07MDGSP8F?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T14:07:06.986Z"
-  },
-  {
-    "id": "amz:B0HKY1SS74",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "KROYWEN Eye Washer Cups for Daily Eye Cleaning - Eye Wash Cup with Pump, Netra Shuddhi Cup, Portable Eyewash Cup for Eye Wash, Dust and D...",
-    "description": "",
-    "dealPrice": 99,
-    "mrp": 499,
-    "savings": 400,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "51",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71qbRKvVhWL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HKY1SS74?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T13:52:30.857Z"
   }
 ]
