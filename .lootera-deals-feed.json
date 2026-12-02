@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133252",
+    "type": "cuelinks",
+    "source": "Beyoung",
+    "categoryName": "Brand Offer",
+    "title": "Big Savings Alert: Flat ₹250 Off on Prepaid Orders of ₹1999+!",
+    "description": "Claim ₹250 off on your purchase. Applies to men's shirts, t-shirts, jeans, and joggers. Only for prepaid orders. Available on stylish jackets and comfortable sweatshirts too!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "FLASH250",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
+    "postedAt": "2026-12-02T06:37:21.119Z"
+  },
+  {
     "id": "cue:133240",
     "type": "cuelinks",
     "source": "HealthKart",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71UF5PJFPwL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H3KYYLJY?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T04:22:12.917Z"
-  },
-  {
-    "id": "amz:B0FS1VB862",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "ShineXPro Microfiber Cleaning Cloth Roll, 20Pcs, 4000 Times Washable - 10X Cheaper Than Paper Kitchen Towel Roll - Ultra Absorbent Lint F...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 500,
-    "savings": 201,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "3,176",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81zwlei7RyL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FS1VB862?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T04:06:51.153Z"
   }
 ]
