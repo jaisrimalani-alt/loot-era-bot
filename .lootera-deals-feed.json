@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09DPZFXMQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Premium Series Analog-Digital Wrist Watches for Men CT_IGP",
+    "description": "",
+    "dealPrice": 996,
+    "mrp": 3999,
+    "savings": 3003,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "1,476",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71RlAIwzj5L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09DPZFXMQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T08:52:11.520Z"
+  },
+  {
     "id": "cue:133237",
     "type": "cuelinks",
     "source": "HealthKart",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71R7AfsSLuL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BQRNY6FM?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T09:07:32.634Z"
-  },
-  {
-    "id": "amz:B0F7Y67F6C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt Rockerz 113, 40H Battery, Dual Pair, Fast Charge, ENx Tech, App Support, Magnetic Buds, Bluetooth Neckband, Wireless with Mic in Ear...",
-    "description": "",
-    "dealPrice": 899,
-    "mrp": 2490,
-    "savings": 1591,
-    "discountPct": 64,
-    "rating": null,
-    "reviewCount": "15,562",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61FSJbnM3rL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F7Y67F6C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T08:52:20.282Z"
   }
 ]
