@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FTT242GR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Sounce Headphone Carry Case Compatible with Sony WH-CH720N, Hard EVA Protective Travel Storage Case, Shock-Resistant Shell for Protection...",
+    "description": "",
+    "dealPrice": 209,
+    "mrp": 999,
+    "savings": 790,
+    "discountPct": 79,
+    "rating": null,
+    "reviewCount": "1,744",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Pf+xsDgJL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FTT242GR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T12:52:06.943Z"
+  },
+  {
     "id": "amz:B0G5XYNDGL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/4125gF+XmHL._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07VKM2HR5?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T13:06:57.536Z"
-  },
-  {
-    "id": "amz:B07XCM6T4N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "STRIFF Adjustable Laptop Tabletop Stand Patented Riser Ventilated Portable Foldable Compatible with MacBook Notebook Tablet Tray Desk Tab...",
-    "description": "",
-    "dealPrice": 249,
-    "mrp": 1499,
-    "savings": 1250,
-    "discountPct": 83,
-    "rating": null,
-    "reviewCount": "55,933",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Zf9uUp+GL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07XCM6T4N?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T12:51:57.963Z"
   }
 ]
