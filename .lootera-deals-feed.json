@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CND1Q7T2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "AKANSHA Keshprapti Ayurvedic Non Sticky Anti Dandruff Hair Fall Control Hair Oil (100ML)",
+    "description": "",
+    "dealPrice": 111,
+    "mrp": 185,
+    "savings": 74,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "328",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61VxCGBiz9L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CND1Q7T2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T02:52:04.669Z"
+  },
+  {
     "id": "amz:B097JJ2CK6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
     "postedAt": "2026-12-01T00:52:12.290Z"
-  },
-  {
-    "id": "amz:B0CVS3V7MH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Memory Foam Shoe Insoles for Men & Women | Shock Absorbing Orthotic Insoles with Arch Support | Anti-Slip Soft Cushioned Trim-to-Fit Spor...",
-    "description": "",
-    "dealPrice": 249,
-    "mrp": 999,
-    "savings": 750,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "1,985",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71i4OGI35AL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CVS3V7MH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T00:52:03.434Z"
   }
 ]
