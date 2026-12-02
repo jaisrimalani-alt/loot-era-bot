@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133237",
+    "type": "cuelinks",
+    "source": "HealthKart",
+    "categoryName": "Brand Offer",
+    "title": "Save ₹150 with 10% Cashback on 1kg Protein – Shop Today!",
+    "description": "Don’t wait—this is a limited-time promotion! Buy 1kg Protein online for ₹150 off. Redeem this offer by entering coupon code. Plus, enjoy an extra 10% cashback!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "HMHK",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Ftop-1kg-proteins",
+    "postedAt": "2026-12-02T08:37:19.298Z"
+  },
+  {
     "id": "cue:133257",
     "type": "cuelinks",
     "source": "Muscleblaze",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61FSJbnM3rL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F7Y67F6C?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T08:52:20.282Z"
-  },
-  {
-    "id": "amz:B0GQSRQRF8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Gel Insole for Shoes | Dual Gel Technology for All Day Comfort | Trimmable Sole for Walking, Running, Sports, Formal and Safety Shoes (Si...",
-    "description": "",
-    "dealPrice": 395,
-    "mrp": 1299,
-    "savings": 904,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "12,937",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81JKYjlviJL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GQSRQRF8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T08:22:04.553Z"
   }
 ]
