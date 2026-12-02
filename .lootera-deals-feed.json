@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G5XYNDGL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Naturaltein Magnesium Glycinate 1200mg (150mg Elemental) | Chelated High Absorption Magnesium | Supports Sleep Quality & Normal Muscle Fu...",
+    "description": "",
+    "dealPrice": 349,
+    "mrp": 800,
+    "savings": 451,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "1,734",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71PKtPiCetL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G5XYNDGL?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T12:37:06.052Z"
+  },
+  {
     "id": "amz:B09RV5JVMM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Zf9uUp+GL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07XCM6T4N?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T12:51:57.963Z"
-  },
-  {
-    "id": "amz:B0FLF44GTQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports Modes, IP68, HR, Sp...",
-    "description": "",
-    "dealPrice": 1390,
-    "mrp": 6999,
-    "savings": 5609,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "27,677",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71UdDIKDlEL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FLF44GTQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T12:37:06.510Z"
   }
 ]
