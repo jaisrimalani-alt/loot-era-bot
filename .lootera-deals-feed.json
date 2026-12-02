@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H5L55GJY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Havells 1000W Hair Dryer|Blow Dry for Men & Women|2 Temperature Settings|Travel Friendly|360° Radial Inlet| ThermoProtect Feature| HD1702",
+    "description": "",
+    "dealPrice": 697,
+    "mrp": 1295,
+    "savings": 598,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "4,215",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/7113mSeiT0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H5L55GJY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T22:37:28.442Z"
+  },
+  {
     "id": "amz:B0HK7XYC42",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51KTt7srLyL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D7S9J66J?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T23:52:21.626Z"
-  },
-  {
-    "id": "amz:B0FN7ZQ16J",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics 2.5\" SSD/HDD Enclosure, Max. 4TB Storage, Upto 5Gbps Transfer Speed, Tool-Free Slide Design, USB to Micro B Connector, Windows,...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 1299,
-    "savings": 1000,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "2,297",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61yYxfezonL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FN7ZQ16J?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T22:52:26.245Z"
   }
 ]
