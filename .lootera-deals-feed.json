@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HBKYWGL3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "LUMONY® Makeup Pouch Bag Leather Large Capacity Travel Toiletries Organizer Cosmetic Bag with Handle and Divider Multifunctional Makeup B...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 599,
+    "savings": 400,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "3,269",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81t7nzSKQ0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HBKYWGL3?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T14:22:04.532Z"
+  },
+  {
     "id": "amz:B0FNWNZZ1B",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71dKLV+N0rL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B083JXPXPZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T14:52:11.613Z"
-  },
-  {
-    "id": "amz:B0FQPDGX5D",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "ETSAP Portable Paper Soap Travel Combo - 2 Test Tubes Flower Soap Flakes & 2 Cases Scented Soap Strips - Mini Disposable Hand Wash Sheets...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 299,
-    "savings": 150,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "475",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61FCCiTqY4L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FQPDGX5D?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T14:37:04.205Z"
   }
 ]
