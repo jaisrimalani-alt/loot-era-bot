@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0GSZ8DDJX",
-    "amz:B0GCNF4KXH",
     "amz:B0GPXS6WS1",
     "amz:B0CK2DD4RN",
     "amz:B0FN89KT94",
@@ -599,16 +597,18 @@
     "cue:133240",
     "cue:133252",
     "amz:B0GMD8G6HY",
-    "cue:133260"
+    "cue:133260",
+    "amz:B0HGLRQKZW",
+    "cue:133264"
   ],
-  "categoryIndex": 2,
+  "categoryIndex": 4,
   "recentCuelinksBrands": [
     "HealthKart",
     "HealthKart",
     "HealthKart",
-    "HealthKart",
     "Beyoung",
-    "Muscleblaze"
+    "Muscleblaze",
+    "R for Rabbit"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
