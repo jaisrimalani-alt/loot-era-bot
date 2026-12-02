@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GCNF4KXH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Women's Luxury Black Analog Watch – Rose Gold Roman Numerals with Stylish Metal Chain Strap Wrist Watches for Women's & Girls&Miss&Ladies",
+    "description": "",
+    "dealPrice": 526,
+    "mrp": 1999,
+    "savings": 1473,
+    "discountPct": 74,
+    "rating": null,
+    "reviewCount": "768",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71B9Kz-L-NL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GCNF4KXH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T18:37:06.433Z"
+  },
+  {
     "id": "amz:B0GL1VW19T",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71rN6gIfPzL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F43W1KL1?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T19:36:49.980Z"
-  },
-  {
-    "id": "amz:B08M4QF7V9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Deep Moisture Body Lotion |For Dry Skin | Cushion Soft Skin| With Ceramides Hyaluron Moisture Fillers 400ml",
-    "description": "",
-    "dealPrice": 215,
-    "mrp": 535,
-    "savings": 320,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "74,401",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51ik8kWsenL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08M4QF7V9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T19:22:20.339Z"
   }
 ]
