@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3DW3ZL5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "RIXTEC PACK OF 2 Eye Mask for Sleeping with Adjustable Strap Super Soft Sleep Masks Blind Fold for Comfortable Sleep Travelling Eye Pad f...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 299,
+    "savings": 150,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "593",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51IZ1yAi5sL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3DW3ZL5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T16:07:20.079Z"
+  },
+  {
     "id": "amz:B0GL8DYJYF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/619xjIp1a1L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GK7MNLBT?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T17:52:26.778Z"
-  },
-  {
-    "id": "amz:B0GG9ZTCFG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "2-in-1 Penguin Slide for Kids with Basketball Hoop with Ball| Medium | Indoor & Outdoor | Safe for Boys & Girls | Age 2-4 Years | Easy As...",
-    "description": "",
-    "dealPrice": 1899,
-    "mrp": 5999,
-    "savings": 4100,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "5,973",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71nC0AIXhjL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GG9ZTCFG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T17:06:53.309Z"
   }
 ]
