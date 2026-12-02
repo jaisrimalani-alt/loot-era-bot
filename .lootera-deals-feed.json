@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FQNVY42Q",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Vaseline Intensive Care Cocoa Radiant Body Oil | With Cocoa Butter | Non-Greasy Formula for Dry Skin | 200 ML",
+    "description": "",
+    "dealPrice": 479,
+    "mrp": 799,
+    "savings": 320,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "419",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51RxmAxet1L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FQNVY42Q?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T21:37:27.052Z"
+  },
+  {
     "id": "amz:B0FLDTJQJ8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71vzcEJp9iL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D7MFV54Q?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T22:22:30.895Z"
-  },
-  {
-    "id": "amz:B0HN7PD99J",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Magic Eraser | Pack of 4 | No Scratch Multi-Surface Cleaning Sponge | Removes 100+ Tough Stains | Just Add Water | Walls, Kitchen, Bathro...",
-    "description": "",
-    "dealPrice": 169,
-    "mrp": 325,
-    "savings": 156,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "40",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Un+bRpOvL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HN7PD99J?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T21:37:31.642Z"
   }
 ]
