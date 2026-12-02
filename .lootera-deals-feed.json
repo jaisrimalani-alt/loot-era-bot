@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DR5T2DVP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "3 Pieces Kids Unicorn Watch Rabbit Watch Unicorn Bracelet Waterproof Toddler Analog Watch Light Watch Unicorn Christmas Valentine Day Gif...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 1999,
+    "savings": 1600,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "784",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51PG0juxrEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DR5T2DVP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T00:22:04.300Z"
+  },
+  {
     "id": "amz:B0D7S9J66J",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Vzv-rBPoL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2SHQ5XV?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T00:22:03.418Z"
-  },
-  {
-    "id": "cue:133139",
-    "type": "cuelinks",
-    "source": "Hichkie",
-    "categoryName": "Brand Offer",
-    "title": "Hichkie's Black Friday Blowout: Unlock Up to 50% Off + Extra 10% Off For Your First Order!",
-    "description": "Shop our delicious A2 Cow Ghee with discounts of up to 50%! Every customer can enjoy this fantastic deal! Apply the promo code for an extra 10% Off your 1st order. Shop freely—there's no minimum required!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "WELCOME10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fhichkie.com%2Fcollections%2Fall",
-    "postedAt": "2026-12-01T00:07:26.753Z"
   }
 ]
