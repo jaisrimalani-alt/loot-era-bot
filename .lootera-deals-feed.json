@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08FW1GJ4F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "L'Oreal Paris Extraordinary Oil Hair Serum - Heat Protection, 100ml",
+    "description": "",
+    "dealPrice": 364,
+    "mrp": 729,
+    "savings": 365,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "49,257",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51GhOWodz1L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08FW1GJ4F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T04:22:07.155Z"
+  },
+  {
     "id": "amz:B0GXBG2MNF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51wrQ-wXCtL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HG123859?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T01:22:08.534Z"
-  },
-  {
-    "id": "cue:133069",
-    "type": "cuelinks",
-    "source": "Bla Bli Blu",
-    "categoryName": "Brand Offer",
-    "title": "Get 45% Off the Goated Duo Perfume Combo Right Now!",
-    "description": "Discover an amazing 45% off instantly! Get your hands on the Duo Combo for only Rs. 1100. Perfectly crafted to leave a lasting impression. Shop now while the offer lasts!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fblabliblulife.com%2Fproducts%2Fgoated-duo",
-    "postedAt": "2026-12-01T01:07:11.407Z"
   }
 ]
