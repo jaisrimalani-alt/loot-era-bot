@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0F7HCGKR3",
-    "amz:B0FB8VST2G",
     "amz:B0HGG3M3S5",
     "amz:B0H875KBDT",
     "amz:B0FWR5HMJK",
@@ -599,12 +597,14 @@
     "amz:B0H6RYY9GJ",
     "cue:133241",
     "amz:B0BNHD7MM3",
-    "cue:133249"
+    "cue:133249",
+    "amz:B0FVM34BQM",
+    "cue:133240"
   ],
-  "categoryIndex": 5,
+  "categoryIndex": 7,
   "recentCuelinksBrands": [
     "Denver",
-    "Denver",
+    "HealthKart",
     "HealthKart",
     "HealthKart",
     "HealthKart",
