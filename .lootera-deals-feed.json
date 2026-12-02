@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B097JJ2CK6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Safari Omega spacious/large laptop backpack with Raincover, college bag, travel bag for men and women, Black, 30 Litre",
+    "description": "",
+    "dealPrice": 689,
+    "mrp": 3396,
+    "savings": 2707,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "18,582",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71maWXZscfL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B097JJ2CK6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T02:36:52.739Z"
+  },
+  {
     "id": "amz:B0DH3J6LB9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71i4OGI35AL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CVS3V7MH?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T00:52:03.434Z"
-  },
-  {
-    "id": "cue:133124",
-    "type": "cuelinks",
-    "source": "Boat",
-    "categoryName": "Brand Offer",
-    "title": "Get Ready for Cyber Monday: Up to 80% Off + Extra 5% Savings!",
-    "description": "Shop the latest boAt audio accessories at thrilling prices! Apply the coupon code for an exclusive extra 5% discount. No minimum spend needed—everyone benefits! Take action now and transform your audio lifestyle!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "CYBRMOND",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fpages%2Fcyber-monday-sale",
-    "postedAt": "2026-12-01T00:37:11.757Z"
   }
 ]
