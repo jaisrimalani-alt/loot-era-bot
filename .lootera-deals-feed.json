@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CR6JQT6F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Portronics Konnect X USB to Type C Cable with 3A Output, Fast Charging & Data Transfer, Nylon Braided, Aluminium Alloy Shell, 1M Length c...",
+    "description": "",
+    "dealPrice": 150,
+    "mrp": 599,
+    "savings": 449,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "10,776",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lJnttqcML._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CR6JQT6F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T10:51:54.969Z"
+  },
+  {
     "id": "amz:B0H4R38VQG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fdenverformen.com%2Fproducts%2Fhamilton-intense-perfume-100ml",
     "postedAt": "2026-12-01T10:37:10.892Z"
-  },
-  {
-    "id": "amz:B00CBRJ34E",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute Advansed Coco Nourish Body Lotion with Pure Coconut Milk, 400ml",
-    "description": "",
-    "dealPrice": 176,
-    "mrp": 440,
-    "savings": 264,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "70,604",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Zz+g49hvL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00CBRJ34E?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T10:37:09.370Z"
   }
 ]
