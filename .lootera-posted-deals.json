@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0FVM34BQM",
-    "amz:B0H6RYY9GJ",
     "amz:B0H3BM7WP6",
     "amz:B0GVT5NF8W",
     "amz:B0G2BZQNYY",
@@ -599,15 +597,17 @@
     "amz:B0H3BXLJ3T",
     "amz:B00J420JEC",
     "amz:B09W5LHL7G",
-    "cue:133239"
+    "cue:133239",
+    "amz:B0CQ4KTCH1",
+    "cue:133242"
   ],
-  "categoryIndex": 7,
+  "categoryIndex": 1,
   "recentCuelinksBrands": [
-    "Beyoung",
     "Hkvitals",
     "Gonoise",
     "Denver",
     "Denver",
+    "HealthKart",
     "HealthKart"
   ],
   "postedSocialIds": [],
