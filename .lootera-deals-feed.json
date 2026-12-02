@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3BXLJ3T",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Noise New Launch ColorFit Pulse Air Smartwatch with BT Calling, 1.85\" TFT Display, Lightweight 45g Design, Heart Rate & Step Tracking, Mu...",
+    "description": "",
+    "dealPrice": 1399,
+    "mrp": 4999,
+    "savings": 3600,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "8,618",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Vz7+rNAxL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3BXLJ3T?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T04:52:26.242Z"
+  },
+  {
     "id": "amz:B08FW1GJ4F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
     "postedAt": "2026-12-01T01:22:26.138Z"
-  },
-  {
-    "id": "amz:B0HG123859",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "HAMMER Airflow Go Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voice Assistant...",
-    "description": "",
-    "dealPrice": 649,
-    "mrp": 2499,
-    "savings": 1850,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "3,110",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51wrQ-wXCtL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HG123859?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T01:22:08.534Z"
   }
 ]
