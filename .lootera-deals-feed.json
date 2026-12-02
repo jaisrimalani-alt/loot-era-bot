@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01N54ZM9W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "ASIAN Wonder-13 Men's Running Shoe | Lightweight Sports Design, Soft Cushioning, Reliable Grip for Casual, Travel & Gym",
+    "description": "",
+    "dealPrice": 597,
+    "mrp": 999,
+    "savings": 402,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "114,661",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61utX8kBDlL._SL1100_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01N54ZM9W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T02:07:01.695Z"
+  },
+  {
     "id": "amz:B0G2H8SGPR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Zhri-l-nL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H25YRKN5?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T00:37:05.894Z"
-  },
-  {
-    "id": "cue:133138",
-    "type": "cuelinks",
-    "source": "Bella Vita",
-    "categoryName": "Brand Offer",
-    "title": "Black Friday Offer: Pick 4 for Rs.1499, 3 for Rs.1199, or just 2 for Rs.799!",
-    "description": "Get your hands on 4 incredible items for just Rs. 1,499. Purchase any 3 products for only Rs. 1,199. Snatch 2 items at a fantastic price of Rs. 799. Act fast—this offer won't last long!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "DEAL-ACTIVATED",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbellavitaorganic.com%2F",
-    "postedAt": "2026-12-01T00:22:06.865Z"
   }
 ]
