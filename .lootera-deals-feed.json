@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HFWWTZ1C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch with Brown Dial for Women's & Girls",
+    "description": "",
+    "dealPrice": 499,
+    "mrp": 1999,
+    "savings": 1500,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "102",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/715FnJZ3T7L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HFWWTZ1C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T13:07:07.104Z"
+  },
+  {
     "id": "amz:B0FTT242GR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71nVS0gocwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BTPKF5B1?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T13:22:04.860Z"
-  },
-  {
-    "id": "amz:B07VKM2HR5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "NIVEA Nourishing Body Milk 600ml Body Lotion with Hyaluronic Acid | 72Hr Hydration | Deep Moisture Care for Very Dry Skin | Enriched with...",
-    "description": "",
-    "dealPrice": 383,
-    "mrp": 860,
-    "savings": 477,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "68,243",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/4125gF+XmHL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07VKM2HR5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T13:06:57.536Z"
   }
 ]
