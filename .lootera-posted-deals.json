@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0H875KBDT",
-    "amz:B0FWR5HMJK",
     "amz:B0GSZ8DDJX",
     "amz:B0GCNF4KXH",
     "amz:B0GPXS6WS1",
@@ -599,16 +597,18 @@
     "cue:133249",
     "amz:B0FVM34BQM",
     "cue:133240",
-    "cue:133252"
+    "cue:133252",
+    "amz:B0GMD8G6HY",
+    "cue:133260"
   ],
-  "categoryIndex": 0,
+  "categoryIndex": 2,
   "recentCuelinksBrands": [
     "HealthKart",
     "HealthKart",
     "HealthKart",
     "HealthKart",
-    "HealthKart",
-    "Beyoung"
+    "Beyoung",
+    "Muscleblaze"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
