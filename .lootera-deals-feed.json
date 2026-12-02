@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BRL22YLB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "YOHO Drizzle Soft Slippers for Women, Mild Acupressure, Lightweight, Anti Skid & Slip, Diabetic Footwear for Woman, Home Wear Bathroom Ch...",
+    "description": "",
+    "dealPrice": 559,
+    "mrp": 1499,
+    "savings": 940,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "4,289",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BRL22YLB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T15:37:22.367Z"
+  },
+  {
     "id": "amz:B0FMR7GHFF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51+x0a5bvlL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HJ1RFP76?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T16:37:29.369Z"
-  },
-  {
-    "id": "amz:B0G9MQKMRR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "AESTHETIC Women’s Shoulder Handbag | Elegant PU Leather Tote with Chain Strap | Stylish Daily Use Purse for Office, College & Casual Outi...",
-    "description": "",
-    "dealPrice": 282,
-    "mrp": 999,
-    "savings": 717,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "705",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51ivBuhty9L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G9MQKMRR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T15:52:02.033Z"
   }
 ]
