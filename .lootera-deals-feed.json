@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DFC56YM1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Height Increase Insoles for Men & Women Soft 4-Layer Height Hoppers for Men Comfortable Breathable & Adjustable Height Insoles for Men Li...",
+    "description": "",
+    "dealPrice": 369,
+    "mrp": 999,
+    "savings": 630,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "917",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71PoGaTt13L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DFC56YM1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T10:22:05.264Z"
+  },
+  {
     "id": "cue:133293",
     "type": "cuelinks",
     "source": "Strch",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.gonoise.com%2Fcollections%2Fmetal-strap-smartwatches",
     "postedAt": "2026-12-01T10:22:04.363Z"
-  },
-  {
-    "id": "amz:B0CVN4DNWY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Portronics iKonnect C Pro Type C to 3.5 mm Audio Jack Connector with DAC Headphone Converter Adapter Compatible with iPhone 15 Pro Max/15...",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 499,
-    "savings": 270,
-    "discountPct": 54,
-    "rating": null,
-    "reviewCount": "14,532",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Lfhj2LdxL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CVN4DNWY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T10:22:02.840Z"
   }
 ]
