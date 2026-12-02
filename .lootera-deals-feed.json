@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H4R38VQG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "100W USB-A to Type-C Fast Charger & Cable Compatible with Oneplus/Oppo/Xiaomi/Realme/Samsung/Nothing/Poco/Motorola & Other Type C Devices",
+    "description": "",
+    "dealPrice": 701,
+    "mrp": 3599,
+    "savings": 2898,
+    "discountPct": 81,
+    "rating": null,
+    "reviewCount": "14,482",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/511qu7XJzNL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H4R38VQG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T10:37:24.908Z"
+  },
+  {
     "id": "amz:B0DFC56YM1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Zz+g49hvL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00CBRJ34E?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T10:37:09.370Z"
-  },
-  {
-    "id": "cue:133217",
-    "type": "cuelinks",
-    "source": "Gonoise",
-    "categoryName": "Brand Offer",
-    "title": "Metal Strap Smartwatches Up to 75% Off!",
-    "description": "Discounts up to 75% on our metal strap smartwatches. Shop popular styles starting at only Rs. 1,599! Act fast—this exclusive offer is time-sensitive. Everyone's welcome—don’t let this deal slip away!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.gonoise.com%2Fcollections%2Fmetal-strap-smartwatches",
-    "postedAt": "2026-12-01T10:22:04.363Z"
   }
 ]
