@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H624K81D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Aqueria Fresh Underarm Brightening Roll On with 5.5% AHA BHA Pack of 3 | 48H Odour Control | Flora Fragrance with 2% Niacinamide | Multi ...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 899,
+    "savings": 600,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "865",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DQq6IB2sL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H624K81D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T17:37:05.681Z"
+  },
+  {
     "id": "amz:B0DFCGB2D6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61tfrifc32L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GN36R8HW?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T19:06:49.830Z"
-  },
-  {
-    "id": "amz:B09SZKHFPJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Accuprints Pack of 25 Envelopes Wine Size - 6 by 9 inch | with 25 gold stickers",
-    "description": "",
-    "dealPrice": 294,
-    "mrp": 599,
-    "savings": 305,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "220",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61pA0FC5wVL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09SZKHFPJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T18:52:07.780Z"
   }
 ]
