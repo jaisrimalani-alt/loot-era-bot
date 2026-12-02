@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BTTNR391",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "LEDO Men's and Women's Watch Box Holder Organizer Case In 12 Slots of watches In PU Leather with Black & Gray",
+    "description": "",
+    "dealPrice": 799,
+    "mrp": 2399,
+    "savings": 1600,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "5,855",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/815s2tmyNkL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BTTNR391?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T03:06:50.729Z"
+  },
+  {
     "id": "amz:B0CND1Q7T2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81c4Cf2RIXL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BC8MH6YY?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T01:07:03.413Z"
-  },
-  {
-    "id": "cue:133091",
-    "type": "cuelinks",
-    "source": "Beyoung",
-    "categoryName": "Brand Offer",
-    "title": "Essential Black Friday Deal: Snag an Extra 10% Off Prepaid Orders!",
-    "description": "This deal welcomes both new and returning customers. Apply the coupon code to enjoy an additional 10% discount. Must be on prepaid orders only. No minimum shopping limit to worry about!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "BF10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
-    "postedAt": "2026-12-01T00:52:12.290Z"
   }
 ]
