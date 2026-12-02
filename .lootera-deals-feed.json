@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HK7XYC42",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "OGX Argan Oil of Morocco Shampoo & Conditioner Combo | 385ml Each | Smooth, Soft & Strong Hair",
+    "description": "",
+    "dealPrice": 960,
+    "mrp": 1920,
+    "savings": 960,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "12,326",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61v1WEj1sDL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HK7XYC42?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T22:22:03.322Z"
+  },
+  {
     "id": "amz:B0FQNVY42Q",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61yYxfezonL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FN7ZQ16J?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T22:52:26.245Z"
-  },
-  {
-    "id": "amz:B0D7MFV54Q",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Radiant FX2 2.04\" AMOLED Smart Watch with BT Calling, Voice Assistant, Functional Crown, Metal Alloy Case, 100+ Sports Modes, SpO2, AOD –...",
-    "description": "",
-    "dealPrice": 4999,
-    "mrp": 9995,
-    "savings": 4996,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "136",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71vzcEJp9iL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D7MFV54Q?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T22:22:30.895Z"
   }
 ]
