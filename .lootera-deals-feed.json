@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DGLQHBF9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Portronics Conch Theta C in Ear Type C Wired Earphones with in Line HD Mic, Powerful Audio, 14.2mm Driver, Unique Earbuds Design, TPE Ant...",
+    "description": "",
+    "dealPrice": 322,
+    "mrp": 799,
+    "savings": 477,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "15,833",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Bl64-+u7L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DGLQHBF9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-02T17:07:36.666Z"
+  },
+  {
     "id": "amz:B0H3DW3ZL5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uvM-Uix+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C2D7QMKV?tag=looteradea0b5-21",
     "postedAt": "2026-12-01T18:06:50.357Z"
-  },
-  {
-    "id": "amz:B0GK7MNLBT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "mCaffeine 3-in-1 Perfume Body Wash - Odour Control, 2% Salicylic acid & Long Lasting Aqua Fresh Fragrance | Exfoliates & Smoothens Skin |...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 499,
-    "savings": 200,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "1,796",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/619xjIp1a1L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GK7MNLBT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-01T17:52:26.778Z"
   }
 ]
