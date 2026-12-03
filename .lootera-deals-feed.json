@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B06ZYLFV8L",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Tucks, Medicated Cooling Pads - 100",
+    "description": "",
+    "dealPrice": 1265,
+    "mrp": 3100,
+    "savings": 1835,
+    "discountPct": 59,
+    "rating": null,
+    "reviewCount": "61,726",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hFPiddyiL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B06ZYLFV8L?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T17:06:50.700Z"
+  },
+  {
     "id": "amz:B0FY2G5SY9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fsale%2Fmb-yeast-protein",
     "postedAt": "2026-12-02T07:52:44.941Z"
-  },
-  {
-    "id": "amz:B0C65RV6WH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Black Design watch box for 12 watches (WITHOUT WATCHES)",
-    "description": "",
-    "dealPrice": 480,
-    "mrp": 2099,
-    "savings": 1619,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "116",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/818RoK4QKfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C65RV6WH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T07:52:27.008Z"
   }
 ]
