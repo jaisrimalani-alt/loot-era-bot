@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GZN2M7T7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt 2026 Launch Airdopes Joy v2, 35H Battery, Pocketable Design, ASAP™ Charge, 13mm Drivers, Easy Touch Controls, ENx™ Tech, IWP™ & App ...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 3490,
+    "savings": 2491,
+    "discountPct": 71,
+    "rating": null,
+    "reviewCount": "12,555",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51AVLHZpfWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GZN2M7T7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T07:52:22.402Z"
+  },
+  {
     "id": "cue:133350",
     "type": "cuelinks",
     "source": "World of Asaya",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Fmyprotein",
     "postedAt": "2026-12-02T05:22:28.037Z"
-  },
-  {
-    "id": "amz:B09W5LHL7G",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Lifelong PVC Hex Fixed Dumbbells Pack of 2 (2kg*2) Black Color for Home Gym Equipment Fitness Barbell|Gym Exercise|Home Workout, Gym Weig...",
-    "description": "",
-    "dealPrice": 239,
-    "mrp": 400,
-    "savings": 161,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "23,773",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51+b9IWWbjL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09W5LHL7G?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T05:22:26.550Z"
   }
 ]
