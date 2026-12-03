@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GHYBDYW5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics Wireless Mouse, 2.4GHz, 3200 DPI, 3 Buttons, Comfortable & Ergonomic, USB Nano Receiver, On/Off Switch, Power-Saving Mode, Work...",
+    "description": "",
+    "dealPrice": 249,
+    "mrp": 699,
+    "savings": 450,
+    "discountPct": 64,
+    "rating": null,
+    "reviewCount": "4,495",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51FzsqYo06L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GHYBDYW5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T22:37:19.705Z"
+  },
+  {
     "id": "amz:B0G3P9D4QK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2Fcollections%2Fall",
     "postedAt": "2026-12-02T12:07:34.132Z"
-  },
-  {
-    "id": "amz:B0G25M2NXY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Engage Brazilian Maracuja Cognac Eau De Parfum for Men 50ml|Long lasting Perfume|Amber, Leather, Oud|Tropical Brazilian EDP|Luxury Gift f...",
-    "description": "",
-    "dealPrice": 262,
-    "mrp": 525,
-    "savings": 263,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "1,581",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61hSJrVvQTL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G25M2NXY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T12:07:17.426Z"
   }
 ]
