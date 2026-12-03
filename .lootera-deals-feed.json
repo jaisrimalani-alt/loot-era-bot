@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GMJMS5DG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "TEX-RO Small Dish Drying Rack with Drainer Tray | Stainless Steel Vessel Drainer Basket for Kitchen | Utensils Drying Rack with Spout | B...",
+    "description": "",
+    "dealPrice": 496,
+    "mrp": 999,
+    "savings": 503,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "692",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ddbx5sbTL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GMJMS5DG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T14:37:04.245Z"
+  },
+  {
     "id": "cue:133375",
     "type": "cuelinks",
     "source": "Eyejack",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71kw7Pk0pAL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FB8VST2G?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T07:21:56.690Z"
-  },
-  {
-    "id": "cue:133264",
-    "type": "cuelinks",
-    "source": "R for Rabbit",
-    "categoryName": "Brand Offer",
-    "title": "Limited-Time Offer: Enjoy Up to 50% Off on 2 Packs of Breathable Diapers!",
-    "description": "Save as much as 35% on our ultra-comfortable feather diapers. Purchase 2 dippers to access a whopping 50% off your order! Simply enter the promo code at checkout to claim your discount.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "STOCKUP",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2Fcollections%2Fdiapering-essentials",
-    "postedAt": "2026-12-02T07:07:05.986Z"
   }
 ]
