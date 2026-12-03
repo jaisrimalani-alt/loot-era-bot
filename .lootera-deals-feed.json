@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08LZKPT32",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "De Jure Fitness Adjustable Ankle & Wrist Weights Pair (1KG x 2) for Men & Women | Strength Training, Walking, Running, Workout, Yoga | Co...",
+    "description": "",
+    "dealPrice": 338,
+    "mrp": 599,
+    "savings": 261,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "1,789",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51pqiDvF4sL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08LZKPT32?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T00:07:26.237Z"
+  },
+  {
     "id": "amz:B0H63CZQ2R",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61utX8kBDlL._SL1100_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01N54ZM9W?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T02:07:01.695Z"
-  },
-  {
-    "id": "amz:B0G2H8SGPR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Gel Heel cups Silicone Heel Pad for Heel Ankle Pain, Heel Spur Shoe Support Pad for Men and Women Shock Cushion Pad for Heels",
-    "description": "",
-    "dealPrice": 210,
-    "mrp": 499,
-    "savings": 289,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "1,428",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/614fZ-1+aQL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G2H8SGPR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T01:37:23.411Z"
   }
 ]
