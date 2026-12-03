@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GH39VKKG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "CMF BY Nothing Over Ear Headphone Pro, Hi-Res+LDAC|100hrs Playback|40dB ANC|5min=8hrs Charge|40mm Driver Bluetooth & Wired (Dark Grey, On...",
+    "description": "",
+    "dealPrice": 5999,
+    "mrp": 9999,
+    "savings": 4000,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "157",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71BJ97yWYgL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GH39VKKG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T21:37:03.496Z"
+  },
+  {
     "id": "amz:B00M6P68NU",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2Fboutique%2Funwrap-the-joy-of-christmas-up-to-14y%2F40861%3Fref2%3Dhomepage%26c%3DBTQXMAS",
     "postedAt": "2026-12-02T11:07:07.041Z"
-  },
-  {
-    "id": "amz:B0BW3RBC3K",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Digital Sports Stylish Multifunctional Electronic LED Black Dial Wrist Watch for Men Boys -WCH78",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 1999,
-    "savings": 1500,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "1,891",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71CxgCKczdL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BW3RBC3K?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T11:07:05.702Z"
   }
 ]
