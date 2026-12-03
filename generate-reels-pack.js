@@ -390,13 +390,11 @@ async function generateReelsPack(countOrOpts = 3) {
     if (pngCreated && ffmpegAvailable) {
       execFileSync('ffmpeg', [
         '-y',
-        '-loop', '1',
-        '-framerate', '30',
         '-i', pngPath,
         '-f', 'lavfi',
         '-i', 'anullsrc=channel_layout=stereo:sample_rate=44100',
         '-t', '7',
-        '-vf', 'scale=1080:1920,format=yuv420p',
+        '-vf', "zoompan=z='min(zoom+0.0008,1.10)':d=210:x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps=30,format=yuv420p",
         '-c:v', 'libx264',
         '-profile:v', 'high',
         '-level', '4.0',
