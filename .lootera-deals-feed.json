@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07N8GRWTZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Tommy Hilfiger Joshua Polyester Unisex 15 Inch Laptop Backpack - Black | 21 Ltr Capacity| Padded & Adjustable Strap | Water Resistant | 3...",
+    "description": "",
+    "dealPrice": 1482,
+    "mrp": 3199,
+    "savings": 1717,
+    "discountPct": 54,
+    "rating": null,
+    "reviewCount": "3,673",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51dPV+Cx7zL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07N8GRWTZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T20:37:17.113Z"
+  },
+  {
     "id": "amz:B0G4RNDJF6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71PoGaTt13L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DFC56YM1?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T10:22:05.264Z"
-  },
-  {
-    "id": "cue:133293",
-    "type": "cuelinks",
-    "source": "Strch",
-    "categoryName": "Brand Offer",
-    "title": "Strch Festive Sale: Buy 1 at Rs. 999, 2 at Rs. 1499 & 3 at just Rs. 1999!",
-    "description": "Explore our new range of activewear perfect for training. Get 10% off your first order with promo code. Don’t miss out on the best savings of the season! Be active-ready with Strch’s stylish pieces.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "NEW10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fstrch.com%2F",
-    "postedAt": "2026-12-02T10:07:02.624Z"
   }
 ]
