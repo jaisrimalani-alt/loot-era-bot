@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FY2G5SY9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Boldfit Skipping Rope for Man - Lightweight Adjustable Skipping Rope Women & Kids with Comfortable Handles, Speed Jumping Rope for Fitnes...",
+    "description": "",
+    "dealPrice": 150,
+    "mrp": 349,
+    "savings": 199,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "16,045",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61im8fKw6rL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FY2G5SY9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T16:52:21.679Z"
+  },
+  {
     "id": "amz:B0GV3X3XH7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/818RoK4QKfL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C65RV6WH?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T07:52:27.008Z"
-  },
-  {
-    "id": "cue:133261",
-    "type": "cuelinks",
-    "source": "Muscleblaze",
-    "categoryName": "Brand Offer",
-    "title": "Dive into a Deal: Extra 5% Off on Fish Oil Capsules!",
-    "description": "Buy Fish Oil capsules online for the lowest prices! This offer is available to everyone! Simply enter the code for an extra 5% off. No minimum order amount to take advantage!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "GRAB5",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fcategories%2Fvitamin-supplements%2Ffish-oil%3FnavKey%3DCL-5740",
-    "postedAt": "2026-12-02T07:37:19.556Z"
   }
 ]
