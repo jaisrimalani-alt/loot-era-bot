@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DZTNY6YM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Paris Rivoli Collection Modern Analog Watch for Men with Octagon Dial and Silicon Band-DHM1003",
+    "description": "",
+    "dealPrice": 1766,
+    "mrp": 4950,
+    "savings": 3184,
+    "discountPct": 64,
+    "rating": null,
+    "reviewCount": "1,111",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71wdsiWHGeL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DZTNY6YM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T23:52:17.845Z"
+  },
+  {
     "id": "amz:B08LHTJTBB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51mYk6bW-JL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GFLNQHGK?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T13:22:22.284Z"
-  },
-  {
-    "id": "amz:B0HFWWTZ1C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch with Brown Dial for Women's & Girls",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 1999,
-    "savings": 1500,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "102",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/715FnJZ3T7L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HFWWTZ1C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T13:07:07.104Z"
   }
 ]
