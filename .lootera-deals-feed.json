@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H21VDXZC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Carbamide Forte Charcoal Peel Off Face Mask -120g | Charcoal Face Mask with Hyaluronic Acid, Aloe Vera & Vitamin E | Hydrating & Soothing...",
+    "description": "",
+    "dealPrice": 170,
+    "mrp": 295,
+    "savings": 125,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "53",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71A23cc9yUL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H21VDXZC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T20:52:06.431Z"
+  },
+  {
     "id": "amz:B07N8GRWTZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/511qu7XJzNL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H4R38VQG?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T10:37:24.908Z"
-  },
-  {
-    "id": "amz:B0DFC56YM1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Height Increase Insoles for Men & Women Soft 4-Layer Height Hoppers for Men Comfortable Breathable & Adjustable Height Insoles for Men Li...",
-    "description": "",
-    "dealPrice": 369,
-    "mrp": 999,
-    "savings": 630,
-    "discountPct": 63,
-    "rating": null,
-    "reviewCount": "917",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71PoGaTt13L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DFC56YM1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T10:22:05.264Z"
   }
 ]
