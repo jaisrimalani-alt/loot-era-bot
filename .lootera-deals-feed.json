@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GSJRPFTQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Dekorly Artificial Potted Plants, Artificial Plastic Eucalyptus Plants Small Indoor Potted Houseplants, Small Faux Plants for Home Decor ...",
+    "description": "",
+    "dealPrice": 329,
+    "mrp": 999,
+    "savings": 670,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "14,171",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81ikqzzlHlL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GSJRPFTQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T08:06:47.779Z"
+  },
+  {
     "id": "amz:B0GZN2M7T7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61BoaOUf+KL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CQ4KTCH1?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T05:37:21.977Z"
-  },
-  {
-    "id": "cue:133239",
-    "type": "cuelinks",
-    "source": "HealthKart",
-    "categoryName": "Brand Offer",
-    "title": "Elevate Your Health: Enjoy 10% Off Myprotein Supplements!",
-    "description": "Check out unbeatable prices on Myprotein nutrition products. Get an instant 10% off when you buy online. Applicable to all shoppers! Don't miss out; this deal expires soon!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "AFMY",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Fmyprotein",
-    "postedAt": "2026-12-02T05:22:28.037Z"
   }
 ]
