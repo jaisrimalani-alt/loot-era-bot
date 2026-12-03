@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CWL7QW65",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Unicorn Toddler Bag Princess Cute Crossbody Handbags Gift for Girls",
+    "description": "",
+    "dealPrice": 375,
+    "mrp": 1499,
+    "savings": 1124,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "3,250",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41KfwLY8D+L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CWL7QW65?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T17:22:08.052Z"
+  },
+  {
     "id": "amz:B06ZYLFV8L",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61qlCHUcyRL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CK2DD4RN?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T08:07:05.679Z"
-  },
-  {
-    "id": "cue:133258",
-    "type": "cuelinks",
-    "source": "Muscleblaze",
-    "categoryName": "Brand Offer",
-    "title": "Dive into the Yeast Protein Range and Save Up to 37%!",
-    "description": "Starting at an unbeatable Rs. 1799. This fantastic offer is for everyone. Score up to 37% off on our Yeast Protein! Claim your savings now and boost your performance!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fsale%2Fmb-yeast-protein",
-    "postedAt": "2026-12-02T07:52:44.941Z"
   }
 ]
