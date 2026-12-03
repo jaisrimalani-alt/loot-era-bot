@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DH82HKNV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "IONIX Automatic Water Pressure Pump Suitable for Hot Water Circulation, Washing Machine, RO Shower, (Blue/Red Color)",
+    "description": "",
+    "dealPrice": 2879,
+    "mrp": 5999,
+    "savings": 3120,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "512",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61+8JCUnqqL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DH82HKNV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T05:37:20.308Z"
+  },
+  {
     "id": "amz:B0F5X13LMB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Vz7+rNAxL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H3BXLJ3T?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T04:52:26.242Z"
-  },
-  {
-    "id": "amz:B08FW1GJ4F",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "L'Oreal Paris Extraordinary Oil Hair Serum - Heat Protection, 100ml",
-    "description": "",
-    "dealPrice": 364,
-    "mrp": 729,
-    "savings": 365,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "49,257",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51GhOWodz1L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08FW1GJ4F?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T04:22:07.155Z"
   }
 ]
