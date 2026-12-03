@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FFBD2VLT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Chronova Analog Chronograph Watch for Men, Square Case, Glossy Sunray Dial, Tri-Subdial Layout, Luminous Hands, Date Window, Stainless St...",
+    "description": "",
+    "dealPrice": 3973,
+    "mrp": 11950,
+    "savings": 7977,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "179",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/713OdWKII4L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FFBD2VLT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T14:52:09.120Z"
+  },
+  {
     "id": "amz:B0GMJMS5DG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2F%3Fclick_id%3D6b0fbb6d95f4c9cf5b580004%26utm_campaign%3Dtrackier_2%26utm_source%3D5_301233_20261202clfg1jbt4x4f%26utm_term%3D6b0fbb6d95f4c9cf5b580004",
     "postedAt": "2026-12-02T07:21:58.815Z"
-  },
-  {
-    "id": "amz:B0FB8VST2G",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Robustt Heavy Duty Rubber Hand gloves - 1 Pair (Free Size, Multicolor) for Dishwashing, gardening, kitchen cleaning",
-    "description": "",
-    "dealPrice": 125,
-    "mrp": 249,
-    "savings": 124,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "3,466",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71kw7Pk0pAL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FB8VST2G?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T07:21:56.690Z"
   }
 ]
