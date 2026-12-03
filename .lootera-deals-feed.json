@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BRY4RJKL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "12-Slot Watch Box Organizer",
+    "description": "",
+    "dealPrice": 535,
+    "mrp": 2099,
+    "savings": 1564,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "1,001",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/818RoK4QKfL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BRY4RJKL?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T12:37:19.034Z"
+  },
+  {
     "id": "cue:133369",
     "type": "cuelinks",
     "source": "Mini Wesst",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
     "postedAt": "2026-12-02T06:37:21.119Z"
-  },
-  {
-    "id": "cue:133240",
-    "type": "cuelinks",
-    "source": "HealthKart",
-    "categoryName": "Brand Offer",
-    "title": "Limited Time: MuscleBlaze 1kg Protein at 7% Off!",
-    "description": "Supercharge your health routine with MuscleBlaze 1kg Protein on sale! Activate an additional 7% off up to Rs. 300 using the coupon code. Everyone qualifies for this amazing deal! Seize this opportunity to fuel your fitne",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "GETX",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2F1kg-biozyme-whey-protein",
-    "postedAt": "2026-12-02T06:22:17.958Z"
   }
 ]
