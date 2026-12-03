@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133351",
+    "type": "cuelinks",
+    "source": "World of Asaya",
+    "categoryName": "Brand Offer",
+    "title": "Avail Free Minis + Blush Pot on Asaya Orders Over Rs. 1299!",
+    "description": "Receive Free Minis and a Blush Pot with your Asaya order. Available on purchases above Rs. 1299 only. Browse luxurious options for every skincare concern. Shop this amazing deal now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2F%3Fclick_id%3D6b11123070cfe89b619a151c%26utm_campaign%3Dtrackier_992%26utm_medium%3Daffiliate%26utm_source%3Dcashkaro%26utm_term%3D6b11123070cfe89b619a151c",
+    "postedAt": "2026-12-03T07:07:24.604Z"
+  },
+  {
     "id": "amz:B0DH82HKNV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lWC50vu-L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00J420JEC?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T05:07:02.670Z"
-  },
-  {
-    "id": "amz:B0H3BXLJ3T",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Noise New Launch ColorFit Pulse Air Smartwatch with BT Calling, 1.85\" TFT Display, Lightweight 45g Design, Heart Rate & Step Tracking, Mu...",
-    "description": "",
-    "dealPrice": 1399,
-    "mrp": 4999,
-    "savings": 3600,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "8,618",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Vz7+rNAxL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H3BXLJ3T?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T04:52:26.242Z"
   }
 ]
