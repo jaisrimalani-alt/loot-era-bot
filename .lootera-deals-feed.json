@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133365",
+    "type": "cuelinks",
+    "source": "Bacca Bucci",
+    "categoryName": "Brand Offer",
+    "title": "Bacca Bucci Powerpuff Shoes for Women | Buy for Just Rs. 1599",
+    "description": "Get your hands on Bacca Bucci’s chic Powerpuff Shoes for merely Rs. 1599. Designed with a comfortable, breathable mesh upper. Combining retro 90’s style with today’s sneaker trends. Order today and make a fashion stateme",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbaccabucci.com%2Fproducts%2Fpowerpuff-girls-x-bacca-bucci-hero-sneakers-collection-blossom",
+    "postedAt": "2026-12-03T11:22:32.086Z"
+  },
+  {
     "id": "amz:B0H7PVRGDG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Fosr",
     "postedAt": "2026-12-02T06:07:10.078Z"
-  },
-  {
-    "id": "amz:B0BNHD7MM3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Matrix Black, Blue, White Dial, Day & Date Functioning, Stainless Steel Strap Analog Watch for Men & Women",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 2499,
-    "savings": 2200,
-    "discountPct": 88,
-    "rating": null,
-    "reviewCount": "4,258",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/816eXKgDfIL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BNHD7MM3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T06:06:53.435Z"
   }
 ]
