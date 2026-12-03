@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0BTLSPV1D",
     "amz:B0FP4S4JX2",
     "amz:B0HGDRCVNK",
     "amz:B0DDHM6D3L",
@@ -599,15 +598,16 @@
     "amz:B0BRY4RJKL",
     "amz:B0C4PVS224",
     "amz:B0DDQCB71F",
-    "cue:133373"
+    "cue:133373",
+    "cue:133375"
   ],
-  "categoryIndex": 5,
+  "categoryIndex": 6,
   "recentCuelinksBrands": [
-    "World of Asaya",
     "Plum Goodness",
     "Bacca Bucci",
     "Bacca Bucci",
     "Mini Wesst",
+    "Eyejack",
     "Eyejack"
   ],
   "postedSocialIds": [],

@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133375",
+    "type": "cuelinks",
+    "source": "Eyejack",
+    "categoryName": "Brand Offer",
+    "title": "Up to 35% Off Stylish Sunglasses for Weddings",
+    "description": "Take advantage of up to 35% savings on wedding sunglasses! Choice of trendy shades for both genders. Starting at an unbeatable Rs. 999. Shop now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eyejack.in%2Fcollections%2Fall-sunglasses-wedding",
+    "postedAt": "2026-12-03T13:37:45.322Z"
+  },
+  {
     "id": "cue:133373",
     "type": "cuelinks",
     "source": "Eyejack",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2Fcollections%2Fdiapering-essentials",
     "postedAt": "2026-12-02T07:07:05.986Z"
-  },
-  {
-    "id": "amz:B0HGLRQKZW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "DAFFODIL 3 Ply Facial Tissue Soft Pack – 500 Pulls / 1500 Sheets | Ultra Soft & Absorbent Facial Tissue | Made from Virgin Pulp | 100 Pul...",
-    "description": "",
-    "dealPrice": 169,
-    "mrp": 600,
-    "savings": 431,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "150",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61WB61TDbiL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HGLRQKZW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T07:07:04.391Z"
   }
 ]
