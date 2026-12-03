@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CXTHZDMZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch for Pair with Round Dial & Water Resistant Couple's Wrist Watches",
+    "description": "",
+    "dealPrice": 3303,
+    "mrp": 5795,
+    "savings": 2492,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "186",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81pDpWuCqsL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CXTHZDMZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T18:52:10.678Z"
+  },
+  {
     "id": "amz:B0H1M2HH35",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Ftop-1kg-proteins",
     "postedAt": "2026-12-02T08:37:19.298Z"
-  },
-  {
-    "id": "cue:133257",
-    "type": "cuelinks",
-    "source": "Muscleblaze",
-    "categoryName": "Brand Offer",
-    "title": "Grab Your Exclusive 5% Discount on MuscleBlaze Whey Protein!",
-    "description": "No minimum transaction necessary – go for it! Open to all users – join in the savings! Receive an extra 5% off right away! Deals this good don’t last forever – shop now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "BIOX",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fsale%2Fbiozyme-range",
-    "postedAt": "2026-12-02T08:22:37.845Z"
   }
 ]
