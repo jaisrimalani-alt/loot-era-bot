@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DB86NTG3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Reginald Men Apollo Face Wash for Men, 100g - Hydrating Face & Beard Wash with 8 Actives, Deep Cleansing, Acne & Tan Control, for Oily, C...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 699,
+    "savings": 300,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "468",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41qf-3UG4JL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DB86NTG3?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T21:52:09.026Z"
+  },
+  {
     "id": "amz:B0GH39VKKG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51uahYFHZ5L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H751H8RS?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T11:52:20.973Z"
-  },
-  {
-    "id": "cue:133303",
-    "type": "cuelinks",
-    "source": "Firstcry",
-    "categoryName": "Brand Offer",
-    "title": "Unwrap Savings: Flat 40% OFF on Select Christmas Items Today!",
-    "description": "Explore our festive Christmas collection and snag an amazing 40% off your order! Prices begin at Rs 319! Offers valid on stunning traditional styles. Claim your savings and brighten up your holidays!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "BTQXMAS",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2Fboutique%2Funwrap-the-joy-of-christmas-up-to-14y%2F40861%3Fref2%3Dhomepage%26c%3DBTQXMAS",
-    "postedAt": "2026-12-02T11:07:07.041Z"
   }
 ]
