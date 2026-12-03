@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FBG3W8BJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Careforce Ortho Slippers for Men Daily Use, Soft EVA Cushioned Flip Flops & Sliders with Arch Support, Anti-Slip, Lightweight & Stylish C...",
+    "description": "",
+    "dealPrice": 249,
+    "mrp": 799,
+    "savings": 550,
+    "discountPct": 69,
+    "rating": null,
+    "reviewCount": "598",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FBG3W8BJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T23:07:03.842Z"
+  },
+  {
     "id": "amz:B0C92C8MWZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71PKtPiCetL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G5XYNDGL?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T12:37:06.052Z"
-  },
-  {
-    "id": "amz:B09RV5JVMM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Dual Gel Heavy Duty Trimmable Insoles | For Loose Shoes or Replacing Existing Insoles | Thick Shoe Inserts | Extra Comfort and Support | ...",
-    "description": "",
-    "dealPrice": 689,
-    "mrp": 1699,
-    "savings": 1010,
-    "discountPct": 59,
-    "rating": null,
-    "reviewCount": "8,703",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/716Mf4sDXsL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09RV5JVMM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T12:22:02.472Z"
   }
 ]
