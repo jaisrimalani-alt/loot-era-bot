@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F5X13LMB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Organic Manjistha Powder (100gm) | Ayurvedic Herb for Skin Brightening, Pigmentation & Detox | Face Pack & Hair Growth Support | Pure Rub...",
+    "description": "",
+    "dealPrice": 145,
+    "mrp": 340,
+    "savings": 195,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "188",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/617tFpPfFwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F5X13LMB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T05:22:24.260Z"
+  },
+  {
     "id": "amz:B0HJCXTNLC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51GhOWodz1L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08FW1GJ4F?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T04:22:07.155Z"
-  },
-  {
-    "id": "amz:B0GXBG2MNF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt 2026 Launch Airdopes Plus 222 with Immersive Spatial Audio, 60 Hrs Battery, 13mm Drivers, Hearables App Support, Multi Connect, Voic...",
-    "description": "",
-    "dealPrice": 799,
-    "mrp": 2499,
-    "savings": 1700,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "9,073",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/619e8rXtoiL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GXBG2MNF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T03:52:24.828Z"
   }
 ]
