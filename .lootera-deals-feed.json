@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BYT95V22",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR EXTRA SOFT Doctor Slippers for Women Orthopedic Diabetic Pregnancy Non Slip Lightweight Comfortable Flat Casual Stylish DR Chappal...",
+    "description": "",
+    "dealPrice": 334,
+    "mrp": 999,
+    "savings": 665,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "6,893",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61FYkcz1cYL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BYT95V22?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T22:07:17.223Z"
+  },
+  {
     "id": "amz:B0DB86NTG3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2Fcollections%2Fclothing",
     "postedAt": "2026-12-02T11:52:22.761Z"
-  },
-  {
-    "id": "amz:B0H751H8RS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Xiaomi Power Bank 5i 20000mAh 67W Turbo Charging PD 3.0 & PPS|in-Built Cable|12 Layer Protection|Digital Display|Triple Output Ports|Supp...",
-    "description": "",
-    "dealPrice": 3499,
-    "mrp": 5999,
-    "savings": 2500,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "16,801",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51uahYFHZ5L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H751H8RS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T11:52:20.973Z"
   }
 ]
