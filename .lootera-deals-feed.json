@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G3P9D4QK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Ingco 20V Cordless Impact Wrench 405NM, Variable Speed 2400RPM, With 1Pcs Work Lamp, 2Pcs 2.0Ah Battery And Charger, 10Pcs Socket, 10pcs ...",
+    "description": "",
+    "dealPrice": 6914,
+    "mrp": 12609,
+    "savings": 5695,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "434",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81AJjS9NluL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G3P9D4QK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T22:21:56.082Z"
+  },
+  {
     "id": "amz:B0BYT95V22",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61hSJrVvQTL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G25M2NXY?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T12:07:17.426Z"
-  },
-  {
-    "id": "cue:133313",
-    "type": "cuelinks",
-    "source": "R for Rabbit",
-    "categoryName": "Brand Offer",
-    "title": "Amazing Deals on Kids Apparel - Save Up to 30% When You Buy 2!",
-    "description": "Shop quality kidswear and enjoy exclusive savings. Buy 2 pieces and get a whopping 30% off using promo code. Available for ages 0 to 4 years – find the perfect fit! Explore cute sleep and body suits, tops, bottoms, dress",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "DRESSUP",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2Fcollections%2Fclothing",
-    "postedAt": "2026-12-02T11:52:22.761Z"
   }
 ]
