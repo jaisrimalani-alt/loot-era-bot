@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FG2QT7H2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Rockerz 512 ANC,(~40dB) Hybrid ANC, 80H Battery, 40mm Drivers, 40ms Low Latency, ENx Tech, App Support, Bluetooth Headphones, Wirele...",
+    "description": "",
+    "dealPrice": 2699,
+    "mrp": 7990,
+    "savings": 5291,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "32,190",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61YaEO8qY6L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FG2QT7H2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T09:07:24.518Z"
+  },
+  {
     "id": "cue:133357",
     "type": "cuelinks",
     "source": "Plum Goodness",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Q2vCxG3ML._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H6RYY9GJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T05:52:20.796Z"
-  },
-  {
-    "id": "cue:133242",
-    "type": "cuelinks",
-    "source": "HealthKart",
-    "categoryName": "Brand Offer",
-    "title": "Winter Fit Fest at HealthKart: Score Up to 60% Off Protein & Supplements Today!",
-    "description": "Open to everyone—jump in! Take advantage of incredible discounts on Protein & Supplements. Enter the coupon code at payment for more savings! Limited-time only—shop smart and fast!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "BIOX",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2F",
-    "postedAt": "2026-12-02T05:37:36.203Z"
   }
 ]
