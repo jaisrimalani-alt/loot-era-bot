@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FY67CG6W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Parachute Advansed Jasmine Gold Non-Sticky Coconut Hair Oil with Vitamin E For Super Shiny Hair, 600ml",
+    "description": "",
+    "dealPrice": 258,
+    "mrp": 490,
+    "savings": 232,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "5,449",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/5109ClSswXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FY67CG6W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T18:07:25.372Z"
+  },
+  {
     "id": "amz:B0CWL7QW65",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Fbiozyme-whey-range",
     "postedAt": "2026-12-02T08:07:08.589Z"
-  },
-  {
-    "id": "amz:B0CK2DD4RN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "THEMISTO 20 Watt Mini Hot Melt Glue Gun with 10 Glue Sticks for DIY Art and Crafts…",
-    "description": "",
-    "dealPrice": 188,
-    "mrp": 499,
-    "savings": 311,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "4,963",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61qlCHUcyRL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CK2DD4RN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T08:07:05.679Z"
   }
 ]
