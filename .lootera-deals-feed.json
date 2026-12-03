@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0B2WQFHB2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Portronics Power Plate 10 Extension Board with 4 Universal Sockets, 2 Meter Long Cord, 1500 Watts, 6 Amp Multi Plug for Office & Home App...",
+    "description": "",
+    "dealPrice": 359,
+    "mrp": 699,
+    "savings": 340,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "7,963",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51ZvXlsv2gL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0B2WQFHB2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T03:21:58.873Z"
+  },
+  {
     "id": "amz:B074CZZQ8V",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/815s2tmyNkL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BTTNR391?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T03:06:50.729Z"
-  },
-  {
-    "id": "amz:B0CND1Q7T2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "AKANSHA Keshprapti Ayurvedic Non Sticky Anti Dandruff Hair Fall Control Hair Oil (100ML)",
-    "description": "",
-    "dealPrice": 111,
-    "mrp": 185,
-    "savings": 74,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "328",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61VxCGBiz9L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CND1Q7T2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T02:52:04.669Z"
   }
 ]
