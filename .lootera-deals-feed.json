@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01M61Z6ZG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Disposable White Bouffant Caps (Pack of 100) – Thick Non-Woven Hair Cover with Double Elastic, Hygienic Head Caps for Kitchen/Cooking, Sa...",
+    "description": "",
+    "dealPrice": 150,
+    "mrp": 299,
+    "savings": 149,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "9,170",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61qQDLABpML._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01M61Z6ZG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T21:07:02.916Z"
+  },
+  {
     "id": "amz:B0H21VDXZC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lJnttqcML._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CR6JQT6F?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T10:51:54.969Z"
-  },
-  {
-    "id": "amz:B0H4R38VQG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "100W USB-A to Type-C Fast Charger & Cable Compatible with Oneplus/Oppo/Xiaomi/Realme/Samsung/Nothing/Poco/Motorola & Other Type C Devices",
-    "description": "",
-    "dealPrice": 701,
-    "mrp": 3599,
-    "savings": 2898,
-    "discountPct": 81,
-    "rating": null,
-    "reviewCount": "14,482",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/511qu7XJzNL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4R38VQG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T10:37:24.908Z"
   }
 ]
