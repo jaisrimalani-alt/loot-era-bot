@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GV3X3XH7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Illuminator Leather Strap Digital Watch with Alarm, Stopwatch, World Time | for Men & Women",
+    "description": "",
+    "dealPrice": 849,
+    "mrp": 2999,
+    "savings": 2150,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "195",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DWWiROhRL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GV3X3XH7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T15:37:06.077Z"
+  },
+  {
     "id": "amz:B0FH5NGWNY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fcategories%2Fvitamin-supplements%2Ffish-oil%3FnavKey%3DCL-5740",
     "postedAt": "2026-12-02T07:37:19.556Z"
-  },
-  {
-    "id": "amz:B0F63BY6LT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Kratos K9 Selfie Stick Tripod With Light, 67 inch /170CM Reinforced Tripod for Mobile Phone, Multi-Functional Bluetooth Long Selfie Stick...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 2699,
-    "savings": 2100,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "1,306",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/617qw0QPA8L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F63BY6LT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T07:37:03.187Z"
   }
 ]
