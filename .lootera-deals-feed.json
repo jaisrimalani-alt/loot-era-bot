@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133366",
+    "type": "cuelinks",
+    "source": "Bacca Bucci",
+    "categoryName": "Brand Offer",
+    "title": "Flat 38% Off on Pickleball Sneakers!",
+    "description": "Get flat 38% discount on Pickle Series shoes. Buy now for just Rs. 2499! Show off your passion with paddle-and-ball designs. Claim your savings while stocks last!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbaccabucci.com%2Fcollections%2Fsports-and-athleisure-footwear%2Fproducts%2Fbacca-bucci-pickle-series-court-sneakers-with-ortholite-eco-insoles-copy",
+    "postedAt": "2026-12-03T11:37:47.171Z"
+  },
+  {
     "id": "cue:133365",
     "type": "cuelinks",
     "source": "Bacca Bucci",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61yl1XCjIyL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FVM34BQM?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T06:22:03.420Z"
-  },
-  {
-    "id": "cue:133249",
-    "type": "cuelinks",
-    "source": "HealthKart",
-    "categoryName": "Brand Offer",
-    "title": "Save Rs. 300 on Elite Proteins from Your Favorite Brands!",
-    "description": "Shop from top brands like Dexter Jackson, Pole Nutrition, Dennis James & Flex Wheeler. Find this offer exclusively on the HealthKart website/msite. Apply the promo code to unlock a Rs. 300 discount! Claim your savings an",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "OSR300",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Fosr",
-    "postedAt": "2026-12-02T06:07:10.078Z"
   }
 ]
