@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GD7VF6T4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Nippon Paint 450W Electric Paint Spray Gun with 900Ml Container, 2M Long Cable | Suitable for Indoor Outdoor Home & Industrial Use (Pack ...",
+    "description": "",
+    "dealPrice": 1749,
+    "mrp": 3900,
+    "savings": 2151,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "349",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71EjQY62U1L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GD7VF6T4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T23:21:47.744Z"
+  },
+  {
     "id": "amz:B0FBG3W8BJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Pf+xsDgJL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FTT242GR?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T12:52:06.943Z"
-  },
-  {
-    "id": "amz:B0G5XYNDGL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Naturaltein Magnesium Glycinate 1200mg (150mg Elemental) | Chelated High Absorption Magnesium | Supports Sleep Quality & Normal Muscle Fu...",
-    "description": "",
-    "dealPrice": 349,
-    "mrp": 800,
-    "savings": 451,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "1,734",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71PKtPiCetL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G5XYNDGL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T12:37:06.052Z"
   }
 ]
