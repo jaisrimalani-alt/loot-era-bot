@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07KB1Y75J",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Muuchstac Ocean Face Wash for Men | Fight Acne & Pimples, Brighten Skin, Clears Dirt, Oil Control, Refreshing Feel - Multi-Action Formula...",
+    "description": "",
+    "dealPrice": 135,
+    "mrp": 299,
+    "savings": 164,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "23,330",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51FodsevJrL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07KB1Y75J?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T00:37:25.107Z"
+  },
+  {
     "id": "amz:B08LZKPT32",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/616jdfyhw8L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DH3J6LB9?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T02:22:17.995Z"
-  },
-  {
-    "id": "amz:B01N54ZM9W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "ASIAN Wonder-13 Men's Running Shoe | Lightweight Sports Design, Soft Cushioning, Reliable Grip for Casual, Travel & Gym",
-    "description": "",
-    "dealPrice": 597,
-    "mrp": 999,
-    "savings": 402,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "114,661",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61utX8kBDlL._SL1100_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01N54ZM9W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T02:07:01.695Z"
   }
 ]
