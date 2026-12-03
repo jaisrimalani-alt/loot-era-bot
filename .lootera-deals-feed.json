@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C92C8MWZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Lip Care | Colour+Care Mellow Rose Tinted Lip Balm Stick | Up to 24Hr* Moisturization | with Manuka Honey | 3g",
+    "description": "",
+    "dealPrice": 174,
+    "mrp": 299,
+    "savings": 125,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "544",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51AGog+1b3L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C92C8MWZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-03T22:52:04.918Z"
+  },
+  {
     "id": "amz:B0GHYBDYW5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/716Mf4sDXsL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09RV5JVMM?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T12:22:02.472Z"
-  },
-  {
-    "id": "cue:133311",
-    "type": "cuelinks",
-    "source": "R for Rabbit",
-    "categoryName": "Brand Offer",
-    "title": "R for Rabbit Pay Day Offer: Get Up to Rs. 650 Off Now!",
-    "description": "Explore our latest range of kids' and baby care essentialsUse the promo code to enjoy savings of up to Rs. 650! This deal is open to everyonePlus, snag an additional 5% cashback on all prepaid purchases!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "PAYSAVE",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2Fcollections%2Fall",
-    "postedAt": "2026-12-02T12:07:34.132Z"
   }
 ]
