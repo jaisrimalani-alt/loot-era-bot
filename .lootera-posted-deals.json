@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0G3P9D4QK",
     "amz:B0DB86NTG3",
     "amz:B0HBBN6LHR",
     "amz:B0DSHZLRQB",
@@ -599,15 +598,16 @@
     "amz:B0HJCXTNLC",
     "amz:B0F5X13LMB",
     "amz:B0DH82HKNV",
-    "cue:133351"
+    "cue:133351",
+    "cue:133350"
   ],
-  "categoryIndex": 5,
+  "categoryIndex": 6,
   "recentCuelinksBrands": [
-    "HealthKart",
     "Strch",
     "Firstcry",
     "R for Rabbit",
     "R for Rabbit",
+    "World of Asaya",
     "World of Asaya"
   ],
   "postedSocialIds": [],

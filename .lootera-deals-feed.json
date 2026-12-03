@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133350",
+    "type": "cuelinks",
+    "source": "World of Asaya",
+    "categoryName": "Brand Offer",
+    "title": "Get Advanced Spot Targeting Gel at Rs. 509!",
+    "description": "Introducing Asaya’s Advanced Spot Targeting Gel for only Rs. 509. Fight dark spots and acne marks effectively. Unlock your skin's potential today. Claim your savings and shop with us now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2Fproducts%2Fadvanced-spot-targeting-gel",
+    "postedAt": "2026-12-03T07:22:30.834Z"
+  },
+  {
     "id": "cue:133351",
     "type": "cuelinks",
     "source": "World of Asaya",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51+b9IWWbjL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09W5LHL7G?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T05:22:26.550Z"
-  },
-  {
-    "id": "amz:B00J420JEC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "The Original Scrub Daddy - FlexTexture Sponge, Soft in Warm Water, Firm in Cold, Deep Cleaning, Dishwasher Safe, Multi-use, Scratch Free,...",
-    "description": "",
-    "dealPrice": 219,
-    "mrp": 499,
-    "savings": 280,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "3,287",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71lWC50vu-L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00J420JEC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T05:07:02.670Z"
   }
 ]
