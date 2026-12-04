@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0HJCYDL6H",
-    "amz:B0BG8LZNYL",
     "cue:132587",
     "amz:B0GFN87SXK",
     "amz:B0CN3B5GQJ",
@@ -599,16 +597,18 @@
     "cue:133467",
     "amz:B0FR9GSWR8",
     "cue:133473",
-    "amz:B0DB5XSKLJ"
+    "amz:B0DB5XSKLJ",
+    "amz:B0FP4S4JX2",
+    "cue:133481"
   ],
-  "categoryIndex": 5,
+  "categoryIndex": 7,
   "recentCuelinksBrands": [
-    "HealthKart",
     "Shapercult",
     "Shapercult",
     "Shapercult",
     "Nykaa Fashion",
-    "Mymuse"
+    "Mymuse",
+    "Nykaa Fashion"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
