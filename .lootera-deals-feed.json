@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GDTSH5BW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics Wireless Mouse, Dual Mode 2.4GHz + BT, Up to 1600 DPI, USB Nano Receiver, Lightweight Design, Multicolor LED Lights, Rechargeab...",
+    "description": "",
+    "dealPrice": 411,
+    "mrp": 799,
+    "savings": 388,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "10,440",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51ItzIBMg6L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GDTSH5BW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T15:22:03.339Z"
+  },
+  {
     "id": "amz:B0DTTR9SVC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eyejack.in%2Fcollections%2Fall-sunglasses-wedding",
     "postedAt": "2026-12-03T13:37:45.322Z"
-  },
-  {
-    "id": "cue:133373",
-    "type": "cuelinks",
-    "source": "Eyejack",
-    "categoryName": "Brand Offer",
-    "title": "Discover 2 Pairs of Eyewear for Just Rs. 799!",
-    "description": "2 stylish eyewear for Rs. 799! Pick your favorites from eyeglasses to sunglasses. Affordable fashion perfect for everyone! Don't miss out, order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eyejack.in%2Fcollections%2Funder-799",
-    "postedAt": "2026-12-03T13:22:27.878Z"
   }
 ]
