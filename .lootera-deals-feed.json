@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CLRCTC58",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Crest 1.43” AMOLED Smart Watch with BT Calling, AI Morning Briefs, Functional Crown, Health Tracking, Aluminium Body, 100+ Sports Modes, ...",
+    "description": "",
+    "dealPrice": 4724,
+    "mrp": 11995,
+    "savings": 7271,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "1,051",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/719RiDAGXtL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CLRCTC58?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T15:37:07.811Z"
+  },
+  {
     "id": "amz:B0GDTSH5BW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71ddbx5sbTL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GMJMS5DG?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T14:37:04.245Z"
-  },
-  {
-    "id": "cue:133375",
-    "type": "cuelinks",
-    "source": "Eyejack",
-    "categoryName": "Brand Offer",
-    "title": "Up to 35% Off Stylish Sunglasses for Weddings",
-    "description": "Take advantage of up to 35% savings on wedding sunglasses! Choice of trendy shades for both genders. Starting at an unbeatable Rs. 999. Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eyejack.in%2Fcollections%2Fall-sunglasses-wedding",
-    "postedAt": "2026-12-03T13:37:45.322Z"
   }
 ]
