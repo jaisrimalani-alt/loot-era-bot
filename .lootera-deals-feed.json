@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FM37T5JX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Rockerz 301 ANC, (~30dB) ANC, 13mm Drivers,ENx, 40ms Low Latency, Hall Switch, App Support, Bluetooth Neckband, Wireless with Mic Ea...",
+    "description": "",
+    "dealPrice": 1299,
+    "mrp": 3490,
+    "savings": 2191,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "47,731",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61rXeQIF0XL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FM37T5JX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T13:22:02.672Z"
+  },
+  {
     "id": "cue:133481",
     "type": "cuelinks",
     "source": "Nykaa Fashion",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbaccabucci.com%2Fcollections%2Fsports-and-athleisure-footwear%2Fproducts%2Fbacca-bucci-pickle-series-court-sneakers-with-ortholite-eco-insoles-copy",
     "postedAt": "2026-12-03T11:37:47.171Z"
-  },
-  {
-    "id": "cue:133365",
-    "type": "cuelinks",
-    "source": "Bacca Bucci",
-    "categoryName": "Brand Offer",
-    "title": "Bacca Bucci Powerpuff Shoes for Women | Buy for Just Rs. 1599",
-    "description": "Get your hands on Bacca Bucci’s chic Powerpuff Shoes for merely Rs. 1599. Designed with a comfortable, breathable mesh upper. Combining retro 90’s style with today’s sneaker trends. Order today and make a fashion stateme",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbaccabucci.com%2Fproducts%2Fpowerpuff-girls-x-bacca-bucci-hero-sneakers-collection-blossom",
-    "postedAt": "2026-12-03T11:22:32.086Z"
   }
 ]
