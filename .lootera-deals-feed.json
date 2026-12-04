@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07WYJVMY6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "iQOO Z11 Lite 44W 5G (Midnight Blue, 4GB RAM, 64GB Storage)",
+    "description": "",
+    "dealPrice": 17499,
+    "mrp": 30999,
+    "savings": 13500,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "309",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51XJr6CKc8L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07WYJVMY6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T15:52:30.872Z"
+  },
+  {
     "id": "amz:B0CLRCTC58",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/713OdWKII4L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FFBD2VLT?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T14:52:09.120Z"
-  },
-  {
-    "id": "amz:B0GMJMS5DG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "TEX-RO Small Dish Drying Rack with Drainer Tray | Stainless Steel Vessel Drainer Basket for Kitchen | Utensils Drying Rack with Spout | B...",
-    "description": "",
-    "dealPrice": 496,
-    "mrp": 999,
-    "savings": 503,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "692",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71ddbx5sbTL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GMJMS5DG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T14:37:04.245Z"
   }
 ]
