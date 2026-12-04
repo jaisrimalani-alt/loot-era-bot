@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133439",
+    "type": "cuelinks",
+    "source": "Shapercult",
+    "categoryName": "Brand Offer",
+    "title": "Flat 18% Off on Stunning High Waist Shaper Shorts Today!",
+    "description": "Snag a fantastic 18% off on our trendy High Waist Shaper Shorts. Price slashed to just Rs. 1299! Take your pick between upper knee or upper thigh fit. Shop now and transform your wardrobe!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshapercult.com%2Fproducts%2Fshapercult-essentials-all-day-every-way-high-waist-shaper-short",
+    "postedAt": "2026-12-04T09:37:24.800Z"
+  },
+  {
     "id": "amz:B0G1GZ7N55",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B074CZZQ8V?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T03:07:18.519Z"
-  },
-  {
-    "id": "amz:B09RWYBVYG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Watches for Women Round Studded Dial |Analogue Quartz Movemnet Ladies Watch|Long Battery Life|Stainless Steel Adjustable Bracelet Chain S...",
-    "description": "",
-    "dealPrice": 478,
-    "mrp": 1499,
-    "savings": 1021,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "1,058",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61qYtv3izsL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09RWYBVYG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T01:07:26.254Z"
   }
 ]
