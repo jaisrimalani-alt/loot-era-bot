@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DZ2XKDCB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Amazon Basics Unisex Faux Leather Watch Organiser Box with 12 Slots |Watch Organizer with Transparent Lid (Black)",
+    "description": "",
+    "dealPrice": 744,
+    "mrp": 1899,
+    "savings": 1155,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "1,227",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81fNtaFkn+L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DZ2XKDCB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T08:07:01.253Z"
+  },
+  {
     "id": "amz:B0DJBV4BCP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51pqiDvF4sL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08LZKPT32?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T00:07:26.237Z"
-  },
-  {
-    "id": "amz:B0H63CZQ2R",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "LUMONY® Spray Bottle 300ml-Refillable Empty Mist Water Spray Bottle for Taming Hair in Morning, Hairstyling, Plants, Hair, Face, Garden, ...",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 599,
-    "savings": 420,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "1,590",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41Y24yw6paL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H63CZQ2R?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T23:07:01.777Z"
   }
 ]
