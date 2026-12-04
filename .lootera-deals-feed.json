@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7NSFNT6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "SAKIT MFi Certified 27W Type C to Lightning Super Fast Charging Cable, High-Speed Data Sync, Durable Type C to iPhone Charger Cord,1M (3....",
+    "description": "",
+    "dealPrice": 300,
+    "mrp": 1900,
+    "savings": 1600,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "31,339",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/617KjRh+YwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7NSFNT6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T03:52:06.049Z"
+  },
+  {
     "id": "amz:B0BD7YHZWT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Bl64-+u7L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DGLQHBF9?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T17:07:36.666Z"
-  },
-  {
-    "id": "amz:B0H3DW3ZL5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "RIXTEC PACK OF 2 Eye Mask for Sleeping with Adjustable Strap Super Soft Sleep Masks Blind Fold for Comfortable Sleep Travelling Eye Pad f...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 299,
-    "savings": 150,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "593",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51IZ1yAi5sL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H3DW3ZL5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T16:07:20.079Z"
   }
 ]
