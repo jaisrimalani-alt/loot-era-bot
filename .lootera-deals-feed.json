@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CN3B5GQJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "AKANSHA Keshajyoti Natural Ayurvedic Deep Nourishing Liquid Shampoo, 1 Count",
+    "description": "",
+    "dealPrice": 191,
+    "mrp": 330,
+    "savings": 139,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "562",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61UQTwbpnsL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CN3B5GQJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T16:21:49.841Z"
+  },
+  {
     "id": "amz:B0CN3GFGWJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61DWWiROhRL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GV3X3XH7?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T15:37:06.077Z"
-  },
-  {
-    "id": "amz:B0FH5NGWNY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Seagate One Touch 8TB External Hard Drive Desktop HDD - USB-C, for Windows and Mac, with 3 yr Data Rescue Recovery Services, (STNB8000400)",
-    "description": "",
-    "dealPrice": 27498,
-    "mrp": 49999,
-    "savings": 22501,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "22,470",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71tFmy7lKvL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FH5NGWNY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T15:22:33.372Z"
   }
 ]
