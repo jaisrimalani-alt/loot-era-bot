@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BD7YHZWT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Memory Foam Shoe Insoles for Men and Women | Soft Cushioned Inserts for Long Standing and Walking | Supports Heel and Arch | Shock Absorb...",
+    "description": "",
+    "dealPrice": 178,
+    "mrp": 336,
+    "savings": 158,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "2,994",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Nbh5ptH8L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BD7YHZWT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T03:07:25.728Z"
+  },
+  {
     "id": "amz:B01L8ZNWN2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51IZ1yAi5sL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H3DW3ZL5?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T16:07:20.079Z"
-  },
-  {
-    "id": "amz:B0GL8DYJYF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "OnePlus Half in-Ear Wired Digital Earphones Lite Type-C MH136 White in",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 999,
-    "savings": 400,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "476",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51QSQ6W5yHL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GL8DYJYF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T15:52:39.008Z"
   }
 ]
