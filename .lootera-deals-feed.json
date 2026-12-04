@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CN3GFGWJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "AKANSHA Liquid Nabakuntal Men and Women Nourishing Stengthening Hair Tonic Spa Treatment",
+    "description": "",
+    "dealPrice": 241,
+    "mrp": 465,
+    "savings": 224,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "662",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Ne5PWxakL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CN3GFGWJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T16:06:59.594Z"
+  },
+  {
     "id": "amz:B07WYJVMY6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71tFmy7lKvL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FH5NGWNY?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T15:22:33.372Z"
-  },
-  {
-    "id": "amz:B0FFBD2VLT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Chronova Analog Chronograph Watch for Men, Square Case, Glossy Sunray Dial, Tri-Subdial Layout, Luminous Hands, Date Window, Stainless St...",
-    "description": "",
-    "dealPrice": 3973,
-    "mrp": 11950,
-    "savings": 7977,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "179",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/713OdWKII4L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FFBD2VLT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T14:52:09.120Z"
   }
 ]
