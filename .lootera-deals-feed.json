@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C376RWQP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics-NS1000 Laptop Stand Featuring Foldable Design, Anti-Slip Silicone Rubber Pads, Supports Maximum of 5kgs Weight, 6 Adjustable Le...",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 1399,
+    "savings": 1170,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "6,094",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51B4emQb6yL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C376RWQP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T19:52:28.127Z"
+  },
+  {
     "id": "amz:B0GR5MB17T",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/713b-sWx7hL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D14ST4PJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T19:07:05.844Z"
-  },
-  {
-    "id": "amz:B0CXTHZDMZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch for Pair with Round Dial & Water Resistant Couple's Wrist Watches",
-    "description": "",
-    "dealPrice": 3303,
-    "mrp": 5795,
-    "savings": 2492,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "186",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81pDpWuCqsL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CXTHZDMZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T18:52:10.678Z"
   }
 ]
