@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BG8LZNYL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Portronics Toad One Bluetooth Mouse with 2.4 GHz & BT 5.3 Dual Wireless, 6 Buttons, Rechargeable, RGB Lights, Connect 3 Devices, Ergonomi...",
+    "description": "",
+    "dealPrice": 459,
+    "mrp": 1499,
+    "savings": 1040,
+    "discountPct": 69,
+    "rating": null,
+    "reviewCount": "10,787",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51hZtBRUFBL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BG8LZNYL?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T14:07:25.195Z"
+  },
+  {
     "id": "amz:B0D37LQZBY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/818RoK4QKfL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BRY4RJKL?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T12:37:19.034Z"
-  },
-  {
-    "id": "cue:133369",
-    "type": "cuelinks",
-    "source": "Mini Wesst",
-    "categoryName": "Brand Offer",
-    "title": "Miniwesst Black Friday Sale | 60% Off Sitewide",
-    "description": "Experience sitewide savings of 60% on all Miniwesst products. Dive into our array of fashionable bags: from totes to duffle bags. Limited time offer—don’t miss out! Claim your savings now and define your style!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fminiwesst.com%2F%3Fclick_id%3D6b1155ca96dc84618e8238cd%26utm_campaign%3Dtrackier_4768_495_20261203clxpwgknr1gbapr25_affiliate_launch%26utm_content%3Daffiliate_banner%26utm_medium%3Daffiliate_cashback%26utm_source%3Danalyticsclouds",
-    "postedAt": "2026-12-03T11:52:33.414Z"
   }
 ]
