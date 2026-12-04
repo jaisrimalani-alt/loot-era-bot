@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DZNKWTKV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Paris Bercy Collection Modern Chronograph Watch for Men with Square Dial and Silicon Band-DHM1001",
+    "description": "",
+    "dealPrice": 2343,
+    "mrp": 5450,
+    "savings": 3107,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "2,715",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/6183UCgTi-L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DZNKWTKV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T04:07:22.077Z"
+  },
+  {
     "id": "amz:B0H7NSFNT6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41vAgyMufhL._SL1024_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DFCGB2D6?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T17:21:55.867Z"
-  },
-  {
-    "id": "amz:B0DGLQHBF9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Portronics Conch Theta C in Ear Type C Wired Earphones with in Line HD Mic, Powerful Audio, 14.2mm Driver, Unique Earbuds Design, TPE Ant...",
-    "description": "",
-    "dealPrice": 322,
-    "mrp": 799,
-    "savings": 477,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "15,833",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Bl64-+u7L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DGLQHBF9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T17:07:36.666Z"
   }
 ]
