@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0G151MCJR",
-    "cue:132557",
     "amz:B0FMR16CSW",
     "cue:132559",
     "amz:B09BFV96TS",
@@ -599,15 +597,17 @@
     "amz:B0G2BZQNYY",
     "amz:B0CF1M3PF9",
     "amz:B0D8TPR7DL",
-    "cue:133397"
+    "cue:133397",
+    "amz:B0C1BQCL4P",
+    "cue:133396"
   ],
-  "categoryIndex": 2,
+  "categoryIndex": 5,
   "recentCuelinksBrands": [
-    "Bacca Bucci",
     "Bacca Bucci",
     "Mini Wesst",
     "Eyejack",
     "Eyejack",
+    "HealthKart",
     "HealthKart"
   ],
   "postedSocialIds": [],
