@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B01EXU1VLY",
-    "cue:132572",
     "amz:B0HK8MJPTQ",
     "cue:132568",
     "amz:B0GRVK2K1J",
@@ -599,15 +597,17 @@
     "amz:B0DZ2XKDCB",
     "amz:B09BFV96TS",
     "amz:B0G1GZ7N55",
-    "cue:133439"
+    "cue:133439",
+    "amz:B0FSCSQN4D",
+    "cue:133438"
   ],
-  "categoryIndex": 0,
+  "categoryIndex": 2,
   "recentCuelinksBrands": [
-    "Mini Wesst",
     "Eyejack",
     "Eyejack",
     "HealthKart",
     "HealthKart",
+    "Shapercult",
     "Shapercult"
   ],
   "postedSocialIds": [],
