@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D37LQZBY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Memory Foam Shoe Insoles, Elastic Shock Absorbing Height Increasing Sports Shoe Insoles For Men And Women Cuttable Soft Breathable Honeyc...",
+    "description": "",
+    "dealPrice": 328,
+    "mrp": 599,
+    "savings": 271,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "2,484",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71DcTqD0LXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D37LQZBY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T13:37:28.767Z"
+  },
+  {
     "id": "amz:B0FM37T5JX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fminiwesst.com%2F%3Fclick_id%3D6b1155ca96dc84618e8238cd%26utm_campaign%3Dtrackier_4768_495_20261203clxpwgknr1gbapr25_affiliate_launch%26utm_content%3Daffiliate_banner%26utm_medium%3Daffiliate_cashback%26utm_source%3Danalyticsclouds",
     "postedAt": "2026-12-03T11:52:33.414Z"
-  },
-  {
-    "id": "cue:133366",
-    "type": "cuelinks",
-    "source": "Bacca Bucci",
-    "categoryName": "Brand Offer",
-    "title": "Flat 38% Off on Pickleball Sneakers!",
-    "description": "Get flat 38% discount on Pickle Series shoes. Buy now for just Rs. 2499! Show off your passion with paddle-and-ball designs. Claim your savings while stocks last!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbaccabucci.com%2Fcollections%2Fsports-and-athleisure-footwear%2Fproducts%2Fbacca-bucci-pickle-series-court-sneakers-with-ortholite-eco-insoles-copy",
-    "postedAt": "2026-12-03T11:37:47.171Z"
   }
 ]
