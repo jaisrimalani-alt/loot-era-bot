@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DJBV4BCP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Dabur Vatika Ayurvedic Shampoo Refill Pouch - 1 l | Damage Therapy | Power of 10 Ingredients for Solving 10 Hair Problems | No Parabens |...",
+    "description": "",
+    "dealPrice": 269,
+    "mrp": 699,
+    "savings": 430,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "23,110",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71xbQR0WZFL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DJBV4BCP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T07:51:48.126Z"
+  },
+  {
     "id": "amz:B06VX8YR6Q",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41Y24yw6paL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H63CZQ2R?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T23:07:01.777Z"
-  },
-  {
-    "id": "amz:B0HBBGL6C2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensit...",
-    "description": "",
-    "dealPrice": 27999,
-    "mrp": 53000,
-    "savings": 25001,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "111",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81r-RPv-HxL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HBBGL6C2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T22:52:03.240Z"
   }
 ]
