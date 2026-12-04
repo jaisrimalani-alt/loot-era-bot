@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DP28SYQ5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Quick Shoe Cleaning Kit | Contains 150ml Foam Shoe Cleaner, 1 Medium Shoes Brush & 1 Microfiber Cleaning Cloth (Microfiber Towel) | Suita...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 699,
+    "savings": 300,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "249",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61D8KaqtL3L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DP28SYQ5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T18:22:09.760Z"
+  },
+  {
     "id": "amz:B0GR5KTPBY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81ARWrKClyL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01568SIG8?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T18:22:30.639Z"
-  },
-  {
-    "id": "amz:B0FY67CG6W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute Advansed Jasmine Gold Non-Sticky Coconut Hair Oil with Vitamin E For Super Shiny Hair, 600ml",
-    "description": "",
-    "dealPrice": 258,
-    "mrp": 490,
-    "savings": 232,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "5,449",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/5109ClSswXL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FY67CG6W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T18:07:25.372Z"
   }
 ]
