@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HNS64H7M",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Asus Expertbook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1503CVAYB-S73384WS Thin and Light Laptop (15.6 inch, Misty Grey...",
+    "description": "",
+    "dealPrice": 54490,
+    "mrp": 99990,
+    "savings": 45500,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "1",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51gEEu7splL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HNS64H7M?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T17:07:25.434Z"
+  },
+  {
     "id": "amz:B0GKGL6MM6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61hFPiddyiL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B06ZYLFV8L?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T17:06:50.700Z"
-  },
-  {
-    "id": "amz:B0FY2G5SY9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Boldfit Skipping Rope for Man - Lightweight Adjustable Skipping Rope Women & Kids with Comfortable Handles, Speed Jumping Rope for Fitnes...",
-    "description": "",
-    "dealPrice": 150,
-    "mrp": 349,
-    "savings": 199,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "16,045",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61im8fKw6rL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FY2G5SY9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T16:52:21.679Z"
   }
 ]
