@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07WMS7TWB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300 Watt, Stainless Steel Body with Auto Shut-off Feature Used for Boiling Water - (Silver)",
+    "description": "",
+    "dealPrice": 489,
+    "mrp": 1145,
+    "savings": 656,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "181,148",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51DGcy8eBCL._SL1080_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07WMS7TWB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T01:36:59.037Z"
+  },
+  {
     "id": "amz:B0CXDN7V9N",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61k9LvQXjrL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F43VMBD7?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T14:37:10.200Z"
-  },
-  {
-    "id": "amz:B0HBKYWGL3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "LUMONY® Makeup Pouch Bag Leather Large Capacity Travel Toiletries Organizer Cosmetic Bag with Handle and Divider Multifunctional Makeup B...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 599,
-    "savings": 400,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "3,269",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81t7nzSKQ0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HBKYWGL3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T14:22:04.532Z"
   }
 ]
