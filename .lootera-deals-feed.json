@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DB5XSKLJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Astor FS1 Pro Smart Watch, 1.97\" AMOLED Display, Bluetooth Calling, 100+ Sports Modes, SpO2 & Heart Rate Monitoring, Women's Health, IP68...",
+    "description": "",
+    "dealPrice": 2099,
+    "mrp": 4999,
+    "savings": 2900,
+    "discountPct": 58,
+    "rating": null,
+    "reviewCount": "2,086",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71BMeCVMZOL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DB5XSKLJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T12:52:28.967Z"
+  },
+  {
     "id": "cue:133473",
     "type": "cuelinks",
     "source": "Mymuse",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71EAZQiRqzL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DSHZLRQB?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T10:37:16.759Z"
-  },
-  {
-    "id": "amz:B0FG2QT7H2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Rockerz 512 ANC,(~40dB) Hybrid ANC, 80H Battery, 40mm Drivers, 40ms Low Latency, ENx Tech, App Support, Bluetooth Headphones, Wirele...",
-    "description": "",
-    "dealPrice": 2699,
-    "mrp": 7990,
-    "savings": 5291,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "32,190",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61YaEO8qY6L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FG2QT7H2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T09:07:24.518Z"
   }
 ]
