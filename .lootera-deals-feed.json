@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CXMCB4D5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Quick Shoe Cleaning Kit (150ml) & 1 Medium Bristle Cleaner Brush With Shoe Cleaning Foam (150ml), White Shoe Cleaning Kit, Shoe Cleaner K...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 699,
+    "savings": 300,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "948",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61TlC-wuOQL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CXMCB4D5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T17:22:21.116Z"
+  },
+  {
     "id": "amz:B0HNS64H7M",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41KfwLY8D+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CWL7QW65?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T17:22:08.052Z"
-  },
-  {
-    "id": "amz:B06ZYLFV8L",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Tucks, Medicated Cooling Pads - 100",
-    "description": "",
-    "dealPrice": 1265,
-    "mrp": 3100,
-    "savings": 1835,
-    "discountPct": 59,
-    "rating": null,
-    "reviewCount": "61,726",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61hFPiddyiL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B06ZYLFV8L?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T17:06:50.700Z"
   }
 ]
