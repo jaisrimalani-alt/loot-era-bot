@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CF1M3PF9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Flip Cover Leather Finish | Inside TPU with Card Pockets | Wallet Stand and Shock Proof | Complete Protection Flip Case for Redmi ...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "59,245",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rWAsKgNlL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CF1M3PF9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T05:06:54.125Z"
+  },
+  {
     "id": "amz:B0G2BZQNYY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61ORJVB+IFL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GVT5NF8W?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T19:37:03.802Z"
-  },
-  {
-    "id": "amz:B0GCNF4KXH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Women's Luxury Black Analog Watch – Rose Gold Roman Numerals with Stylish Metal Chain Strap Wrist Watches for Women's & Girls&Miss&Ladies",
-    "description": "",
-    "dealPrice": 526,
-    "mrp": 1999,
-    "savings": 1473,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "768",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71B9Kz-L-NL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GCNF4KXH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T18:37:06.433Z"
   }
 ]
