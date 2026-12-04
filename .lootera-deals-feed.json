@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GR5MB17T",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Garnier Men Acno Fight Gentle Cleanser Facewash | For Acne-Prone, Sensitive Male Skin | 155g",
+    "description": "",
+    "dealPrice": 189,
+    "mrp": 325,
+    "savings": 136,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "800",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71+qfs4NxVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GR5MB17T?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T18:58:45.533Z"
+  },
+  {
     "id": "amz:B0FQYT97V8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81pDpWuCqsL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CXTHZDMZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T18:52:10.678Z"
-  },
-  {
-    "id": "amz:B0H1M2HH35",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Wakefit 100% Waterproof Terry Cotton Feel Mattress Protector, King - 75x72 inch | Breathable and Hypoallergenic Ultra Soft Fitted Bed Pro...",
-    "description": "",
-    "dealPrice": 551,
-    "mrp": 1132,
-    "savings": 581,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "136,911",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81LdAi87XBL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H1M2HH35?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T18:37:21.557Z"
   }
 ]
