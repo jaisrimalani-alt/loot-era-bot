@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G48KWP3C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt BassHeads 210 Wired Earphones with 10mm Drivers, Signature Sound, in-Line Microphone, 3.5mm Jack, Voice Assistant & 120cm Cable (Act...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 599,
+    "savings": 300,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "123,101",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hbAbUHDxL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G48KWP3C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T21:36:57.679Z"
+  },
+  {
     "id": "amz:B0HJ2GLH56",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/611zKzx9XKL._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BYVV6KNT?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T19:51:54.264Z"
-  },
-  {
-    "id": "amz:B07H3K85H5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Classics Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
-    "description": "",
-    "dealPrice": 1079,
-    "mrp": 1895,
-    "savings": 816,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "25,320",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Kx6rgmlRS._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07H3K85H5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T19:45:13.274Z"
   }
 ]
