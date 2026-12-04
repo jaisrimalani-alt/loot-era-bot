@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09D8CXJ2Q",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR EXTRA SOFT Care Diabetic Orthopedic Pregnancy Flat Super Comfort Dr Flipflops and House Slippers For Women's and Girl's",
+    "description": "",
+    "dealPrice": 479,
+    "mrp": 999,
+    "savings": 520,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "61,121",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09D8CXJ2Q?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T02:06:58.804Z"
+  },
+  {
     "id": "amz:B079H9VFRR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BRL22YLB?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T15:37:22.367Z"
-  },
-  {
-    "id": "amz:B0FMR7GHFF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Cetaphil Gentle Exfoliating SA Cleanser 29ml | Daily Foaming Face Wash with Salicylic Acid, Mandelic Acid & Gluconolactone | Smooth, Even...",
-    "description": "",
-    "dealPrice": 94,
-    "mrp": 200,
-    "savings": 106,
-    "discountPct": 53,
-    "rating": null,
-    "reviewCount": "2,172",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/615jAbgKimL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FMR7GHFF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T15:22:24.701Z"
   }
 ]
