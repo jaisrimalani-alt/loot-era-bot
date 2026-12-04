@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GFN87SXK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "PHILIPS 5W VION White LED Desk Light | 3-in-1 Study & Table Lamp | EyeComfort Technology | Adjustable Design | Energy Efficient LED Lamp ...",
+    "description": "",
+    "dealPrice": 598,
+    "mrp": 1018,
+    "savings": 420,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "456",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51343DtSvAL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GFN87SXK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T14:21:48.669Z"
+  },
+  {
     "id": "amz:B0BG8LZNYL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51AMGrSb7lL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C4PVS224?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T13:07:28.346Z"
-  },
-  {
-    "id": "amz:B0BRY4RJKL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "12-Slot Watch Box Organizer",
-    "description": "",
-    "dealPrice": 535,
-    "mrp": 2099,
-    "savings": 1564,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "1,001",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/818RoK4QKfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BRY4RJKL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T12:37:19.034Z"
   }
 ]
