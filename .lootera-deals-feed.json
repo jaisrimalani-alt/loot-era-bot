@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FBFYR763",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Careforce Ortho Slippers for Women Daily Use, EVA Cushioned Anti-Slip Sliders & Flip Flops | Arch Support Chappal for Daily Comfort & All...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 799,
+    "savings": 600,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "308",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/510sE7C5XYL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FBFYR763?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T14:37:23.868Z"
+  },
+  {
     "id": "amz:B0GFN87SXK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81j08Yyt1AL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DDQCB71F?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T13:22:26.497Z"
-  },
-  {
-    "id": "amz:B0C4PVS224",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Xiaomi Mi 33W Fast Charging Cable USB C Quick Charge 4.0 Soniccharge Cord Compatible withMi, Redmi, iPhone 15 Pro Samsung Galaxy Android ...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 699,
-    "savings": 400,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "4,484",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51AMGrSb7lL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C4PVS224?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T13:07:28.346Z"
   }
 ]
