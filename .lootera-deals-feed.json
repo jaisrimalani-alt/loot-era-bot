@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CNPSMCDK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "CELLUX 2X Ultra Cover Sparkle Gold Spray Paint | DIY Quick Drying with Premium Gloss Finish for Metal Wood Wall & other Surfaces - 400 ML",
+    "description": "",
+    "dealPrice": 134,
+    "mrp": 330,
+    "savings": 196,
+    "discountPct": 59,
+    "rating": null,
+    "reviewCount": "3,542",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-wt-PN87L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CNPSMCDK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T04:36:48.696Z"
+  },
+  {
     "id": "amz:B0DGQNLJX7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/716ZNPnJKZL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GL1VW19T?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T18:22:35.935Z"
-  },
-  {
-    "id": "amz:B0H624K81D",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Aqueria Fresh Underarm Brightening Roll On with 5.5% AHA BHA Pack of 3 | 48H Odour Control | Flora Fragrance with 2% Niacinamide | Multi ...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 899,
-    "savings": 600,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "865",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61DQq6IB2sL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H624K81D?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T17:37:05.681Z"
   }
 ]
