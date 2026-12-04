@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HK8MJPTQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Aqueria B1G1 FREE Exfoliating Gel Peel Shot | Instant Tan & Dead Skin Removal | Niacinamide, Rice Water & Lactic Acid | Detan & Brighteni...",
+    "description": "",
+    "dealPrice": 395,
+    "mrp": 1998,
+    "savings": 1603,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "172",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71NNb3nCPjL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HK8MJPTQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T10:06:47.618Z"
+  },
+  {
     "id": "cue:133442",
     "type": "cuelinks",
     "source": "Shapercult",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61+8JCUnqqL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DH82HKNV?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T05:37:20.308Z"
-  },
-  {
-    "id": "amz:B0F5X13LMB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Organic Manjistha Powder (100gm) | Ayurvedic Herb for Skin Brightening, Pigmentation & Detox | Face Pack & Hair Growth Support | Pure Rub...",
-    "description": "",
-    "dealPrice": 145,
-    "mrp": 340,
-    "savings": 195,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "188",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/617tFpPfFwL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F5X13LMB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T05:22:24.260Z"
   }
 ]
