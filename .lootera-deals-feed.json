@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B073P9RLWP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch for Women with Round Dial & Water Resistant Women's Wrist Watches",
+    "description": "",
+    "dealPrice": 2239,
+    "mrp": 4995,
+    "savings": 2756,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "2,432",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Vvqb1kyNL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B073P9RLWP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T00:52:53.367Z"
+  },
+  {
     "id": "amz:B0G6RFXVVG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61bPwd6R+-L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B078XJ45KB?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T13:52:04.608Z"
-  },
-  {
-    "id": "amz:B01DGVKBC6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "FEDUS Cat6 Ethernet Cable, 10M High Speed 550MHZ / 10 Gigabit Speed UTP LAN Cable, Network Cable Internet Cable RJ45 Cable LAN Wire, Patc...",
-    "description": "",
-    "dealPrice": 289,
-    "mrp": 499,
-    "savings": 210,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "21,717",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81sGkqckhDL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01DGVKBC6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T13:36:57.065Z"
   }
 ]
