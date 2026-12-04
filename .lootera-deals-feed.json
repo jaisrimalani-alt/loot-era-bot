@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B083JXVKZF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Classics Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
+    "description": "",
+    "dealPrice": 1063,
+    "mrp": 1995,
+    "savings": 932,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "1,120",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61VzdOJJr8L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B083JXVKZF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T23:52:02.200Z"
+  },
+  {
     "id": "amz:B0GJDX22QZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51dPV+Cx7zL._SL1200_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07N8GRWTZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T20:37:17.113Z"
-  },
-  {
-    "id": "amz:B0G4RNDJF6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "DALUCI Set of 2 Metal Bathroom Corner Shelf Rack | No Drilling Self Adhesive Wall Mounted Storage Organizer for Bathroom & Kitchen | Rust...",
-    "description": "",
-    "dealPrice": 297,
-    "mrp": 699,
-    "savings": 402,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "2,623",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81VF4kpZlwL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G4RNDJF6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T20:07:09.701Z"
   }
 ]
