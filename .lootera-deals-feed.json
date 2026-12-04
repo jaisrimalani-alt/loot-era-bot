@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DTTR9SVC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "DOVE MEN+CARE CLEAN COMFORT ANTI-PERSPIRANT ROLL ON 50 ML| 48-Hour Protection, Moisturising, Alcohol-free, Clean Scent |",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 249,
+    "savings": 100,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "185",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41ndUkI-B9L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DTTR9SVC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T15:07:05.894Z"
+  },
+  {
     "id": "amz:B0FBFYR763",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eyejack.in%2Fcollections%2Funder-799",
     "postedAt": "2026-12-03T13:22:27.878Z"
-  },
-  {
-    "id": "amz:B0DDQCB71F",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Jupitor R2 Smart Watch, 1.38” TFT Display, 240 * 240 Pixel Resolution, SingleSync BT Calling, AI Voice Assistant, 100+ Sports Modes & Sma...",
-    "description": "",
-    "dealPrice": 1440,
-    "mrp": 3999,
-    "savings": 2559,
-    "discountPct": 64,
-    "rating": null,
-    "reviewCount": "663",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81j08Yyt1AL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DDQCB71F?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T13:22:26.497Z"
   }
 ]
