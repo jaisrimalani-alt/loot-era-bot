@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FQYT97V8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "SPS 13 Pockets Expanding File Folder with Buckle Closure,Label Index and Handle for A4/Foolscap/Legal Documents (Brown)",
+    "description": "",
+    "dealPrice": 298,
+    "mrp": 999,
+    "savings": 701,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "1,584",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81hj7CVwbwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FQYT97V8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T18:52:23.159Z"
+  },
+  {
     "id": "amz:B0DP28SYQ5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81LdAi87XBL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H1M2HH35?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T18:37:21.557Z"
-  },
-  {
-    "id": "amz:B01568SIG8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Gala Steel Scrubber Combo Set (Pack of 6), Stainless Steel Scrubber for Utensils, Scrubber for Kitchen",
-    "description": "",
-    "dealPrice": 130,
-    "mrp": 240,
-    "savings": 110,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "3,404",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81ARWrKClyL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01568SIG8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T18:22:30.639Z"
   }
 ]
