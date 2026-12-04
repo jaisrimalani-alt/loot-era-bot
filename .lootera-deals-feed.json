@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H8PRXFLY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Nothing Phone (4b) 5G (White, 8GB RAM, 128GB Storage) | Snapdragon 6 Gen 4 Octa-Core Processor | 50MP + 8MP Dual Rear Camera | 16MP Front...",
+    "description": "",
+    "dealPrice": 32845,
+    "mrp": 54999,
+    "savings": 22154,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "155",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51gtdr2AaoL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H8PRXFLY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T05:52:24.071Z"
+  },
+  {
     "id": "cue:133396",
     "type": "cuelinks",
     "source": "HealthKart",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51RxmAxet1L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FQNVY42Q?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T21:37:27.052Z"
-  },
-  {
-    "id": "amz:B0FLDTJQJ8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "ETSAP (PACK OF 2) 500 ML SPRAY BOTTAL,Transparent Clear Empty Water Spray Bottles,Water Liquid Sprayer Set for Face, Hair, Garden, Saniti...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 440,
-    "savings": 291,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "1,908",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41i5Ms4OsZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FLDTJQJ8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T21:22:01.556Z"
   }
 ]
