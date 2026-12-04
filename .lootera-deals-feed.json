@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09S5GC5BT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Modern Mesh Qtz Basic Black Round Dial Men's Watch 25200046, Ionic Plated Black Steel Material, Multi Color Band, Analog",
+    "description": "",
+    "dealPrice": 5040,
+    "mrp": 12600,
+    "savings": 7560,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "47",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71GDmOSEoLL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09S5GC5BT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T20:07:19.774Z"
+  },
+  {
     "id": "amz:B0C376RWQP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51BrjK8tplL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HDQ4GDWW?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T19:21:50.465Z"
-  },
-  {
-    "id": "amz:B0D14ST4PJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Broom Holder Wall Mounted, Mop Holder for Wall, Broom Stick Holder Mounted Stand, Storage Broomstick Brush Mount Organizer with Hanger Ho...",
-    "description": "",
-    "dealPrice": 377,
-    "mrp": 1999,
-    "savings": 1622,
-    "discountPct": 81,
-    "rating": null,
-    "reviewCount": "1,951",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/713b-sWx7hL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D14ST4PJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T19:07:05.844Z"
   }
 ]
