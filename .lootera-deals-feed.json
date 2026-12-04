@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GKGL6MM6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Regent Collection Analog Quartz Watch for Men with Round Dial and Stainless Steel Strap, Metal Case, Date Display, Luminous Hands & Hour ...",
+    "description": "",
+    "dealPrice": 1338,
+    "mrp": 2950,
+    "savings": 1612,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "647",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71y5c3X1UiL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GKGL6MM6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T16:36:49.071Z"
+  },
+  {
     "id": "amz:B0CN3B5GQJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61im8fKw6rL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FY2G5SY9?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T16:52:21.679Z"
-  },
-  {
-    "id": "amz:B0GV3X3XH7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Illuminator Leather Strap Digital Watch with Alarm, Stopwatch, World Time | for Men & Women",
-    "description": "",
-    "dealPrice": 849,
-    "mrp": 2999,
-    "savings": 2150,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "195",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61DWWiROhRL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GV3X3XH7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T15:37:06.077Z"
   }
 ]
