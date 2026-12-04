@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CXDN7V9N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "STRIFF World Map Extended Gaming Mouse Pad | Desk Mat - 800 x 300 x 2 mm",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 1299,
+    "savings": 1070,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "31,261",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61s6d6BxW4L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CXDN7V9N?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T01:22:28.522Z"
+  },
+  {
     "id": "amz:B0CSDNFGFB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81t7nzSKQ0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HBKYWGL3?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T14:22:04.532Z"
-  },
-  {
-    "id": "amz:B0FNWNZZ1B",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Samsung Galaxy Tab S10 Lite [Smartchoice], 10.9-inch (27.7 CM), LCD Display, 6GB RAM, 128GB ROM, Wi-Fi, Dual Speakers, S Pen, Gray, AI En...",
-    "description": "",
-    "dealPrice": 32859,
-    "mrp": 57999,
-    "savings": 25140,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "710",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61CEEuPRM9L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FNWNZZ1B?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T14:07:34.631Z"
   }
 ]
