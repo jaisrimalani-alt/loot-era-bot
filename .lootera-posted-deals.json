@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0HK8MJPTQ",
     "cue:132568",
     "amz:B0GRVK2K1J",
     "amz:B0FLXPZ77B",
@@ -599,14 +598,15 @@
     "amz:B0G1GZ7N55",
     "cue:133439",
     "amz:B0FSCSQN4D",
-    "cue:133438"
+    "cue:133438",
+    "cue:133442"
   ],
-  "categoryIndex": 2,
+  "categoryIndex": 3,
   "recentCuelinksBrands": [
     "Eyejack",
-    "Eyejack",
     "HealthKart",
     "HealthKart",
+    "Shapercult",
     "Shapercult",
     "Shapercult"
   ],

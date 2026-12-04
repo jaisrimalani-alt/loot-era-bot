@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133442",
+    "type": "cuelinks",
+    "source": "Shapercult",
+    "categoryName": "Brand Offer",
+    "title": "Don’t Miss Out! Flat 33% Off on Xtreme Snatch Shaping Shorts!",
+    "description": "Seize your chance to save 33% on Xtreme Snatch Shaping Shorts! Buy now for just Rs. 1999. Available in a selection of two colors. Claim your discount now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshapercult.com%2Fproducts%2Fxtreme-high-compression-shaper-shorts",
+    "postedAt": "2026-12-04T10:01:31.301Z"
+  },
+  {
     "id": "cue:133438",
     "type": "cuelinks",
     "source": "Shapercult",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/617tFpPfFwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F5X13LMB?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T05:22:24.260Z"
-  },
-  {
-    "id": "amz:B0HJCXTNLC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Winter Slippers for Man & Woman Unisex Warm Plush Slides Anti Skid Soft Flip Flop Fluffy Sliders for Men & Women for Home, Bedroom & Indo...",
-    "description": "",
-    "dealPrice": 585,
-    "mrp": 1199,
-    "savings": 614,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "34",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/712jC+FbSQL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HJCXTNLC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T04:37:04.766Z"
   }
 ]
