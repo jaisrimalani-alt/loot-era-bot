@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G6RFXVVG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "DALUCI Self Adhesive Wall Hooks for Hanging - 30 Pcs Heavy Duty Wall Hanger Hooks Without Drill | Transparent Nail Free Sticky Hooks for ...",
+    "description": "",
+    "dealPrice": 227,
+    "mrp": 799,
+    "savings": 572,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "3,919",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71+cpYjkT0L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G6RFXVVG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T00:07:35.866Z"
+  },
+  {
     "id": "amz:B0DZTNY6YM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81sGkqckhDL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01DGVKBC6?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T13:36:57.065Z"
-  },
-  {
-    "id": "amz:B0GFLNQHGK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "ETSAP Premium Stainless Steel Gua Sha,Metal Gua Sha Facial Tool. Firm Face Muscles, Reduce Puffiness, Facial Tension, Helps Lymphatic Dra...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 299,
-    "savings": 150,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "791",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51mYk6bW-JL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GFLNQHGK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T13:22:22.284Z"
   }
 ]
