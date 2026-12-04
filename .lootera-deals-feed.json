@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B079H9VFRR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Autumn-Winter 19 Analog-Digital Orange Dial Men's Watch NM38035SP03/NN38035SP03",
+    "description": "",
+    "dealPrice": 2395,
+    "mrp": 3995,
+    "savings": 1600,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "991",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51ksEujI7UL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B079H9VFRR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T01:52:05.868Z"
+  },
+  {
     "id": "amz:B07WMS7TWB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/615jAbgKimL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FMR7GHFF?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T15:22:24.701Z"
-  },
-  {
-    "id": "amz:B0F43VMBD7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Shoe Cleaning Multipack Wipes, Premium Sneaker Cleaner, Sneaker Cleaner Wipes, Travel-Friendly",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 599,
-    "savings": 300,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "533",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61k9LvQXjrL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F43VMBD7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T14:37:10.200Z"
   }
 ]
