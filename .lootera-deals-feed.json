@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G1T2GZP9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Lunar Discovery Neo, 1.39\" (3.5 cm) Round HD Display, Premium Metallic Finish, Animated Watchfaces, 100+ Sports Mode, Bluetooth Call...",
+    "description": "",
+    "dealPrice": 1099,
+    "mrp": 6999,
+    "savings": 5900,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "22,213",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61frMaBqWgL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G1T2GZP9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T07:21:47.164Z"
+  },
+  {
     "id": "amz:B0FBFXBYHL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/7113mSeiT0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H5L55GJY?tag=looteradea0b5-21",
     "postedAt": "2026-12-02T22:37:28.442Z"
-  },
-  {
-    "id": "amz:B0HK7XYC42",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "OGX Argan Oil of Morocco Shampoo & Conditioner Combo | 385ml Each | Smooth, Soft & Strong Hair",
-    "description": "",
-    "dealPrice": 960,
-    "mrp": 1920,
-    "savings": 960,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "12,326",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61v1WEj1sDL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HK7XYC42?tag=looteradea0b5-21",
-    "postedAt": "2026-12-02T22:22:03.322Z"
   }
 ]
