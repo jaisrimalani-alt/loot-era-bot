@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08JM29834",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Workwear Quartz Multifunction Black Dial Black Metal Strap Watch for Men - NT1805NM02",
+    "description": "",
+    "dealPrice": 6156,
+    "mrp": 8795,
+    "savings": 2639,
+    "discountPct": 30,
+    "rating": null,
+    "reviewCount": "554",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51DXoXxR9aL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08JM29834?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T21:07:30.269Z"
+  },
+  {
     "id": "amz:B09S5GC5BT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81r-RPv-HxL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HBBTV4J4?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T19:37:06.571Z"
-  },
-  {
-    "id": "amz:B0HDQ4GDWW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Aqueria French Flora Underarm Brightening Roll On with 5.5% AHA BHA Pack of 3| 48H Odour Control | Flora Fragrance with 2% Niacinamide | ...",
-    "description": "",
-    "dealPrice": 283,
-    "mrp": 899,
-    "savings": 616,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "883",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51BrjK8tplL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HDQ4GDWW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T19:21:50.465Z"
   }
 ]
