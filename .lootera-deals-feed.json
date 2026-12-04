@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HCN8TFJC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "ETSAP Magnetic Nose Strips for Breathing | Snoring Stopper for Men And Women | Nasal Strips for Breathing | Nasal Dilators For Breathing ...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 440,
+    "savings": 291,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "69",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51K+sfLs8WL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HCN8TFJC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T10:52:30.573Z"
+  },
+  {
     "id": "amz:B01EXU1VLY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2Fproducts%2Fadvanced-spot-targeting-gel",
     "postedAt": "2026-12-03T07:22:30.834Z"
-  },
-  {
-    "id": "cue:133351",
-    "type": "cuelinks",
-    "source": "World of Asaya",
-    "categoryName": "Brand Offer",
-    "title": "Avail Free Minis + Blush Pot on Asaya Orders Over Rs. 1299!",
-    "description": "Receive Free Minis and a Blush Pot with your Asaya order. Available on purchases above Rs. 1299 only. Browse luxurious options for every skincare concern. Shop this amazing deal now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2F%3Fclick_id%3D6b11123070cfe89b619a151c%26utm_campaign%3Dtrackier_992%26utm_medium%3Daffiliate%26utm_source%3Dcashkaro%26utm_term%3D6b11123070cfe89b619a151c",
-    "postedAt": "2026-12-03T07:07:24.604Z"
   }
 ]
