@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133473",
+    "type": "cuelinks",
+    "source": "Mymuse",
+    "categoryName": "Brand Offer",
+    "title": "Take Advantage of an Extra 15% Off MyMuse Collections!",
+    "description": "Act fast—this offer won't last long! Receive an additional 15% off on MyMuse intimate selections. No minimum order value necessary. Claim your promo code while supplies last!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "MUSEFAM15",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fmymuse.in%2F",
+    "postedAt": "2026-12-04T12:37:25.871Z"
+  },
+  {
     "id": "amz:B0FR9GSWR8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61YaEO8qY6L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FG2QT7H2?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T09:07:24.518Z"
-  },
-  {
-    "id": "cue:133357",
-    "type": "cuelinks",
-    "source": "Plum Goodness",
-    "categoryName": "Brand Offer",
-    "title": "Plum's Grand Finale: Buy 2 Get 2 Free + Special Gifts on Every Purchase!",
-    "description": "Everyone can take advantage of this fantastic offer! Add 4 beauty products to your cart and get 2 at no extra cost! Enjoy exclusive gifts for orders above Rs.1,999. This is your chance—upgrade your skincare routine now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "Deal-Activated",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2F",
-    "postedAt": "2026-12-03T08:52:27.755Z"
   }
 ]
