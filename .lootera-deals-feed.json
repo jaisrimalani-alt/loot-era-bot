@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GJDX22QZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "The Indus Valley Stainless Steel 2.5ltr Strainer Pot/Rice Pot for Noodles, Pasta, Corn, SOYA, Vegetables & Rice | Induction & Gas Friendl...",
+    "description": "",
+    "dealPrice": 1399,
+    "mrp": 2329,
+    "savings": 930,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "957",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/710yyaZguVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GJDX22QZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T23:37:14.412Z"
+  },
+  {
     "id": "amz:B0G48KWP3C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81VF4kpZlwL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G4RNDJF6?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T20:07:09.701Z"
-  },
-  {
-    "id": "amz:B0BYVV6KNT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Liberty Force 10 School Uniform Shoes Velcro Strap - Black & White",
-    "description": "",
-    "dealPrice": 375,
-    "mrp": 719,
-    "savings": 344,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "7,623",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/611zKzx9XKL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BYVV6KNT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T19:51:54.264Z"
   }
 ]
