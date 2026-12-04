@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09BFV96TS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Dyazo Water Resistant Laptop Sleeve/Laptop case/laptop cover with Handle Compatible for 15 Inch to 15.6&#34; Inches laptops & Notebooks -...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "25,712",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81rRMwFG0+L._SL1315_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09BFV96TS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-04T08:52:24.951Z"
+  },
+  {
     "id": "amz:B0DZ2XKDCB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51FodsevJrL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07KB1Y75J?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T00:37:25.107Z"
-  },
-  {
-    "id": "amz:B08LZKPT32",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "De Jure Fitness Adjustable Ankle & Wrist Weights Pair (1KG x 2) for Men & Women | Strength Training, Walking, Running, Workout, Yoga | Co...",
-    "description": "",
-    "dealPrice": 338,
-    "mrp": 599,
-    "savings": 261,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "1,789",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51pqiDvF4sL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08LZKPT32?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T00:07:26.237Z"
   }
 ]
