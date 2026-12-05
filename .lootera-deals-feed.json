@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09R1N7P5V",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Neo Splash Quartz Multifunction Black Dial Metallic Brown Stainless Steel Strap Watch for Men - NT1805QM04",
+    "description": "",
+    "dealPrice": 4977,
+    "mrp": 8295,
+    "savings": 3318,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "1,310",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61AUHA1rnYL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09R1N7P5V?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T21:22:25.278Z"
+  },
+  {
     "id": "amz:B0BJF1GF29",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.nykaafashion.com%2F",
     "postedAt": "2026-12-04T11:37:23.129Z"
-  },
-  {
-    "id": "amz:B0FLXPZ77B",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics FHD USB Webcam, 30FPS, 2P2G Lens, 2.0MP CMOS Sensor, Auto-White Balance, Auto-Exposure, Privacy Shutter, Built-in Mic, for Team...",
-    "description": "",
-    "dealPrice": 1099,
-    "mrp": 2499,
-    "savings": 1400,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "607",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61q7GuSnqDL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FLXPZ77B?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T11:37:21.688Z"
   }
 ]
