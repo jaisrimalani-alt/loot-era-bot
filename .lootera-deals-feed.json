@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01N56X1EW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Classics Analog Couple Watches Set, Round Dial & Water Resistant, Wrist Watch, Anniversary & Wedding Gift for Couples",
+    "description": "",
+    "dealPrice": 2389,
+    "mrp": 5195,
+    "savings": 2806,
+    "discountPct": 54,
+    "rating": null,
+    "reviewCount": "840",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/91rSYoANEbL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01N56X1EW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T08:22:18.043Z"
+  },
+  {
     "id": "amz:B0DV5C5FR2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Fyogabar",
     "postedAt": "2026-12-04T05:22:01.613Z"
-  },
-  {
-    "id": "amz:B0D8TPR7DL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "ZEBRONICS Type C to Type C Strong Braided Cable, 60W PD Fast Charging, for iPhone 16 Series, 15 Series, iPad, MacBook, Samsung, Other And...",
-    "description": "",
-    "dealPrice": 169,
-    "mrp": 999,
-    "savings": 830,
-    "discountPct": 83,
-    "rating": null,
-    "reviewCount": "782",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51v0xL9H0lL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D8TPR7DL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T05:21:59.956Z"
   }
 ]
