@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DDTGB2L7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Pure Source India 100% Muslin Cloth for Kitchen |Unbleached Cotton for Straining | Food Grade Bpa Free| Chapati Roti Wrapping Fabric | Mo...",
+    "description": "",
+    "dealPrice": 139,
+    "mrp": 599,
+    "savings": 460,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "1,447",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/713Uz4MeCeL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DDTGB2L7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T18:52:00.631Z"
+  },
+  {
     "id": "amz:B09NKQTDXQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71b8rltb8+L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01EXU1VLY?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T10:22:21.803Z"
-  },
-  {
-    "id": "amz:B0HK8MJPTQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Aqueria B1G1 FREE Exfoliating Gel Peel Shot | Instant Tan & Dead Skin Removal | Niacinamide, Rice Water & Lactic Acid | Detan & Brighteni...",
-    "description": "",
-    "dealPrice": 395,
-    "mrp": 1998,
-    "savings": 1603,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "172",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71NNb3nCPjL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HK8MJPTQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T10:06:47.618Z"
   }
 ]
