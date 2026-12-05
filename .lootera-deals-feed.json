@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HB9TH7J1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Complete Suede & Nubuck Shoe Cleaning Kit - Brush, Eraser & Spray",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 1499,
+    "savings": 600,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "55",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61QPXh64zML._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HB9TH7J1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T02:37:04.767Z"
+  },
+  {
     "id": "amz:B0DYV5X7ZS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51AGog+1b3L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C92C8MWZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T22:52:04.918Z"
-  },
-  {
-    "id": "amz:B0GHYBDYW5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics Wireless Mouse, 2.4GHz, 3200 DPI, 3 Buttons, Comfortable & Ergonomic, USB Nano Receiver, On/Off Switch, Power-Saving Mode, Work...",
-    "description": "",
-    "dealPrice": 249,
-    "mrp": 699,
-    "savings": 450,
-    "discountPct": 64,
-    "rating": null,
-    "reviewCount": "4,495",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51FzsqYo06L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GHYBDYW5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T22:37:19.705Z"
   }
 ]
