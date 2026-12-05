@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09NKQTDXQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Men's Lace-up Formal Shoes",
+    "description": "",
+    "dealPrice": 719,
+    "mrp": 1299,
+    "savings": 580,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "4,370",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/710+f7XX2FL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09NKQTDXQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T16:07:03.021Z"
+  },
+  {
     "id": "amz:B0FKSXB3MH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71NNb3nCPjL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HK8MJPTQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T10:06:47.618Z"
-  },
-  {
-    "id": "cue:133442",
-    "type": "cuelinks",
-    "source": "Shapercult",
-    "categoryName": "Brand Offer",
-    "title": "Don’t Miss Out! Flat 33% Off on Xtreme Snatch Shaping Shorts!",
-    "description": "Seize your chance to save 33% on Xtreme Snatch Shaping Shorts! Buy now for just Rs. 1999. Available in a selection of two colors. Claim your discount now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshapercult.com%2Fproducts%2Fxtreme-high-compression-shaper-shorts",
-    "postedAt": "2026-12-04T10:01:31.301Z"
   }
 ]
