@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H26N88Z6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "LUMONY® Lice Comb For Women And Kids Stainless Steel Lice Terminator Fine Egg Nit Lice Egg Removal Comb For Women and Men",
+    "description": "",
+    "dealPrice": 129,
+    "mrp": 599,
+    "savings": 470,
+    "discountPct": 78,
+    "rating": null,
+    "reviewCount": "2,126",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81qrqvi4c5L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H26N88Z6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T03:37:03.412Z"
+  },
+  {
     "id": "amz:B08MC677FJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61kBmC8NfGL._SL1080_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08LHTJTBB?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T23:37:28.212Z"
-  },
-  {
-    "id": "amz:B0GD7VF6T4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Nippon Paint 450W Electric Paint Spray Gun with 900Ml Container, 2M Long Cable | Suitable for Indoor Outdoor Home & Industrial Use (Pack ...",
-    "description": "",
-    "dealPrice": 1749,
-    "mrp": 3900,
-    "savings": 2151,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "349",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71EjQY62U1L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GD7VF6T4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T23:21:47.744Z"
   }
 ]
