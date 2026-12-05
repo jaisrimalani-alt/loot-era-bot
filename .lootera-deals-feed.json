@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GS5TSQ46",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt Ultra-Slim (8.7mm) Magnacharge Air Magsafe 4800mAh Power Bank, 22W Wired & 15W Wireless Magnetic Fast Charging; Type-C Ports; Suitab...",
+    "description": "",
+    "dealPrice": 1599,
+    "mrp": 4999,
+    "savings": 3400,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "4,150",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71PAi9ZwQUL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GS5TSQ46?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T07:52:03.367Z"
+  },
+  {
     "id": "amz:B0G6124JLC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71rWAsKgNlL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CF1M3PF9?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T05:06:54.125Z"
-  },
-  {
-    "id": "amz:B0G2BZQNYY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "ETSAP (Black, 300ml) Refillable Empty Mist Water Spray Bottle for Taming Hair in Morning, Hairstyling, Plants, Pets (Black, 300ml)",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 440,
-    "savings": 291,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "1,305",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41YY8ISLeUL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G2BZQNYY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T04:51:48.384Z"
   }
 ]
