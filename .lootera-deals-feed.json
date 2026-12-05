@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08S56PYDJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Dove Serum Bar | with Nutrient Serum | Deep Nourish | 625g (125g x 5)",
+    "description": "",
+    "dealPrice": 301,
+    "mrp": 519,
+    "savings": 218,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "13,408",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Xjh93u1jL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08S56PYDJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T13:07:05.596Z"
+  },
+  {
     "id": "cue:133516",
     "type": "cuelinks",
     "source": "The Formal Club",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71jA9jzzS7L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G1GZ7N55?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T09:22:30.999Z"
-  },
-  {
-    "id": "amz:B09BFV96TS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Dyazo Water Resistant Laptop Sleeve/Laptop case/laptop cover with Handle Compatible for 15 Inch to 15.6&#34; Inches laptops & Notebooks -...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 999,
-    "savings": 700,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "25,712",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81rRMwFG0+L._SL1315_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09BFV96TS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T08:52:24.951Z"
   }
 ]
