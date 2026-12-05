@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7RPRGK4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Mosquito Net Repair Tape 2 In x 79 In (5CM x 200CM), Self Adhesive Window Screen Mesh Roll, Peel and Stick Patch for Torn Holes, Durable ...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "256",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lBkEtHr0L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7RPRGK4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T06:37:21.818Z"
+  },
+  {
     "id": "amz:B0G4MG6SZ9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/617KjRh+YwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7NSFNT6?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T03:52:06.049Z"
-  },
-  {
-    "id": "amz:B0BD7YHZWT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Memory Foam Shoe Insoles for Men and Women | Soft Cushioned Inserts for Long Standing and Walking | Supports Heel and Arch | Shock Absorb...",
-    "description": "",
-    "dealPrice": 178,
-    "mrp": 336,
-    "savings": 158,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "2,994",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Nbh5ptH8L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BD7YHZWT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T03:07:25.728Z"
   }
 ]
