@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DWLXFQ97",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
+    "description": "",
+    "dealPrice": 2147,
+    "mrp": 4995,
+    "savings": 2848,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "181",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71xXHpWCVFL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DWLXFQ97?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T10:52:30.584Z"
+  },
+  {
     "id": "amz:B0GRGY8GTV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71xbQR0WZFL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DJBV4BCP?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T07:51:48.126Z"
-  },
-  {
-    "id": "amz:B06VX8YR6Q",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Ezee Live Life Ezee Way Black Garbage Bags for Dustbin|90 Pcs|Medium 19 X 21 Inches|30 Pcs X Pack of 3, 3 count",
-    "description": "",
-    "dealPrice": 164,
-    "mrp": 999,
-    "savings": 835,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "41,225",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71erHCKJ3WL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B06VX8YR6Q?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T07:36:56.437Z"
   }
 ]
