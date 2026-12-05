@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09QGZFBPM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Wayona Type C to Type C 6FT/2M 65W Long Fast Charging Cable Compatible with iPhone 17, Air, iPhone 16,15 Pro/Max Series Macbook Air/Pro S...",
+    "description": "",
+    "dealPrice": 359,
+    "mrp": 1099,
+    "savings": 740,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "11,713",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61K3e5X2vDL._SL1100_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09QGZFBPM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T00:21:55.709Z"
+  },
+  {
     "id": "amz:B0FMRKSLJY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61qQDLABpML._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01M61Z6ZG?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T21:07:02.916Z"
-  },
-  {
-    "id": "amz:B0H21VDXZC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Carbamide Forte Charcoal Peel Off Face Mask -120g | Charcoal Face Mask with Hyaluronic Acid, Aloe Vera & Vitamin E | Hydrating & Soothing...",
-    "description": "",
-    "dealPrice": 170,
-    "mrp": 295,
-    "savings": 125,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "53",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71A23cc9yUL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H21VDXZC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T20:52:06.431Z"
   }
 ]
