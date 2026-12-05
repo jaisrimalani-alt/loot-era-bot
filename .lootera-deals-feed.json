@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FP22HBH9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "OpenTech® Military-Grade Tempered Glass Screen Protector Compatible for iPhone 17 with Edge to Edge Coverage - Case Friendly, Anti-scratc...",
+    "description": "",
+    "dealPrice": 298,
+    "mrp": 999,
+    "savings": 701,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "69,624",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/6151QO9IlAL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FP22HBH9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T03:07:16.709Z"
+  },
+  {
     "id": "amz:B0HB9TH7J1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FBG3W8BJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T23:07:03.842Z"
-  },
-  {
-    "id": "amz:B0C92C8MWZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Lip Care | Colour+Care Mellow Rose Tinted Lip Balm Stick | Up to 24Hr* Moisturization | with Manuka Honey | 3g",
-    "description": "",
-    "dealPrice": 174,
-    "mrp": 299,
-    "savings": 125,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "544",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51AGog+1b3L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C92C8MWZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T22:52:04.918Z"
   }
 ]
