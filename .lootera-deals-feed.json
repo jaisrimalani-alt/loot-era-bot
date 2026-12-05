@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CV48C7S3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Portronics Konnect X 60W Type C to Type C Unbreakable Nylon Braided Cable, 2M Fast Charging Cable for iPhone 15 series, iPad, Samsung Gal...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "9,047",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Zp3KE1XzL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CV48C7S3?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T11:37:20.364Z"
+  },
+  {
     "id": "amz:B0DWLXFQ97",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81fNtaFkn+L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DZ2XKDCB?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T08:07:01.253Z"
-  },
-  {
-    "id": "amz:B0DJBV4BCP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Dabur Vatika Ayurvedic Shampoo Refill Pouch - 1 l | Damage Therapy | Power of 10 Ingredients for Solving 10 Hair Problems | No Parabens |...",
-    "description": "",
-    "dealPrice": 269,
-    "mrp": 699,
-    "savings": 430,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "23,110",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71xbQR0WZFL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DJBV4BCP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T07:51:48.126Z"
   }
 ]
