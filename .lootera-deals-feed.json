@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CXTFGZP3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch for Pair with Round Dial & Water Resistant Couple's Wrist Watches",
+    "description": "",
+    "dealPrice": 3588,
+    "mrp": 6295,
+    "savings": 2707,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "190",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81F9DRgGG0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CXTFGZP3?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T13:37:27.851Z"
+  },
+  {
     "id": "amz:B08S56PYDJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshapercult.com%2Fproducts%2Fshapercult-essentials-all-day-every-way-high-waist-shaper-short",
     "postedAt": "2026-12-04T09:37:24.800Z"
-  },
-  {
-    "id": "amz:B0G1GZ7N55",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Wooden Louvers Wood Pattern Wallpaper for Walls |Self-Adhesive Wall Décor Sheet wall Stickers | Textured Wood Design for Living Room, Bed...",
-    "description": "",
-    "dealPrice": 279,
-    "mrp": 999,
-    "savings": 720,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "475",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71jA9jzzS7L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G1GZ7N55?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T09:22:30.999Z"
   }
 ]
