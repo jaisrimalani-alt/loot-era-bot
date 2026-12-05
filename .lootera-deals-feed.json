@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FNMQW9HW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (JetBlack, 8GB RAM, 128GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery ...",
+    "description": "",
+    "dealPrice": 46475,
+    "mrp": 89999,
+    "savings": 43524,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "582",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/4143cMel2GL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FNMQW9HW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T09:07:20.409Z"
+  },
+  {
     "id": "amz:B0HND8T2DY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2F",
     "postedAt": "2026-12-04T05:37:30.315Z"
-  },
-  {
-    "id": "amz:B0C1BQCL4P",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Karishma Quartz Analog Black Dial Brown Stainless Steel Strap Watch for Men - NT1823QM01",
-    "description": "",
-    "dealPrice": 2444,
-    "mrp": 4445,
-    "savings": 2001,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "379",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71iWfbFvS5L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C1BQCL4P?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T05:37:16.933Z"
   }
 ]
