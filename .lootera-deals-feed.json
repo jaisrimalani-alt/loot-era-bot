@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BRL3M8XK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "YOHO Drizzle Soft Slippers for Women, Mild Acupressure, Lightweight, Anti Skid & Slip, Diabetic Footwear for Woman, Home Wear Bathroom Ch...",
+    "description": "",
+    "dealPrice": 503,
+    "mrp": 1499,
+    "savings": 996,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "4,296",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BRL3M8XK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T07:22:14.973Z"
+  },
+  {
     "id": "amz:B0H7C25FR7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-wt-PN87L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CNPSMCDK?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T04:36:48.696Z"
-  },
-  {
-    "id": "amz:B0DGQNLJX7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "ZOUK Women's Office Essential Bag | Jute | Vegan Leather Handcrafted Tote Bag With Double Handle Shoulder Strap",
-    "description": "",
-    "dealPrice": 1444,
-    "mrp": 5465,
-    "savings": 4021,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "1,970",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-+y-5fJAL._SL1315_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DGQNLJX7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T04:22:02.750Z"
   }
 ]
