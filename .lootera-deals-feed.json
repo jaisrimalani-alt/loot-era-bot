@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FKSXB3MH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Halo Shampoo & Conditioner with Natural Egg Protein for Soft and Silky Hair - 875ml",
+    "description": "",
+    "dealPrice": 239,
+    "mrp": 399,
+    "savings": 160,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "542",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61FgZoF1hyL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FKSXB3MH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T15:52:22.397Z"
+  },
+  {
     "id": "amz:B0DWLXFLRF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshapercult.com%2Fproducts%2Fxtreme-high-compression-shaper-shorts",
     "postedAt": "2026-12-04T10:01:31.301Z"
-  },
-  {
-    "id": "cue:133438",
-    "type": "cuelinks",
-    "source": "Shapercult",
-    "categoryName": "Brand Offer",
-    "title": "Get Skyn Longline Bralette Now for Only Rs. 2299!",
-    "description": "Shop the delightful Skyn Longline Bralette at an amazing price. Available for just Rs. 2299. Lightly padded, non-wired for your comfort. Order today and treat yourself to style!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshapercult.com%2Fproducts%2Fskyn-longline-bralette",
-    "postedAt": "2026-12-04T09:52:17.981Z"
   }
 ]
