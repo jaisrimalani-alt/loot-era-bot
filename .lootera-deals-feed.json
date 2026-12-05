@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09RGJCVW6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Puma Mens Dazzler Sneaker",
+    "description": "",
+    "dealPrice": 1289,
+    "mrp": 3999,
+    "savings": 2710,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "10,666",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51GOpp8rAJL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09RGJCVW6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T04:06:58.192Z"
+  },
+  {
     "id": "amz:B078Y2PJL4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71+cpYjkT0L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G6RFXVVG?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T00:07:35.866Z"
-  },
-  {
-    "id": "amz:B0DZTNY6YM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Paris Rivoli Collection Modern Analog Watch for Men with Octagon Dial and Silicon Band-DHM1003",
-    "description": "",
-    "dealPrice": 1766,
-    "mrp": 4950,
-    "savings": 3184,
-    "discountPct": 64,
-    "rating": null,
-    "reviewCount": "1,111",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71wdsiWHGeL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DZTNY6YM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T23:52:17.845Z"
   }
 ]
