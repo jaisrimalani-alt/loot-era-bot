@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G14KL2HS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Gulabari White Rose Soap - 450g (150g x 3) | Moisturizing Bathing Soap for Soft, Glowing Skin for Skin & Body | Goodness of Almond Milk, ...",
+    "description": "",
+    "dealPrice": 109,
+    "mrp": 198,
+    "savings": 89,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "4,447",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Loaak0U0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G14KL2HS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T01:07:16.133Z"
+  },
+  {
     "id": "amz:B0DSFTRX77",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41qf-3UG4JL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DB86NTG3?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T21:52:09.026Z"
-  },
-  {
-    "id": "amz:B0GH39VKKG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "CMF BY Nothing Over Ear Headphone Pro, Hi-Res+LDAC|100hrs Playback|40dB ANC|5min=8hrs Charge|40mm Driver Bluetooth & Wired (Dark Grey, On...",
-    "description": "",
-    "dealPrice": 5999,
-    "mrp": 9999,
-    "savings": 4000,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "157",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71BJ97yWYgL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GH39VKKG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T21:37:03.496Z"
   }
 ]
