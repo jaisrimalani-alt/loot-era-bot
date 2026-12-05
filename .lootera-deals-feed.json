@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G6124JLC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Modern White Flower Pot with Legs | Big Planter | Indoor Outdoor Planter for Home,Garden, Balcony Decor | Tall, Durable & Lightweight Pla...",
+    "description": "",
+    "dealPrice": 599,
+    "mrp": 999,
+    "savings": 400,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "636",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71aqPsHSEiL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G6124JLC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T07:36:46.061Z"
+  },
+  {
     "id": "amz:B0BRL3M8XK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41YY8ISLeUL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2BZQNYY?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T04:51:48.384Z"
-  },
-  {
-    "id": "amz:B0CNPSMCDK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "CELLUX 2X Ultra Cover Sparkle Gold Spray Paint | DIY Quick Drying with Premium Gloss Finish for Metal Wood Wall & other Surfaces - 400 ML",
-    "description": "",
-    "dealPrice": 134,
-    "mrp": 330,
-    "savings": 196,
-    "discountPct": 59,
-    "rating": null,
-    "reviewCount": "3,542",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-wt-PN87L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CNPSMCDK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T04:36:48.696Z"
   }
 ]
