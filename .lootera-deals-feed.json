@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GZ3FBR3W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "HP 15, Intel Core 5 120U (14th Gen) 8GB DDR4, 512GB SSD, FHD, Anti-Glare, Micro-Edge, 15.6''/39.6cm, Win11, M365(1yr)* Offic24, Silver,1....",
+    "description": "",
+    "dealPrice": 59990,
+    "mrp": 217657,
+    "savings": 157667,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "55",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/719lk7wOueL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GZ3FBR3W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T02:06:52.424Z"
+  },
+  {
     "id": "amz:B0DBGP48NW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81AJjS9NluL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G3P9D4QK?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T22:21:56.082Z"
-  },
-  {
-    "id": "amz:B0BYT95V22",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "DOCTOR EXTRA SOFT Doctor Slippers for Women Orthopedic Diabetic Pregnancy Non Slip Lightweight Comfortable Flat Casual Stylish DR Chappal...",
-    "description": "",
-    "dealPrice": 334,
-    "mrp": 999,
-    "savings": 665,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "6,893",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61FYkcz1cYL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BYT95V22?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T22:07:17.223Z"
   }
 ]
