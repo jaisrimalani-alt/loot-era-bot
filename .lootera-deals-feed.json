@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BJF1GF29",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog, Day Date Functioning, Strap Watch for Men",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 1499,
+    "savings": 1200,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "3,691",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71CVv+-eVWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BJF1GF29?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T20:07:26.786Z"
+  },
+  {
     "id": "amz:B0H37X8YBW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61q7GuSnqDL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FLXPZ77B?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T11:37:21.688Z"
-  },
-  {
-    "id": "amz:B0HCN8TFJC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "ETSAP Magnetic Nose Strips for Breathing | Snoring Stopper for Men And Women | Nasal Strips for Breathing | Nasal Dilators For Breathing ...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 440,
-    "savings": 291,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "69",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51K+sfLs8WL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HCN8TFJC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T10:52:30.573Z"
   }
 ]
