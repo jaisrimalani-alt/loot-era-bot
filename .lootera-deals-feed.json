@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GRGY8GTV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "TheGiftKart Clear Back Cover Case for Motorola Moto Edge 70 Fusion 5G | Shockproof 360 Degree Protection | Hybrid Hard Transparent Back C...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "21,163",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61zr9ZhmWRL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GRGY8GTV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T10:37:20.940Z"
+  },
+  {
     "id": "amz:B07B9YYLGG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71erHCKJ3WL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B06VX8YR6Q?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T07:36:56.437Z"
-  },
-  {
-    "id": "amz:B0G1T2GZP9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Lunar Discovery Neo, 1.39\" (3.5 cm) Round HD Display, Premium Metallic Finish, Animated Watchfaces, 100+ Sports Mode, Bluetooth Call...",
-    "description": "",
-    "dealPrice": 1099,
-    "mrp": 6999,
-    "savings": 5900,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "22,213",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61frMaBqWgL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G1T2GZP9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T07:21:47.164Z"
   }
 ]
