@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BTD4S4XF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "American Tourister Valex | 28L Backpack | 17&#34; Laptop Bag | 2 Compartments | College & Office Backpack for Men and Women | Black | 1 Y...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 2500,
+    "savings": 1501,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "13,074",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51yfw2JIxwL._SL1080_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BTD4S4XF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T05:36:54.923Z"
+  },
+  {
     "id": "amz:B0FC2Y3XGV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09D8CXJ2Q?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T02:06:58.804Z"
-  },
-  {
-    "id": "amz:B079H9VFRR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Autumn-Winter 19 Analog-Digital Orange Dial Men's Watch NM38035SP03/NN38035SP03",
-    "description": "",
-    "dealPrice": 2395,
-    "mrp": 3995,
-    "savings": 1600,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "991",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51ksEujI7UL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B079H9VFRR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T01:52:05.868Z"
   }
 ]
