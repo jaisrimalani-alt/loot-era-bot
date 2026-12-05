@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DBGP48NW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "realme Buds T310 True Wireless in-Ear Earbuds with 46dB Hybrid ANC, 360° Spatial Audio, 12.4mm Dynamic Bass Driver, Upto 40Hrs Battery an...",
+    "description": "",
+    "dealPrice": 2098,
+    "mrp": 3999,
+    "savings": 1901,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "11,369",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61dj32WdrxL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DBGP48NW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T01:52:17.490Z"
+  },
+  {
     "id": "amz:B0G14KL2HS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61FYkcz1cYL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BYT95V22?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T22:07:17.223Z"
-  },
-  {
-    "id": "amz:B0DB86NTG3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Reginald Men Apollo Face Wash for Men, 100g - Hydrating Face & Beard Wash with 8 Actives, Deep Cleansing, Acne & Tan Control, for Oily, C...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 699,
-    "savings": 300,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "468",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41qf-3UG4JL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DB86NTG3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T21:52:09.026Z"
   }
 ]
