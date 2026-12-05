@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08MC677FJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ZEBRONICS ZEB-LPC12A Printer Cartridge for HP LJ 1010/1012/1015/1018/1020/1022/1022N/1022NW/3015/3020/3030/3050/3052/3055/M1005/M1005 / M...",
+    "description": "",
+    "dealPrice": 440,
+    "mrp": 1199,
+    "savings": 759,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "6,498",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Esd+4yVDL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08MC677FJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T03:21:51.858Z"
+  },
+  {
     "id": "amz:B0FP22HBH9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71EjQY62U1L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GD7VF6T4?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T23:21:47.744Z"
-  },
-  {
-    "id": "amz:B0FBG3W8BJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Careforce Ortho Slippers for Men Daily Use, Soft EVA Cushioned Flip Flops & Sliders with Arch Support, Anti-Slip, Lightweight & Stylish C...",
-    "description": "",
-    "dealPrice": 249,
-    "mrp": 799,
-    "savings": 550,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "598",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FBG3W8BJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T23:07:03.842Z"
   }
 ]
