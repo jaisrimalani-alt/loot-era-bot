@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FC2Y3XGV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt Airdopes 219, 4Mics ENx, 40H Battery, Best in Segment for Calling, App Support, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones w...",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 3990,
+    "savings": 3091,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "9,523",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71FOccCOQmL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FC2Y3XGV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T05:21:56.039Z"
+  },
+  {
     "id": "amz:B0C7CD6S9F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51ksEujI7UL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B079H9VFRR?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T01:52:05.868Z"
-  },
-  {
-    "id": "amz:B07WMS7TWB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300 Watt, Stainless Steel Body with Auto Shut-off Feature Used for Boiling Water - (Silver)",
-    "description": "",
-    "dealPrice": 489,
-    "mrp": 1145,
-    "savings": 656,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "181,148",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51DGcy8eBCL._SL1080_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07WMS7TWB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T01:36:59.037Z"
   }
 ]
