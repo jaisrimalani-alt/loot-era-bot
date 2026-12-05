@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C7CD6S9F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Vim Bar - 200gm X 4 | New Superfast Vim Dishwash Bar - Removes burnt & stickiest grease with the power of 100 lemons",
+    "description": "",
+    "dealPrice": 82,
+    "mrp": 140,
+    "savings": 58,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "33,399",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51xOUSQmPGL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C7CD6S9F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T05:06:51.802Z"
+  },
+  {
     "id": "amz:B08SMFYX1C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51DGcy8eBCL._SL1080_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07WMS7TWB?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T01:36:59.037Z"
-  },
-  {
-    "id": "amz:B0CXDN7V9N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "STRIFF World Map Extended Gaming Mouse Pad | Desk Mat - 800 x 300 x 2 mm",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 1299,
-    "savings": 1070,
-    "discountPct": 82,
-    "rating": null,
-    "reviewCount": "31,261",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61s6d6BxW4L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CXDN7V9N?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T01:22:28.522Z"
   }
 ]
