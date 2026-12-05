@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H37X8YBW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "HAMMER Airflow Neo Bubblegum Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voic...",
+    "description": "",
+    "dealPrice": 649,
+    "mrp": 2499,
+    "savings": 1850,
+    "discountPct": 74,
+    "rating": null,
+    "reviewCount": "3,243",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61x5hlZ-yGL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H37X8YBW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T19:52:23.730Z"
+  },
+  {
     "id": "amz:B0DDTGB2L7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51K+sfLs8WL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HCN8TFJC?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T10:52:30.573Z"
-  },
-  {
-    "id": "amz:B01EXU1VLY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Scrub Daddy - Scrub Mommy Dual-Sided Scrubber and Sponge - Scratch Free & Resists Odors - 1 Count",
-    "description": "",
-    "dealPrice": 219,
-    "mrp": 449,
-    "savings": 230,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "5,218",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71b8rltb8+L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01EXU1VLY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T10:22:21.803Z"
   }
 ]
