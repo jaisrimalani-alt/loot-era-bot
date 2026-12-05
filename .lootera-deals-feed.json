@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DYV5X7ZS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "L’Oréal Paris Hyaluron Pure 72H Purifying Shampoo, For oily scalp & dry hair with salicylic and hyaluronic acid 800mL + Conditioner 175 m...",
+    "description": "",
+    "dealPrice": 670,
+    "mrp": 1268,
+    "savings": 598,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "34",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61tSF77V8HL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DYV5X7ZS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T02:22:03.210Z"
+  },
+  {
     "id": "amz:B0GZ3FBR3W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51FzsqYo06L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GHYBDYW5?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T22:37:19.705Z"
-  },
-  {
-    "id": "amz:B0G3P9D4QK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Ingco 20V Cordless Impact Wrench 405NM, Variable Speed 2400RPM, With 1Pcs Work Lamp, 2Pcs 2.0Ah Battery And Charger, 10Pcs Socket, 10pcs ...",
-    "description": "",
-    "dealPrice": 6914,
-    "mrp": 12609,
-    "savings": 5695,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "434",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81AJjS9NluL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G3P9D4QK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T22:21:56.082Z"
   }
 ]
