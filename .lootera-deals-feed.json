@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07B9YYLGG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Bitdefender - 1 Device,1 Year - Mobile Security | Android| Latest Version | Email Delivery In 2 Hours- No Cd |",
+    "description": "",
+    "dealPrice": 69,
+    "mrp": 399,
+    "savings": 330,
+    "discountPct": 83,
+    "rating": null,
+    "reviewCount": "10,366",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81lZybDFjpL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07B9YYLGG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T10:22:26.522Z"
+  },
+  {
     "id": "amz:B0F7Y54PJX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61frMaBqWgL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G1T2GZP9?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T07:21:47.164Z"
-  },
-  {
-    "id": "amz:B0FBFXBYHL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Careforce Ortho Slippers for Men Daily Use, Soft EVA Cushioned Flip Flops & Sliders with Arch Support, Anti-Slip, Lightweight & Stylish C...",
-    "description": "",
-    "dealPrice": 249,
-    "mrp": 799,
-    "savings": 550,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "598",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXBYHL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T06:22:28.402Z"
   }
 ]
