@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G4MG6SZ9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Type C to Lighting Cable for 27W Fast Charging | 480 Mbps Data Transfer | 1.2 m (3.9 ft) Perfect Cable Length | Premium Nylon Braidi...",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 999,
+    "savings": 770,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "15,036",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51llyiz422L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G4MG6SZ9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T06:07:30.589Z"
+  },
+  {
     "id": "amz:B09W5YXX84",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Nbh5ptH8L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BD7YHZWT?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T03:07:25.728Z"
-  },
-  {
-    "id": "amz:B01L8ZNWN2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "HP v236w USB 2.0 64GB Pen Drive, Metal",
-    "description": "",
-    "dealPrice": 1099,
-    "mrp": 3499,
-    "savings": 2400,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "86,084",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61xNG4wjOuL._SL1400_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01L8ZNWN2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T02:52:19.343Z"
   }
 ]
