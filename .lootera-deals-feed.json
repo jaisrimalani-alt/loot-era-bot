@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08SMFYX1C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Power Sneaker Cleaning Shampoo | Cleaning Shampoo for Sports Shoes Sneakers and Canvas I White Shoe Cleaner | Shoe Cleaner Foam Spray",
+    "description": "",
+    "dealPrice": 179,
+    "mrp": 399,
+    "savings": 220,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "898",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61eW6nToXLL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08SMFYX1C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T04:52:25.938Z"
+  },
+  {
     "id": "amz:B01HJI0FS2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61s6d6BxW4L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CXDN7V9N?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T01:22:28.522Z"
-  },
-  {
-    "id": "amz:B0CSDNFGFB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "URBANMONK 2&#34; H x 39&#34; L Silicon Door Gap Filler Bottom Seal Gap up to 1 Inch | Door Stopper for Home Rubber | Door Bottom Sealing ...",
-    "description": "",
-    "dealPrice": 289,
-    "mrp": 599,
-    "savings": 310,
-    "discountPct": 52,
-    "rating": null,
-    "reviewCount": "4,483",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61AUBW2AubL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CSDNFGFB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T01:07:26.053Z"
   }
 ]
