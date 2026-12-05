@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DSFTRX77",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable), Black",
+    "description": "",
+    "dealPrice": 625,
+    "mrp": 3499,
+    "savings": 2874,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "3,530",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61bB+v8qJqL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DSFTRX77?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T00:52:20.027Z"
+  },
+  {
     "id": "amz:B0CNM27L5P",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71BJ97yWYgL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GH39VKKG?tag=looteradea0b5-21",
     "postedAt": "2026-12-03T21:37:03.496Z"
-  },
-  {
-    "id": "amz:B00M6P68NU",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Gala Sponge Wipe for Kitchen Cleaning, Biodegradable Cellulose Cleaning Sponge for Home & Utensils (5 Pcs Pack)",
-    "description": "",
-    "dealPrice": 142,
-    "mrp": 280,
-    "savings": 138,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "9,868",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/814N+x9jHpL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00M6P68NU?tag=looteradea0b5-21",
-    "postedAt": "2026-12-03T21:22:02.858Z"
   }
 ]
