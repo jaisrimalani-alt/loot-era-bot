@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01HJI0FS2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Dell MS116 USB Optical Mouse (Black)",
+    "description": "",
+    "dealPrice": 295,
+    "mrp": 1499,
+    "savings": 1204,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "61,493",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51a1LryFTZS._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01HJI0FS2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T04:36:53.091Z"
+  },
+  {
     "id": "amz:B0HJ7W9F8M",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61AUBW2AubL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CSDNFGFB?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T01:07:26.053Z"
-  },
-  {
-    "id": "amz:B073P9RLWP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch for Women with Round Dial & Water Resistant Women's Wrist Watches",
-    "description": "",
-    "dealPrice": 2239,
-    "mrp": 4995,
-    "savings": 2756,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "2,432",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Vvqb1kyNL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B073P9RLWP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T00:52:53.367Z"
   }
 ]
