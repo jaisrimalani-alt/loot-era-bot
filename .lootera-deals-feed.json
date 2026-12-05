@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F3SX585X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Invisible Height Increase Shoe Insole Air Cushions 3cm Make You Taller, Supportive Comfort Foot Care Ankle Support Cushion - For Men And ...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 899,
+    "savings": 600,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "3,532",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71sn3LFQj0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F3SX585X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T13:51:47.796Z"
+  },
+  {
     "id": "amz:B0CXTFGZP3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61tP555kCHL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FSCSQN4D?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T09:52:05.347Z"
-  },
-  {
-    "id": "cue:133439",
-    "type": "cuelinks",
-    "source": "Shapercult",
-    "categoryName": "Brand Offer",
-    "title": "Flat 18% Off on Stunning High Waist Shaper Shorts Today!",
-    "description": "Snag a fantastic 18% off on our trendy High Waist Shaper Shorts. Price slashed to just Rs. 1299! Take your pick between upper knee or upper thigh fit. Shop now and transform your wardrobe!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshapercult.com%2Fproducts%2Fshapercult-essentials-all-day-every-way-high-waist-shaper-short",
-    "postedAt": "2026-12-04T09:37:24.800Z"
   }
 ]
