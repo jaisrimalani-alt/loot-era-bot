@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DWLXFLRF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
+    "description": "",
+    "dealPrice": 2747,
+    "mrp": 4995,
+    "savings": 2248,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "371",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71sd-X0MB7L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DWLXFLRF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T14:52:26.241Z"
+  },
+  {
     "id": "amz:B0F3SX585X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshapercult.com%2Fproducts%2Fskyn-longline-bralette",
     "postedAt": "2026-12-04T09:52:17.981Z"
-  },
-  {
-    "id": "amz:B0FSCSQN4D",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics Android Smart LED Projector, 4K UHD Support, 4000 Lumens, 100\" Screen Size, 240° Tiltable, Auto Keystone, OTT Apps (Netflix, Pr...",
-    "description": "",
-    "dealPrice": 5499,
-    "mrp": 14999,
-    "savings": 9500,
-    "discountPct": 63,
-    "rating": null,
-    "reviewCount": "1,278",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61tP555kCHL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FSCSQN4D?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T09:52:05.347Z"
   }
 ]
