@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HND8T2DY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR HEALTH SUPER SOFT Men's Chunky Sole Clogs | Perforated Breathable Upper | Textured Cushioned Footbed | Lightweight Slip-On for Hom...",
+    "description": "",
+    "dealPrice": 657,
+    "mrp": 2499,
+    "savings": 1842,
+    "discountPct": 74,
+    "rating": null,
+    "reviewCount": "63",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71R4Uf8zZuL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HND8T2DY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-05T08:51:58.269Z"
+  },
+  {
     "id": "amz:B01N56X1EW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71iWfbFvS5L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C1BQCL4P?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T05:37:16.933Z"
-  },
-  {
-    "id": "cue:133397",
-    "type": "cuelinks",
-    "source": "HealthKart",
-    "categoryName": "Brand Offer",
-    "title": "Incredible Offer: Up to 55% Off Yoga Protein Bars + 5% Additional Off!",
-    "description": "Snag a fantastic up to 55% discount on Yoga protein bars now! Get an extra 5% off when you apply the coupon at the checkout. Starting from Rs 94, it's time to indulge in a nutritious snack! Hurry, this enticing offer won",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "YOG5",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.healthkart.com%2Fsale%2Fyogabar",
-    "postedAt": "2026-12-04T05:22:01.613Z"
   }
 ]
