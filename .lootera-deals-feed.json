@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0B3XX8P9C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "JBL Flip Essential 2, Wireless Portable Bluetooth Speaker with Deep Base, IPX7 Water & Dustproof (Without Mic, Black)",
+    "description": "",
+    "dealPrice": 5299,
+    "mrp": 9999,
+    "savings": 4700,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "10,168",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51bfIuFGCAL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0B3XX8P9C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T10:07:14.727Z"
+  },
+  {
     "id": "amz:B0H4WM1SJ4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71y5c3X1UiL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GKGL6MM6?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T16:36:49.071Z"
-  },
-  {
-    "id": "amz:B0CN3B5GQJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "AKANSHA Keshajyoti Natural Ayurvedic Deep Nourishing Liquid Shampoo, 1 Count",
-    "description": "",
-    "dealPrice": 191,
-    "mrp": 330,
-    "savings": 139,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "562",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61UQTwbpnsL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CN3B5GQJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T16:21:49.841Z"
   }
 ]
