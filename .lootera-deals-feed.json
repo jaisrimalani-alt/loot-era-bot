@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07QVSQP7Z",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Classics Analog Couple Watches Set, Round Dial, Water Resistant, Wrist Watch, Couple Gifts for Wedding & Anniversary",
+    "description": "",
+    "dealPrice": 2557,
+    "mrp": 4895,
+    "savings": 2338,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "667",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/711WuyQVdHL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07QVSQP7Z?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T10:37:02.905Z"
+  },
+  {
     "id": "amz:B0B3XX8P9C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51gEEu7splL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HNS64H7M?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T17:07:25.434Z"
-  },
-  {
-    "id": "amz:B0GKGL6MM6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Regent Collection Analog Quartz Watch for Men with Round Dial and Stainless Steel Strap, Metal Case, Date Display, Luminous Hands & Hour ...",
-    "description": "",
-    "dealPrice": 1338,
-    "mrp": 2950,
-    "savings": 1612,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "647",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71y5c3X1UiL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GKGL6MM6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T16:36:49.071Z"
   }
 ]
