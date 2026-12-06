@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H4WM1SJ4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Parachute Advansed Rosemary enriched Coconut Hair Oil For Promoting Hair Growth, 100ml| Up to 2x Thicker Hair| Nourishes & Strengthens Ha...",
+    "description": "",
+    "dealPrice": 65,
+    "mrp": 119,
+    "savings": 54,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "4,952",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71-38+96n0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H4WM1SJ4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T09:07:15.079Z"
+  },
+  {
     "id": "amz:B0GTN5JVJR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61UQTwbpnsL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CN3B5GQJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T16:21:49.841Z"
-  },
-  {
-    "id": "amz:B0CN3GFGWJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "AKANSHA Liquid Nabakuntal Men and Women Nourishing Stengthening Hair Tonic Spa Treatment",
-    "description": "",
-    "dealPrice": 241,
-    "mrp": 465,
-    "savings": 224,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "662",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Ne5PWxakL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CN3GFGWJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T16:06:59.594Z"
   }
 ]
