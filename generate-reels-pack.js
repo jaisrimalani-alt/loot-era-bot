@@ -249,7 +249,7 @@ function buildPosterHtml(deal, logoDataUri) {
       <div class="rating">${escapeHtml(ratingLine)}</div>
     </div>
     <div class="cta">
-      <div class="cta-top">LINK IN BIO &amp; PINNED COMMENT 👇</div>
+      <div class="cta-top">TAP CHANNEL BIO FOR DIRECT LINK 👆</div>
       <div class="cta-sub">Join Telegram: t.me/loot_era_deals for 24×7 Loot Alerts</div>
     </div>
     <div class="disc">Affiliate Offer • Prices &amp; stock verified at time of post and may change rapidly</div>
