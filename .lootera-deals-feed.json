@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DNPWJLQC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "realme Buds Wireless 5 ANC in Ear Bluetooth Headphones,50dB ANC, 13.6mm Dynamic Bass Driver,360° Spatial Audio,45ms Low Latency,Upto 38hr...",
+    "description": "",
+    "dealPrice": 1479,
+    "mrp": 2799,
+    "savings": 1320,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "96,246",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/412-YzPRcPL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DNPWJLQC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T11:52:21.830Z"
+  },
+  {
     "id": "amz:B0FMYRVQ8Q",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61D8KaqtL3L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DP28SYQ5?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T18:22:09.760Z"
-  },
-  {
-    "id": "amz:B0GR5KTPBY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Garnier Men, Face Wash, Brightening & Anti-Pollution, TurboBright Double Action, 155 g",
-    "description": "",
-    "dealPrice": 204,
-    "mrp": 340,
-    "savings": 136,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "33,786",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/6111+4g90BL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GR5KTPBY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T18:07:20.909Z"
   }
 ]
