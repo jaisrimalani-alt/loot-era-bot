@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FRY18B79",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Securement Reusable Resealable BOPP Packing Bags, 4x5 Inch, 100 Pcs",
+    "description": "",
+    "dealPrice": 178,
+    "mrp": 399,
+    "savings": 221,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "1,446",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/616G5Ni+aaL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FRY18B79?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T18:37:30.881Z"
+  },
+  {
     "id": "amz:B0GSZ8DDJX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71+qfs4NxVL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GR5MB17T?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T18:58:45.533Z"
-  },
-  {
-    "id": "amz:B0FQYT97V8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "SPS 13 Pockets Expanding File Folder with Buckle Closure,Label Index and Handle for A4/Foolscap/Legal Documents (Brown)",
-    "description": "",
-    "dealPrice": 298,
-    "mrp": 999,
-    "savings": 701,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "1,584",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81hj7CVwbwL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FQYT97V8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T18:52:23.159Z"
   }
 ]
