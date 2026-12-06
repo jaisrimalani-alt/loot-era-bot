@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GLQ6SH1P",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "FLIPZON Premium 3 Layer Clothes Drying Stand with Wheels | Foldable Wings | Double Pole Alloy Steel Rack | 360° Rotatable Hanger Rods | P...",
+    "description": "",
+    "dealPrice": 1000,
+    "mrp": 5000,
+    "savings": 4000,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "2,805",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71KDLSM5EAL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GLQ6SH1P?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T06:07:02.400Z"
+  },
+  {
     "id": "amz:B0CJJ9H4XK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/510sE7C5XYL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FBFYR763?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T14:37:23.868Z"
-  },
-  {
-    "id": "amz:B0GFN87SXK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "PHILIPS 5W VION White LED Desk Light | 3-in-1 Study & Table Lamp | EyeComfort Technology | Adjustable Design | Energy Efficient LED Lamp ...",
-    "description": "",
-    "dealPrice": 598,
-    "mrp": 1018,
-    "savings": 420,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "456",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51343DtSvAL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GFN87SXK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T14:21:48.669Z"
   }
 ]
