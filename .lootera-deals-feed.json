@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08HN3N28W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Lip Care | Rosy Lips Tinted Lip Balm Stick | Up to 48Hr Moisturization | with Almond Oil & Rose Extract | Made in South Korea | ...",
+    "description": "",
+    "dealPrice": 114,
+    "mrp": 299,
+    "savings": 185,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "623",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/419VNrtrp8L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08HN3N28W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T08:22:29.783Z"
+  },
+  {
     "id": "amz:B0FX418XT8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/719RiDAGXtL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CLRCTC58?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T15:37:07.811Z"
-  },
-  {
-    "id": "amz:B0GDTSH5BW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics Wireless Mouse, Dual Mode 2.4GHz + BT, Up to 1600 DPI, USB Nano Receiver, Lightweight Design, Multicolor LED Lights, Rechargeab...",
-    "description": "",
-    "dealPrice": 411,
-    "mrp": 799,
-    "savings": 388,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "10,440",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51ItzIBMg6L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GDTSH5BW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T15:22:03.339Z"
   }
 ]
