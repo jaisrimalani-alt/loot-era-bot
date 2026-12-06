@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FH5CG953",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Whisper Bindazzz Nights 30 XXXL Sanitary Pads, Upto 0% Leaks All Night Long, For Super Heavy Flow, Nearly 75% Longer with Wider Back, Dou...",
+    "description": "",
+    "dealPrice": 536,
+    "mrp": 1095,
+    "savings": 559,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "20,600",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71b93vVJuFL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FH5CG953?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T19:52:29.825Z"
+  },
+  {
     "id": "amz:B0H7WYLTX6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51DXoXxR9aL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08JM29834?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T21:07:30.269Z"
-  },
-  {
-    "id": "amz:B09S5GC5BT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Modern Mesh Qtz Basic Black Round Dial Men's Watch 25200046, Ionic Plated Black Steel Material, Multi Color Band, Analog",
-    "description": "",
-    "dealPrice": 5040,
-    "mrp": 12600,
-    "savings": 7560,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "47",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71GDmOSEoLL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09S5GC5BT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T20:07:19.774Z"
   }
 ]
