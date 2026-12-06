@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GDTWPHJX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "DERMATOUCH Kojic Acid Ceramide SPF 50 PA+++ Natural Lip Balm - 5g | Moisturizing • Sun Protection • Nourishing | Reduces Pigmentation & H...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 249,
+    "savings": 100,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "451",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51c9rj-KZLL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GDTWPHJX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T21:37:19.220Z"
+  },
+  {
     "id": "amz:B0GF35DC47",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/710yyaZguVL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GJDX22QZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T23:37:14.412Z"
-  },
-  {
-    "id": "amz:B0G48KWP3C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt BassHeads 210 Wired Earphones with 10mm Drivers, Signature Sound, in-Line Microphone, 3.5mm Jack, Voice Assistant & 120cm Cable (Act...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 599,
-    "savings": 300,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "123,101",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61hbAbUHDxL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G48KWP3C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T21:36:57.679Z"
   }
 ]
