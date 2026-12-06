@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GTN5JVJR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "RAVIAD 20W Original (MFi-Certified) Super Fast Charger Adapter & Lightning Cable, Compatible with iPhone 14/14 Plus/14 Pro/14 Pro Max/13/...",
+    "description": "",
+    "dealPrice": 499,
+    "mrp": 3800,
+    "savings": 3301,
+    "discountPct": 87,
+    "rating": null,
+    "reviewCount": "38,878",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Uf7cc6k6L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GTN5JVJR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T08:52:17.797Z"
+  },
+  {
     "id": "amz:B0DPMXQ8DP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Ne5PWxakL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CN3GFGWJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T16:06:59.594Z"
-  },
-  {
-    "id": "amz:B07WYJVMY6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "iQOO Z11 Lite 44W 5G (Midnight Blue, 4GB RAM, 64GB Storage)",
-    "description": "",
-    "dealPrice": 17499,
-    "mrp": 30999,
-    "savings": 13500,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "309",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51XJr6CKc8L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07WYJVMY6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T15:52:30.872Z"
   }
 ]
