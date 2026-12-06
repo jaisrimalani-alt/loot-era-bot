@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7WYLTX6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Kidsmate Zoom Trike Cycle for Kids 2-5 Years | Tricycle for Kids | Tricycle for Boys & Girls | Baby Cycle with Anti-Skid EVA Wheels, Bell...",
+    "description": "",
+    "dealPrice": 1160,
+    "mrp": 4999,
+    "savings": 3839,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "331",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81PO1aoypjL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7WYLTX6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T19:22:03.055Z"
+  },
+  {
     "id": "amz:B0FT8LXYM1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71GDmOSEoLL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09S5GC5BT?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T20:07:19.774Z"
-  },
-  {
-    "id": "amz:B0C376RWQP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics-NS1000 Laptop Stand Featuring Foldable Design, Anti-Slip Silicone Rubber Pads, Supports Maximum of 5kgs Weight, 6 Adjustable Le...",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 1399,
-    "savings": 1170,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "6,094",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51B4emQb6yL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C376RWQP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T19:52:28.127Z"
   }
 ]
