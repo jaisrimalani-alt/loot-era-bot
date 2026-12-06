@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GDG2JFDK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics USB Extension Cable, 1.5 Meter Length, 480Mbps Data Transfer, Full Copper Core, Nickel-Plated Connectors, Durable Build, For TV...",
+    "description": "",
+    "dealPrice": 129,
+    "mrp": 599,
+    "savings": 470,
+    "discountPct": 78,
+    "rating": null,
+    "reviewCount": "890",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Sm3PYWxZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GDG2JFDK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T20:06:59.518Z"
+  },
+  {
     "id": "amz:B0FH5CG953",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71ULIfBnMHL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HJ2GLH56?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T21:22:23.030Z"
-  },
-  {
-    "id": "amz:B08JM29834",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Workwear Quartz Multifunction Black Dial Black Metal Strap Watch for Men - NT1805NM02",
-    "description": "",
-    "dealPrice": 6156,
-    "mrp": 8795,
-    "savings": 2639,
-    "discountPct": 30,
-    "rating": null,
-    "reviewCount": "554",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51DXoXxR9aL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08JM29834?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T21:07:30.269Z"
   }
 ]
