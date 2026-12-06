@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G5PNCT6F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "NIVEA Derma Control Even Tone Underarm Deo Roll-On for Women | Smoother & Brighter Underarms | 72H Derma Active Protection | With Pure Hy...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 249,
+    "savings": 100,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "1,604",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ThjDyUYNL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G5PNCT6F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T04:52:04.307Z"
+  },
+  {
     "id": "amz:B0CJ17HHHD",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51hZtBRUFBL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BG8LZNYL?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T14:07:25.195Z"
-  },
-  {
-    "id": "amz:B0D37LQZBY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Memory Foam Shoe Insoles, Elastic Shock Absorbing Height Increasing Sports Shoe Insoles For Men And Women Cuttable Soft Breathable Honeyc...",
-    "description": "",
-    "dealPrice": 328,
-    "mrp": 599,
-    "savings": 271,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "2,484",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71DcTqD0LXL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D37LQZBY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T13:37:28.767Z"
   }
 ]
