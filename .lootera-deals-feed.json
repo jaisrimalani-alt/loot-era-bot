@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CJJ9H4XK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "DIZORO Compatible for iPhone 15 Case 6.1, Slim Liquid Silicone Case 3 Layers Full Covered Soft Gel Rubber Phone Case Protective Cover 6.1...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "6,654",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51g5kI3dHiL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CJJ9H4XK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T05:52:15.597Z"
+  },
+  {
     "id": "amz:B0G5PNCT6F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51343DtSvAL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GFN87SXK?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T14:21:48.669Z"
-  },
-  {
-    "id": "amz:B0BG8LZNYL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Portronics Toad One Bluetooth Mouse with 2.4 GHz & BT 5.3 Dual Wireless, 6 Buttons, Rechargeable, RGB Lights, Connect 3 Devices, Ergonomi...",
-    "description": "",
-    "dealPrice": 459,
-    "mrp": 1499,
-    "savings": 1040,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "10,787",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51hZtBRUFBL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BG8LZNYL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T14:07:25.195Z"
   }
 ]
