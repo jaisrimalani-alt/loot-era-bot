@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CJ17HHHD",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "OpenTech® Military-Grade Gorilla Tempered Glass for iPhone 15 / iPhone 16 with Edge to Edge Coverage - Case Friendly Screen Protector, An...",
+    "description": "",
+    "dealPrice": 298,
+    "mrp": 999,
+    "savings": 701,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "69,635",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61CLNEbK+ML._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CJ17HHHD?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T04:22:15.860Z"
+  },
+  {
     "id": "amz:B0H6JBZ4ZQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71DcTqD0LXL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D37LQZBY?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T13:37:28.767Z"
-  },
-  {
-    "id": "amz:B0FM37T5JX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Rockerz 301 ANC, (~30dB) ANC, 13mm Drivers,ENx, 40ms Low Latency, Hall Switch, App Support, Bluetooth Neckband, Wireless with Mic Ea...",
-    "description": "",
-    "dealPrice": 1299,
-    "mrp": 3490,
-    "savings": 2191,
-    "discountPct": 63,
-    "rating": null,
-    "reviewCount": "47,731",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61rXeQIF0XL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FM37T5JX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T13:22:02.672Z"
   }
 ]
