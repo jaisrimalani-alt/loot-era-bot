@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09D8BQM7C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR EXTRA SOFT Care Diabetic Orthopedic Pregnancy Flat Super Comfort Dr Flipflops and House Slippers For Women's and Girl's",
+    "description": "",
+    "dealPrice": 363,
+    "mrp": 999,
+    "savings": 636,
+    "discountPct": 64,
+    "rating": null,
+    "reviewCount": "61,135",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09D8BQM7C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T02:07:16.044Z"
+  },
+  {
     "id": "amz:B09DC9B71T",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71BMeCVMZOL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DB5XSKLJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T12:52:28.967Z"
-  },
-  {
-    "id": "cue:133473",
-    "type": "cuelinks",
-    "source": "Mymuse",
-    "categoryName": "Brand Offer",
-    "title": "Take Advantage of an Extra 15% Off MyMuse Collections!",
-    "description": "Act fast—this offer won't last long! Receive an additional 15% off on MyMuse intimate selections. No minimum order value necessary. Claim your promo code while supplies last!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "MUSEFAM15",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fmymuse.in%2F",
-    "postedAt": "2026-12-04T12:37:25.871Z"
   }
 ]
