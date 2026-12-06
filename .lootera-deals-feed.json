@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FT8LXYM1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Mario Cable Ties 3.0mm x 250mm (10 Inch) White – 100 Pack Zip Ties, Heavy Duty Nylon, Self-Locking, UV Resistant, Multi-Purpose Wire Orga...",
+    "description": "",
+    "dealPrice": 175,
+    "mrp": 299,
+    "savings": 124,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "184",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61l14eCuuEL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FT8LXYM1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T18:52:22.042Z"
+  },
+  {
     "id": "amz:B0FRY18B79",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51B4emQb6yL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C376RWQP?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T19:52:28.127Z"
-  },
-  {
-    "id": "amz:B0GR5MB17T",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Garnier Men Acno Fight Gentle Cleanser Facewash | For Acne-Prone, Sensitive Male Skin | 155g",
-    "description": "",
-    "dealPrice": 189,
-    "mrp": 325,
-    "savings": 136,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "800",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71+qfs4NxVL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GR5MB17T?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T18:58:45.533Z"
   }
 ]
