@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09DC9B71T",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Cocoa Glow Serum In Lotion, 600 ml | 100% Pure Cocoa & Shea Butter for Glowing & Soft Skin",
+    "description": "",
+    "dealPrice": 387,
+    "mrp": 930,
+    "savings": 543,
+    "discountPct": 58,
+    "rating": null,
+    "reviewCount": "53,920",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/510lEv3eifL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09DC9B71T?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T00:07:15.521Z"
+  },
+  {
     "id": "amz:B0D2R26HFV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fmymuse.in%2F",
     "postedAt": "2026-12-04T12:37:25.871Z"
-  },
-  {
-    "id": "amz:B0FR9GSWR8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Frido Cloud Comfort Slippers for Women & Men | Available in 2 Options- Arch Support & Without Arch |Orthopedic Soft Home Chappal Unisex S...",
-    "description": "",
-    "dealPrice": 799,
-    "mrp": 1437,
-    "savings": 638,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "3,546",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71dEiDhz6AL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FR9GSWR8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T11:52:23.411Z"
   }
 ]
