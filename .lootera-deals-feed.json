@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FY6C3GXS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Parachute Advansed Aloe Vera Enriched Coconut Hair Oil Gold | 5X Aloe Vera With Coconut | Makes Hair Sooperr Soft | 600ml",
+    "description": "",
+    "dealPrice": 291,
+    "mrp": 540,
+    "savings": 249,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "6,652",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51+kQrPoi3L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FY6C3GXS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T11:22:27.670Z"
+  },
+  {
     "id": "amz:B07QVSQP7Z",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61TlC-wuOQL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CXMCB4D5?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T17:22:21.116Z"
-  },
-  {
-    "id": "amz:B0HNS64H7M",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Asus Expertbook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1503CVAYB-S73384WS Thin and Light Laptop (15.6 inch, Misty Grey...",
-    "description": "",
-    "dealPrice": 54490,
-    "mrp": 99990,
-    "savings": 45500,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "1",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51gEEu7splL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HNS64H7M?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T17:07:25.434Z"
   }
 ]
