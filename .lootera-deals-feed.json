@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FC2YFSN4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt Airdopes 219, 4Mics ENx, 40H Battery, Best in Segment for Calling, App Support, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones w...",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 3990,
+    "savings": 3091,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "9,529",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61oPWuyuT2L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FC2YFSN4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T02:36:54.540Z"
+  },
+  {
     "id": "amz:B0D12F6VPN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.nykaafashion.com%2Fop%2F1156546%3Fcoupon_offer_id%3D1156546%26couponId%3DNTBFS500",
     "postedAt": "2026-12-04T13:07:26.192Z"
-  },
-  {
-    "id": "amz:B0FP4S4JX2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Kleenest Magic Eraser Cleaning Sponge – Pack of 4, Chemical-Free",
-    "description": "",
-    "dealPrice": 219,
-    "mrp": 499,
-    "savings": 280,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "5,222",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61ykzpOaFKL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FP4S4JX2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T13:07:11.166Z"
   }
 ]
