@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H6JBZ4ZQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Skybags Brat Pro Max 35L Laptop Backpack (Upto 15.6&#34;), 3 Compartments",
+    "description": "",
+    "dealPrice": 678,
+    "mrp": 2100,
+    "savings": 1422,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "733",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/719XnlqLrHL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H6JBZ4ZQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-06T02:51:53.121Z"
+  },
+  {
     "id": "amz:B0FC2YFSN4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61rXeQIF0XL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FM37T5JX?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T13:22:02.672Z"
-  },
-  {
-    "id": "cue:133481",
-    "type": "cuelinks",
-    "source": "Nykaa Fashion",
-    "categoryName": "Brand Offer",
-    "title": "Enjoy ₹500 Savings on Fable Street Fashion When You Spend ₹4000+!",
-    "description": "Take advantage of fabulous discounts on Fable StreetEnter the coupon code for ₹500 OffAvailable on purchases of ₹4000 and upShop today and claim your discount!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "NTBFS500",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.nykaafashion.com%2Fop%2F1156546%3Fcoupon_offer_id%3D1156546%26couponId%3DNTBFS500",
-    "postedAt": "2026-12-04T13:07:26.192Z"
   }
 ]
