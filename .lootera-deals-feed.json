@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H1WVW8VY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "iQOO Z11 Lite 44W 5G (Midnight Blue, 6GB RAM, 128GB Storage) | 6500mAh Battery with 44W Fast Charging* | Dimensity 6300 with 579k+ AnTuTu...",
+    "description": "",
+    "dealPrice": 22499,
+    "mrp": 38499,
+    "savings": 16000,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "625",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51fSAo9QtVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H1WVW8VY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T13:22:32.663Z"
+  },
+  {
     "id": "amz:B09RV5MGQ2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51a1LryFTZS._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01HJI0FS2?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T04:36:53.091Z"
-  },
-  {
-    "id": "amz:B0HJ7W9F8M",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Scotch-Brite Sponge Wipes Reusable Kitchen & House Cleaning Wipes, Easy to Use, Cleans Mess in a Swipe, Multicolor, Biodegradable, Pack of 4",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 320,
-    "savings": 141,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "143",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71bt-vLU5wL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HJ7W9F8M?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T04:21:50.410Z"
   }
 ]
