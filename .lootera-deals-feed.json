@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H26GPSGK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "LUMONY® Pack of 2 - Spray Bottle 500 ML Transparent Clear Empty Water Spray Bottles,Water Liquid Sprayer Set for Face, Hair, Garden, Sani...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 599,
+    "savings": 450,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "1,408",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71bR5g9nWGL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H26GPSGK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T17:07:33.692Z"
+  },
+  {
     "id": "amz:B0H1WVW8VY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61eW6nToXLL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08SMFYX1C?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T04:52:25.938Z"
-  },
-  {
-    "id": "amz:B01HJI0FS2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Dell MS116 USB Optical Mouse (Black)",
-    "description": "",
-    "dealPrice": 295,
-    "mrp": 1499,
-    "savings": 1204,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "61,493",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51a1LryFTZS._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01HJI0FS2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T04:36:53.091Z"
   }
 ]
