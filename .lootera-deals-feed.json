@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H6JP1SM4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Skybags Brat Pro Max 35L Laptop Backpack (Upto 15.6&#34;), 3 Compartments",
+    "description": "",
+    "dealPrice": 823,
+    "mrp": 2100,
+    "savings": 1277,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "741",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71FlP-n8xNL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H6JP1SM4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T02:36:55.470Z"
+  },
+  {
     "id": "amz:B0D9S87H53",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61K3e5X2vDL._SL1100_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09QGZFBPM?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T00:21:55.709Z"
-  },
-  {
-    "id": "amz:B0FMRKSLJY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt Type C to C 65W Fast Charging Cable with 480 Mbps Data Transfer, Tangle-Free Cable in Premium Nylon Braided Design (Carbon Black)",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 799,
-    "savings": 620,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "2,089",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61JSDyQcnaL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FMRKSLJY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T00:07:24.041Z"
   }
 ]
