@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0B6Y3FNV7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "L'Oreal Paris Hyaluron Moisture 72H Conditioner - Hyaluronic Acid, 175ml",
+    "description": "",
+    "dealPrice": 175,
+    "mrp": 345,
+    "savings": 170,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "26,266",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/511fPrnY+bL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0B6Y3FNV7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T05:07:19.355Z"
+  },
+  {
     "id": "amz:B00KXULGJQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/719lk7wOueL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GZ3FBR3W?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T02:06:52.424Z"
-  },
-  {
-    "id": "amz:B0DBGP48NW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "realme Buds T310 True Wireless in-Ear Earbuds with 46dB Hybrid ANC, 360° Spatial Audio, 12.4mm Dynamic Bass Driver, Upto 40Hrs Battery an...",
-    "description": "",
-    "dealPrice": 2098,
-    "mrp": 3999,
-    "savings": 1901,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "11,369",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61dj32WdrxL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DBGP48NW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T01:52:17.490Z"
   }
 ]
