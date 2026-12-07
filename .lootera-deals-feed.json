@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09RV5MGQ2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Dual Gel Heavy Duty Trimmable Insoles | For Loose Shoes or Replacing Existing Insoles | Thick Shoe Inserts | Extra Comfort and Support | ...",
+    "description": "",
+    "dealPrice": 689,
+    "mrp": 1699,
+    "savings": 1010,
+    "discountPct": 59,
+    "rating": null,
+    "reviewCount": "8,718",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/8159yPq365L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09RV5MGQ2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T11:07:24.476Z"
+  },
+  {
     "id": "amz:B0GR6MSFTY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71bt-vLU5wL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HJ7W9F8M?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T04:21:50.410Z"
-  },
-  {
-    "id": "amz:B09RGJCVW6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Puma Mens Dazzler Sneaker",
-    "description": "",
-    "dealPrice": 1289,
-    "mrp": 3999,
-    "savings": 2710,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "10,666",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51GOpp8rAJL._SL1200_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09RGJCVW6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T04:06:58.192Z"
   }
 ]
