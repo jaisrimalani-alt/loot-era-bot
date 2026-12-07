@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DJQXKJ3B",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Men's Synthetic Leather Lightweight Comfortable Trendy Outdoor Casual Shoes Slip On Chelsea Boots",
+    "description": "",
+    "dealPrice": 471,
+    "mrp": 1999,
+    "savings": 1528,
+    "discountPct": 76,
+    "rating": null,
+    "reviewCount": "1,662",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71A-T7rYeGL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DJQXKJ3B?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T06:37:19.390Z"
+  },
+  {
     "id": "amz:B0FYNVXX4Q",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/6151QO9IlAL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FP22HBH9?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T03:07:16.709Z"
-  },
-  {
-    "id": "amz:B0HB9TH7J1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Complete Suede & Nubuck Shoe Cleaning Kit - Brush, Eraser & Spray",
-    "description": "",
-    "dealPrice": 899,
-    "mrp": 1499,
-    "savings": 600,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "55",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61QPXh64zML._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HB9TH7J1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T02:37:04.767Z"
   }
 ]
