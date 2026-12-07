@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FNDD3TCX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "AGARO Royal Electric Spin Scrubber, Cleaning Brush Scrubber for Home, 400RPM/Mins - 8 Replaceable Brush Heads - 90Mins Work Time,3 Adjust...",
+    "description": "",
+    "dealPrice": 2899,
+    "mrp": 5999,
+    "savings": 3100,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "4,371",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71FNoF-RlSL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FNDD3TCX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T08:52:29.163Z"
+  },
+  {
     "id": "amz:B0924FLJDZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/611I0f+I+MS._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B078Y2PJL4?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T03:51:47.401Z"
-  },
-  {
-    "id": "amz:B0H26N88Z6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "LUMONY® Lice Comb For Women And Kids Stainless Steel Lice Terminator Fine Egg Nit Lice Egg Removal Comb For Women and Men",
-    "description": "",
-    "dealPrice": 129,
-    "mrp": 599,
-    "savings": 470,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "2,126",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81qrqvi4c5L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H26N88Z6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T03:37:03.412Z"
   }
 ]
