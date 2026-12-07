@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CV7GMSJY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Amazon Brand - Presto! Active Wash Detergent Powder | 4 Kg | Tough On Stains | Gentle On Fabrics | Colour-Safe | Refreshing Fragrance | M...",
+    "description": "",
+    "dealPrice": 233,
+    "mrp": 400,
+    "savings": 167,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "18,131",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71sw37D5N1L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CV7GMSJY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T02:07:17.224Z"
+  },
+  {
     "id": "amz:B0GDTWPHJX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61VzdOJJr8L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B083JXVKZF?tag=looteradea0b5-21",
     "postedAt": "2026-12-04T23:52:02.200Z"
-  },
-  {
-    "id": "amz:B0GJDX22QZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "The Indus Valley Stainless Steel 2.5ltr Strainer Pot/Rice Pot for Noodles, Pasta, Corn, SOYA, Vegetables & Rice | Induction & Gas Friendl...",
-    "description": "",
-    "dealPrice": 1399,
-    "mrp": 2329,
-    "savings": 930,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "957",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/710yyaZguVL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GJDX22QZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-04T23:37:14.412Z"
   }
 ]
