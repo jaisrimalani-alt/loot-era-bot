@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B00KXULGJQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "TP-Link AC750 WiFi Range Extender | Up to 750Mbps | Dual Band WiFi Extender, Repeater, WiFi Signal Booster, Access Point| Easy Set-Up | E...",
+    "description": "",
+    "dealPrice": 1761,
+    "mrp": 5499,
+    "savings": 3738,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "64,580",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61+8YQqHC0L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B00KXULGJQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T04:52:09.180Z"
+  },
+  {
     "id": "amz:B006QHB88O",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61dj32WdrxL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DBGP48NW?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T01:52:17.490Z"
-  },
-  {
-    "id": "amz:B0G14KL2HS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Gulabari White Rose Soap - 450g (150g x 3) | Moisturizing Bathing Soap for Soft, Glowing Skin for Skin & Body | Goodness of Almond Milk, ...",
-    "description": "",
-    "dealPrice": 109,
-    "mrp": 198,
-    "savings": 89,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "4,447",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Loaak0U0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G14KL2HS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T01:07:16.133Z"
   }
 ]
