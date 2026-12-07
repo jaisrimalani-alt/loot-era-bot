@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HRSFGGHQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Smartby Original Remote Control Compatible with Mi All Model Smart 4K LED TV with Voice Control and Bluetooth Connectivity",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "12,898",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/3144MpxtjBL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HRSFGGHQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T19:07:29.075Z"
+  },
+  {
     "id": "amz:B0H4H12WZG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71FOccCOQmL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FC2Y3XGV?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T05:21:56.039Z"
-  },
-  {
-    "id": "amz:B0C7CD6S9F",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Vim Bar - 200gm X 4 | New Superfast Vim Dishwash Bar - Removes burnt & stickiest grease with the power of 100 lemons",
-    "description": "",
-    "dealPrice": 82,
-    "mrp": 140,
-    "savings": 58,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "33,399",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51xOUSQmPGL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C7CD6S9F?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T05:06:51.802Z"
   }
 ]
