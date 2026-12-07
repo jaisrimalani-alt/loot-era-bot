@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H4H12WZG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Qubo InstaView Edge Wired Video Door Phone | 2MP Full HD Camera, 7-inch TFT Display, 150° Wide View, Motion Detection, IR Night Vision, A...",
+    "description": "",
+    "dealPrice": 7990,
+    "mrp": 15990,
+    "savings": 8000,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "28",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/610qStwyAoL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H4H12WZG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T17:22:21.679Z"
+  },
+  {
     "id": "amz:B0H26GPSGK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51xOUSQmPGL._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C7CD6S9F?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T05:06:51.802Z"
-  },
-  {
-    "id": "amz:B08SMFYX1C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Power Sneaker Cleaning Shampoo | Cleaning Shampoo for Sports Shoes Sneakers and Canvas I White Shoe Cleaner | Shoe Cleaner Foam Spray",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 399,
-    "savings": 220,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "898",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61eW6nToXLL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08SMFYX1C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T04:52:25.938Z"
   }
 ]
