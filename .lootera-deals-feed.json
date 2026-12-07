@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01ECMFDMQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "VMS Professional Deluxe Heavy-Duty A3 Hot & Cold Laminator",
+    "description": "",
+    "dealPrice": 3399,
+    "mrp": 6000,
+    "savings": 2601,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "1,896",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61uQ7ujWlnL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01ECMFDMQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T03:37:29.408Z"
+  },
+  {
     "id": "amz:B09J8RBPPZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61bB+v8qJqL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DSFTRX77?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T00:52:20.027Z"
-  },
-  {
-    "id": "amz:B0CNM27L5P",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Quick Shoe Cleaning Kit Shoe Cleaner & Medium Bristle Shoe Brush, White Shoe Cleaning Kit, Shoe Cleaner Kit For Sneaker,Sports Shoe Clean...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 499,
-    "savings": 200,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "3,318",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61pL0Dj8uNL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CNM27L5P?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T00:37:26.619Z"
   }
 ]
