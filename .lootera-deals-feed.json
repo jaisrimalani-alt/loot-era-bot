@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09J8RBPPZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Lip Tins Rosy Lips, 17 g | Provides Hydration, Sheer Pink Tint & Glossy Shine",
+    "description": "",
+    "dealPrice": 182,
+    "mrp": 320,
+    "savings": 138,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "6,479",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51dfE7gyJ2L._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09J8RBPPZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T02:52:16.709Z"
+  },
+  {
     "id": "amz:B0H6JP1SM4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61pL0Dj8uNL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CNM27L5P?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T00:37:26.619Z"
-  },
-  {
-    "id": "amz:B09QGZFBPM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Wayona Type C to Type C 6FT/2M 65W Long Fast Charging Cable Compatible with iPhone 17, Air, iPhone 16,15 Pro/Max Series Macbook Air/Pro S...",
-    "description": "",
-    "dealPrice": 359,
-    "mrp": 1099,
-    "savings": 740,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "11,713",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61K3e5X2vDL._SL1100_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09QGZFBPM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T00:21:55.709Z"
   }
 ]
