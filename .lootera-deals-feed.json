@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07YPJLTQW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Maritime Pro Quartz Chronograph Lateen Sail Green Dial Brown Leather Strap Watch for Men - NT1830KL02",
+    "description": "",
+    "dealPrice": 10997,
+    "mrp": 18295,
+    "savings": 7298,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "626",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71pujn1nAVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07YPJLTQW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T21:22:22.034Z"
+  },
+  {
     "id": "amz:B0C1C374G3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51zukHH+ecL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09W5YXX84?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T05:52:26.504Z"
-  },
-  {
-    "id": "amz:B0BTD4S4XF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "American Tourister Valex | 28L Backpack | 17&#34; Laptop Bag | 2 Compartments | College & Office Backpack for Men and Women | Black | 1 Y...",
-    "description": "",
-    "dealPrice": 999,
-    "mrp": 2500,
-    "savings": 1501,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "13,074",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51yfw2JIxwL._SL1080_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BTD4S4XF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T05:36:54.923Z"
   }
 ]
