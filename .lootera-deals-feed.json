@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GR6MSFTY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Desk Calendar 2027, Motivational Table Planner with Notes",
+    "description": "",
+    "dealPrice": 219,
+    "mrp": 599,
+    "savings": 380,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "31",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71WisbVZZZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GR6MSFTY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T10:52:31.556Z"
+  },
+  {
     "id": "amz:B0FNDD3TCX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51GOpp8rAJL._SL1200_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09RGJCVW6?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T04:06:58.192Z"
-  },
-  {
-    "id": "amz:B078Y2PJL4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Stainless Steel Women Karli Rose Gold Dial Analog Watch Bq3181, Rose Gold Band",
-    "description": "",
-    "dealPrice": 7063,
-    "mrp": 11995,
-    "savings": 4932,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "3,562",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/611I0f+I+MS._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B078Y2PJL4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T03:51:47.401Z"
   }
 ]
