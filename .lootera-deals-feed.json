@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GM13VDLG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "VASELINE Cloud Soft SPF 50 PA ++++ Light Moisturiser, 200 ml, for Soft and Bouncy Skin, with Ceramides & Hyaluron Moisture Fillers, Non-S...",
+    "description": "",
+    "dealPrice": 439,
+    "mrp": 765,
+    "savings": 326,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "388",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/5196JAVXlpL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GM13VDLG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-07T22:37:15.325Z"
+  },
+  {
     "id": "amz:B07YPJLTQW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51llyiz422L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G4MG6SZ9?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T06:07:30.589Z"
-  },
-  {
-    "id": "amz:B09W5YXX84",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Men Casual flip flop thong slipper - Dark Brown",
-    "description": "",
-    "dealPrice": 274,
-    "mrp": 649,
-    "savings": 375,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "780",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51zukHH+ecL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09W5YXX84?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T05:52:26.504Z"
   }
 ]
