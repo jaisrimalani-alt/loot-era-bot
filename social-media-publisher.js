@@ -244,12 +244,18 @@ function saveStateSafe(state) {
   fs.writeFileSync(STATE_FILE, JSON.stringify(state, null, 2), 'utf8');
 }
 
-async function prepareDailyReel() {
+async function prepareDailyReel(opts = {}) {
   const state = loadStateSafe();
+  const requestedTier = opts.tier || 'auto';
+  const resolvedTier = requestedTier === 'hero' || requestedTier === 'standard'
+    ? requestedTier
+    : (new Date().getUTCHours() >= 13 ? 'hero' : 'standard');
+
   const res = await generateReelsPack({
     count: 1,
     skipIds: state.postedReelIds || [],
-    stageSite: true
+    stageSite: true,
+    tier: resolvedTier
   });
   const top = res.items[0];
   if (!top) {
@@ -260,6 +266,8 @@ async function prepareDailyReel() {
   const meta = {
     preparedAt: new Date().toISOString(),
     id: top.id,
+    tier: top.tier || resolvedTier,
+    renderMode: top.renderMode || 'unknown',
     ytTitle: top.ytTitle,
     pinnedComment: top.pinnedComment,
     igCaption: top.igCaption,
@@ -269,7 +277,7 @@ async function prepareDailyReel() {
     deal: top.deal
   };
   fs.writeFileSync(META_FILE, JSON.stringify(meta, null, 2), 'utf8');
-  console.log(`🎬 Prepared daily Reel (${top.id}): ${top.mp4Path || top.pngPath}`);
+  console.log(`🎬 Prepared daily Reel (${top.id} • ${meta.tier} • ${meta.renderMode}): ${top.mp4Path || top.pngPath}`);
   return meta;
 }
 
@@ -371,7 +379,12 @@ if (require.main === module) {
       return;
     }
     if (args.includes('--prepare-daily')) {
-      await prepareDailyReel();
+      const tier = args.includes('--hero')
+        ? 'hero'
+        : args.includes('--standard')
+          ? 'standard'
+          : 'auto';
+      await prepareDailyReel({ tier });
       return;
     }
     if (args.includes('--publish-daily')) {
