@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GHXYQ318",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Cetaphil Moisturising Lotion 59 ml for Face & Body, Hydrating Moisturizer for Normal & Dry Skin, Dermatologist Recommended",
+    "description": "",
+    "dealPrice": 236,
+    "mrp": 399,
+    "savings": 163,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "26,953",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/612opzWyPQL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GHXYQ318?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T09:52:30.037Z"
+  },
+  {
     "id": "amz:B01MYXWDF4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/713Uz4MeCeL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DDTGB2L7?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T18:52:00.631Z"
-  },
-  {
-    "id": "amz:B09NKQTDXQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Men's Lace-up Formal Shoes",
-    "description": "",
-    "dealPrice": 719,
-    "mrp": 1299,
-    "savings": 580,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "4,370",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/710+f7XX2FL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09NKQTDXQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T16:07:03.021Z"
   }
 ]
