@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G8K2ZY5N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Sounce USB Mouse Jiggler & Auto Clicker | Undetectable Cursor Shaker & Vibration Device | Plug & Play | 1 Click/Sec in Auto Clicker Mode ...",
+    "description": "",
+    "dealPrice": 369,
+    "mrp": 1299,
+    "savings": 930,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "169",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/615kE7wqvvL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G8K2ZY5N?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T19:06:57.309Z"
+  },
+  {
     "id": "amz:B0CY5J9JFX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09D8BQM7C?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T02:07:16.044Z"
-  },
-  {
-    "id": "amz:B09DC9B71T",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Cocoa Glow Serum In Lotion, 600 ml | 100% Pure Cocoa & Shea Butter for Glowing & Soft Skin",
-    "description": "",
-    "dealPrice": 387,
-    "mrp": 930,
-    "savings": 543,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "53,920",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/510lEv3eifL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09DC9B71T?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T00:07:15.521Z"
   }
 ]
