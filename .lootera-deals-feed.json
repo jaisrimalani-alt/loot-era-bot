@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08KQ7VBYX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Worison 3 mm Thick 8pc Pack Craft Foam Board Set White, 8 x 8 Inches",
+    "description": "",
+    "dealPrice": 284,
+    "mrp": 500,
+    "savings": 216,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "141",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41hJKvbp4XL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08KQ7VBYX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T00:37:31.904Z"
+  },
+  {
     "id": "amz:B0GM13VDLG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lBkEtHr0L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7RPRGK4?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T06:37:21.818Z"
-  },
-  {
-    "id": "amz:B0G4MG6SZ9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Type C to Lighting Cable for 27W Fast Charging | 480 Mbps Data Transfer | 1.2 m (3.9 ft) Perfect Cable Length | Premium Nylon Braidi...",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 999,
-    "savings": 770,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "15,036",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51llyiz422L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G4MG6SZ9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T06:07:30.589Z"
   }
 ]
