@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09GLTW99D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "ELECTOMANIA ® 500ML Plastic Retractable Handheld Bidet Portable of Antislip, Bidet Angled Nozzle Spray with Travel Bag (Green)",
+    "description": "",
+    "dealPrice": 328,
+    "mrp": 999,
+    "savings": 671,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "2,036",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61upNDLhFNL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09GLTW99D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T13:22:27.268Z"
+  },
+  {
     "id": "cue:133608",
     "type": "cuelinks",
     "source": "Plum Goodness",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61AUHA1rnYL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09R1N7P5V?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T21:22:25.278Z"
-  },
-  {
-    "id": "amz:B0BJF1GF29",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog, Day Date Functioning, Strap Watch for Men",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 1499,
-    "savings": 1200,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "3,691",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71CVv+-eVWL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BJF1GF29?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T20:07:26.786Z"
   }
 ]
