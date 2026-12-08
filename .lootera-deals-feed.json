@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FJ2LY2JN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics Wattz 60CC4 Type-C to Type-C Braided Cable, PD 60W, Upto 480Mbps Data Sync, 20 cm, Durable, Charge & Sync, Rapid Charging, Comp...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 699,
+    "savings": 500,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "1,107",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61jkpHqtacL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FJ2LY2JN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T03:06:53.310Z"
+  },
+  {
     "id": "amz:B0G6F726G9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/91rSYoANEbL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01N56X1EW?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T08:22:18.043Z"
-  },
-  {
-    "id": "amz:B0DV5C5FR2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Gesto Portable Fan Rechargeable with LED Light – Foldable Mini Fan, Small Fan,USB Charging Hand Fan with 1200mAh Battery & 3 Speed Modes ...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 1999,
-    "savings": 1600,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "2,589",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/710rCSiRlwL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DV5C5FR2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T08:07:05.843Z"
   }
 ]
