@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BMZCZTYK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "TCCO Natural Sneaker & Shoe Cleaner Wipes - 1 Packs of 80 - Portable Sneakers Cleaner Shoe Wipes Quickly Remove Dirt & Stains - These Dis...",
+    "description": "",
+    "dealPrice": 185,
+    "mrp": 999,
+    "savings": 814,
+    "discountPct": 81,
+    "rating": null,
+    "reviewCount": "3,617",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61lETF6YbmL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BMZCZTYK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T01:22:02.676Z"
+  },
+  {
     "id": "amz:B0FLKBGGG8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61DvHcVGTRL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7C25FR7?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T07:07:03.226Z"
-  },
-  {
-    "id": "amz:B0CP2K2XN8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "SaleOn 8.3X5 Inch Portable Storage Organizer for USB Cable, Earphone, Power Bank,Charger, Hard Disk & Digital Gadgets, with Mesh Pockets ...",
-    "description": "",
-    "dealPrice": 298,
-    "mrp": 899,
-    "savings": 601,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "4,183",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/814GTqb4fEL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CP2K2XN8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T06:52:22.971Z"
   }
 ]
