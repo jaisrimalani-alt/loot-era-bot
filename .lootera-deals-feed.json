@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B008AXYWHQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Men's Analog Watch",
+    "description": "",
+    "dealPrice": 9597,
+    "mrp": 15995,
+    "savings": 6398,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "11,803",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71kbRVr8YfL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B008AXYWHQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T02:07:10.122Z"
+  },
+  {
     "id": "amz:B008FWZ5MS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71aqPsHSEiL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G6124JLC?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T07:36:46.061Z"
-  },
-  {
-    "id": "amz:B0BRL3M8XK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "YOHO Drizzle Soft Slippers for Women, Mild Acupressure, Lightweight, Anti Skid & Slip, Diabetic Footwear for Woman, Home Wear Bathroom Ch...",
-    "description": "",
-    "dealPrice": 503,
-    "mrp": 1499,
-    "savings": 996,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "4,296",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BRL3M8XK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T07:22:14.973Z"
   }
 ]
