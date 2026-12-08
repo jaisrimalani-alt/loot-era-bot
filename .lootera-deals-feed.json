@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133608",
+    "type": "cuelinks",
+    "source": "Plum Goodness",
+    "categoryName": "Brand Offer",
+    "title": "Last Chance! 40% Off on Plum’s Best Selling Combos",
+    "description": "This special deal won’t last long! Indulge in 100% vegan beauty delightsScore 40% off on popular combo packsClaim your savings and shine with Plum!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2Fcollections%2Fplum-best-offers",
+    "postedAt": "2026-12-08T12:37:31.041Z"
+  },
+  {
     "id": "amz:B0CSZ69CHR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71CVv+-eVWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BJF1GF29?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T20:07:26.786Z"
-  },
-  {
-    "id": "amz:B0H37X8YBW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "HAMMER Airflow Neo Bubblegum Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voic...",
-    "description": "",
-    "dealPrice": 649,
-    "mrp": 2499,
-    "savings": 1850,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "3,243",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61x5hlZ-yGL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H37X8YBW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T19:52:23.730Z"
   }
 ]
