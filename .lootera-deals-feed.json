@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CSZ69CHR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Bandhan Quartz Analog Brown Dial Stainless Steel Strap Watch for Couple-18062648QM01P",
+    "description": "",
+    "dealPrice": 6377,
+    "mrp": 8745,
+    "savings": 2368,
+    "discountPct": 27,
+    "rating": null,
+    "reviewCount": "64",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61SqftU-AmL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CSZ69CHR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T11:22:24.129Z"
+  },
+  {
     "id": "amz:B0GHXYQ318",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61x5hlZ-yGL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H37X8YBW?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T19:52:23.730Z"
-  },
-  {
-    "id": "amz:B0DDTGB2L7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Pure Source India 100% Muslin Cloth for Kitchen |Unbleached Cotton for Straining | Food Grade Bpa Free| Chapati Roti Wrapping Fabric | Mo...",
-    "description": "",
-    "dealPrice": 139,
-    "mrp": 599,
-    "savings": 460,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "1,447",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/713Uz4MeCeL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DDTGB2L7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T18:52:00.631Z"
   }
 ]
