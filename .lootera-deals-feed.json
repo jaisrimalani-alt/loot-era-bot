@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09SD448ZV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Samsung Galaxy M12 / A12 / F12 Back Cover Soft Matte Liquid Silicone TPU | Camera Protection | Shockproof Slim Back Case for Samsu...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "21,168",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51gShaU1rmL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09SD448ZV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T06:22:17.505Z"
+  },
+  {
     "id": "amz:B0HNDGCSMN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Xjh93u1jL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08S56PYDJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T13:07:05.596Z"
-  },
-  {
-    "id": "cue:133516",
-    "type": "cuelinks",
-    "source": "The Formal Club",
-    "categoryName": "Brand Offer",
-    "title": "Stunning Wedding Shirts for Men – Starting at Rs. 1799!",
-    "description": "Check out our stylish wedding shirts for men beginning at Rs. 1799. Find your perfect match in a range of colors and materials. Snag this offer—buy yours now! Experience ultimate comfort and elegance for your wedding.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Ftheformalclub.in%2Fcollections%2Fmen-wedding-shirts",
-    "postedAt": "2026-12-05T12:22:29.329Z"
   }
 ]
