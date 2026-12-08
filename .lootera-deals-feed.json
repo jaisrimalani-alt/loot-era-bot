@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H74HSXGK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR HEALTH SUPER SOFT Women’s Orthopedic Soft Platform Slippers | Ultra-Cushioned Shock Absorbing Footbed | Lightweight Anti-Skid Ever...",
+    "description": "",
+    "dealPrice": 573,
+    "mrp": 2499,
+    "savings": 1926,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "2,156",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71HJPMhPOTL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H74HSXGK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T02:21:56.670Z"
+  },
+  {
     "id": "amz:B008AXYWHQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71PAi9ZwQUL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GS5TSQ46?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T07:52:03.367Z"
-  },
-  {
-    "id": "amz:B0G6124JLC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Modern White Flower Pot with Legs | Big Planter | Indoor Outdoor Planter for Home,Garden, Balcony Decor | Tall, Durable & Lightweight Pla...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 999,
-    "savings": 400,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "636",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71aqPsHSEiL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G6124JLC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T07:36:46.061Z"
   }
 ]
