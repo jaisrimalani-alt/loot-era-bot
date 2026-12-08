@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DTTZ6N6J",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Vyb Bliss Quartz Analog Dusty Pink Dial Watch for Women",
+    "description": "",
+    "dealPrice": 892,
+    "mrp": 1785,
+    "savings": 893,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "359",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81L8mj-XkVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DTTZ6N6J?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T08:07:29.626Z"
+  },
+  {
     "id": "amz:B0987P8D21",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71sd-X0MB7L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DWLXFLRF?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T14:52:26.241Z"
-  },
-  {
-    "id": "amz:B0F3SX585X",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Invisible Height Increase Shoe Insole Air Cushions 3cm Make You Taller, Supportive Comfort Foot Care Ankle Support Cushion - For Men And ...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 899,
-    "savings": 600,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "3,532",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71sn3LFQj0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F3SX585X?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T13:51:47.796Z"
   }
 ]
