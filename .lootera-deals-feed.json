@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CY5J9JFX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Hot Water Bag BLACK OLIVE® Heating Gel Bag For Pain Relief Electric Hot Pack Heat Pad Electric Heating Pad For Menstrual, Period Cramps, ...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 1999,
+    "savings": 1700,
+    "discountPct": 85,
+    "rating": null,
+    "reviewCount": "30,491",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61FhBGEH3DL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CY5J9JFX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T18:52:19.256Z"
+  },
+  {
     "id": "amz:B0H8Y83TPD",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/510lEv3eifL._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09DC9B71T?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T00:07:15.521Z"
-  },
-  {
-    "id": "amz:B0D2R26HFV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Samsung Original 25W USB Type-C Travel Adaptor Without Cable for Google Pixel, Xiaomi, Motorola, iPhone, Samsung Galaxy Tab S/A Series, G...",
-    "description": "",
-    "dealPrice": 450,
-    "mrp": 1699,
-    "savings": 1249,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "25,893",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Gu1ib5-RL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D2R26HFV?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T23:37:28.896Z"
   }
 ]
