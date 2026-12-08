@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BTLSPV1D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Shoe Crease Protector for Sneakers | Anti Crease Toe Box Guard Insert | Breathable, Flexible & Washable | Crease Free Shoes",
+    "description": "",
+    "dealPrice": 269,
+    "mrp": 549,
+    "savings": 280,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "968",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Iax8z3cLL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BTLSPV1D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T05:07:01.816Z"
+  },
+  {
     "id": "amz:B08QSQ6QX5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81lZybDFjpL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07B9YYLGG?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T10:22:26.522Z"
-  },
-  {
-    "id": "amz:B0F7Y54PJX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt Rockerz 113, 40 Hours Battery, Dual Pair, Fast Charge, ENx Technology, App Support, Magnetic Buds, Bluetooth Neckband, Wireless in E...",
-    "description": "",
-    "dealPrice": 799,
-    "mrp": 2490,
-    "savings": 1691,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "15,753",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61B5hIAmvdL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F7Y54PJX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T09:52:16.050Z"
   }
 ]
