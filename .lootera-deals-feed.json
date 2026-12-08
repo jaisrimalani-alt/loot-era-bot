@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FLKBGGG8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Beardo Godfather & Whiskey Smoke Masculine Fragrance Combo (20ml x 2) | Strong, Long-Lasting Perfume Set | Premium Gift for Men | Long La...",
+    "description": "",
+    "dealPrice": 148,
+    "mrp": 698,
+    "savings": 550,
+    "discountPct": 79,
+    "rating": null,
+    "reviewCount": "746",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Gqc7ICL1L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FLKBGGG8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T01:07:24.687Z"
+  },
+  {
     "id": "amz:B08KQ7VBYX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/814GTqb4fEL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CP2K2XN8?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T06:52:22.971Z"
-  },
-  {
-    "id": "amz:B0H7RPRGK4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Mosquito Net Repair Tape 2 In x 79 In (5CM x 200CM), Self Adhesive Window Screen Mesh Roll, Peel and Stick Patch for Torn Holes, Durable ...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "256",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71lBkEtHr0L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H7RPRGK4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T06:37:21.818Z"
   }
 ]
