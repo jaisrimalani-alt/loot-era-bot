@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B008FWZ5MS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Samsung Original Type C to C Cable - 3.28 Feet (1 Meter), Black",
+    "description": "",
+    "dealPrice": 305,
+    "mrp": 599,
+    "savings": 294,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "3,824",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61g9F6LXKqL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B008FWZ5MS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T01:52:16.955Z"
+  },
+  {
     "id": "amz:B0BMZCZTYK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BRL3M8XK?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T07:22:14.973Z"
-  },
-  {
-    "id": "amz:B0H7C25FR7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "ALTERNATE SCENTS BLACK OPUS Eau De Parfum for Women | 40ml | 30% Perfume Oil | Long Lasting Sweet Gourmand Vanilla Fragrance | French-Ins...",
-    "description": "",
-    "dealPrice": 295,
-    "mrp": 999,
-    "savings": 704,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "139",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61DvHcVGTRL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H7C25FR7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T07:07:03.226Z"
   }
 ]
