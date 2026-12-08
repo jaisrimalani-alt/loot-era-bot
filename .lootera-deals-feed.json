@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H5VWCNWN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "JioTag (2nd Generation) (Grey) - Android or iOS Compatible IP64 Rated Worldwide Item Finder for Keys, Wallets, Luggage, Gadgets and More ...",
+    "description": "",
+    "dealPrice": 1249,
+    "mrp": 2999,
+    "savings": 1750,
+    "discountPct": 58,
+    "rating": null,
+    "reviewCount": "771",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61CmAF8p-9L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H5VWCNWN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T05:12:50.069Z"
+  },
+  {
     "id": "amz:B0BTLSPV1D",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61zr9ZhmWRL._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GRGY8GTV?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T10:37:20.940Z"
-  },
-  {
-    "id": "amz:B07B9YYLGG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Bitdefender - 1 Device,1 Year - Mobile Security | Android| Latest Version | Email Delivery In 2 Hours- No Cd |",
-    "description": "",
-    "dealPrice": 69,
-    "mrp": 399,
-    "savings": 330,
-    "discountPct": 83,
-    "rating": null,
-    "reviewCount": "10,366",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81lZybDFjpL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07B9YYLGG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T10:22:26.522Z"
   }
 ]
