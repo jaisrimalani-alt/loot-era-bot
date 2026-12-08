@@ -2,8 +2,11 @@ name: Loot-era Daily Shorts, Reels & WhatsApp Pack
 
 on:
   schedule:
-    # Runs twice daily at peak Indian shopping times: 1:00 PM IST (07:30 UTC) & 7:30 PM IST (14:00 UTC)
-    - cron: '30 7,14 * * *'
+    # Runs 3x daily at peak Indian shopping times (2 Standard + 1 Hero Deal of the Day):
+    # 12:00 PM IST (06:30 UTC), 4:30 PM IST (11:00 UTC), 7:30 PM IST (14:00 UTC)
+    - cron: '30 6 * * *'
+    - cron: '0 11 * * *'
+    - cron: '0 14 * * *'
   workflow_dispatch:
 
 concurrency:
@@ -25,7 +28,7 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Ensure FFmpeg & Chrome Available
+      - name: Ensure FFmpeg, Chrome & edge-tts Available
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1; then
             sudo apt-get update && sudo apt-get install -y ffmpeg
@@ -33,10 +36,13 @@ jobs:
           if ! command -v google-chrome >/dev/null 2>&1 && ! command -v chromium >/dev/null 2>&1 && ! command -v chromium-browser >/dev/null 2>&1; then
             sudo apt-get update && sudo apt-get install -y chromium-browser || sudo apt-get install -y chromium
           fi
+          python3 -m pip install --user --quiet edge-tts || python3 -m pip install --break-system-packages --quiet edge-tts || true
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: Render 1080x1920 Vertical Deal MP4 & Captions
         env:
           SITE_BASE_URL: ${{ vars.SITE_BASE_URL || 'https://jaisrimalani-alt.github.io/loot-era-deals' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: node social-media-publisher.js --prepare-daily
 
       - name: Stage Public Reel MP4 to GitHub Pages (for Instagram Graph API)
@@ -45,7 +51,7 @@ jobs:
           SITE_REPO: ${{ vars.SITE_REPO || 'jaisrimalani-alt/loot-era-deals' }}
         run: |
           if [ -z "${SITE_DEPLOY_TOKEN}" ]; then
-            echo "SITE_DEPLOY_TOKEN not set; skipping Pages media deploy"
+            echo "Skipping public Reel staging (SITE_DEPLOY_TOKEN not set)."
             exit 0
           fi
           if [ -d site/media ]; then
