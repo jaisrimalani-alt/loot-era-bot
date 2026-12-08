@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G7ZK6GJ8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Seoulskin Kojic & Rice Water Brightening Soap | For Pigmentation, Dark Spots, Sun Damage | Glowing & Brightening Soaps for bath | Tan Rem...",
+    "description": "",
+    "dealPrice": 220,
+    "mrp": 449,
+    "savings": 229,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "2,358",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51RqDolGDvL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G7ZK6GJ8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T06:37:13.430Z"
+  },
+  {
     "id": "amz:B09SD448ZV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81F9DRgGG0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CXTFGZP3?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T13:37:27.851Z"
-  },
-  {
-    "id": "amz:B08S56PYDJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Dove Serum Bar | with Nutrient Serum | Deep Nourish | 625g (125g x 5)",
-    "description": "",
-    "dealPrice": 301,
-    "mrp": 519,
-    "savings": 218,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "13,408",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Xjh93u1jL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08S56PYDJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T13:07:05.596Z"
   }
 ]
