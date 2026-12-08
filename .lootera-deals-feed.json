@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FN4M8JNN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "10g Thermal Paste Grey, Silicone Heat Sink Compound Conductive Grease for CPU, GPU, Chipset, Heatsink, PC Cooling – High Performance Ther...",
+    "description": "",
+    "dealPrice": 94,
+    "mrp": 199,
+    "savings": 105,
+    "discountPct": 53,
+    "rating": null,
+    "reviewCount": "255",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41o7LrdZkxS._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FN4M8JNN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T04:36:48.440Z"
+  },
+  {
     "id": "amz:B0DDHM6D3L",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-EjtmNk5L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FJX3925X?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T09:22:20.922Z"
-  },
-  {
-    "id": "amz:B0FNMQW9HW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (JetBlack, 8GB RAM, 128GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery ...",
-    "description": "",
-    "dealPrice": 46475,
-    "mrp": 89999,
-    "savings": 43524,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "582",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/4143cMel2GL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FNMQW9HW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T09:07:20.409Z"
   }
 ]
