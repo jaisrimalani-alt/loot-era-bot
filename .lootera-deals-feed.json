@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0987P8D21",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Bata Men's Lace-up Formal Shoes",
+    "description": "",
+    "dealPrice": 526,
+    "mrp": 1199,
+    "savings": 673,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "8,960",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/7156HUlSOmL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0987P8D21?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T07:07:14.691Z"
+  },
+  {
     "id": "amz:B0G7ZK6GJ8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71sn3LFQj0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F3SX585X?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T13:51:47.796Z"
-  },
-  {
-    "id": "amz:B0CXTFGZP3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch for Pair with Round Dial & Water Resistant Couple's Wrist Watches",
-    "description": "",
-    "dealPrice": 3588,
-    "mrp": 6295,
-    "savings": 2707,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "190",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81F9DRgGG0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CXTFGZP3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T13:37:27.851Z"
   }
 ]
