@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08QSQ6QX5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Maybelline New York Fit Me Matte + Poreless Compact Powder, 330 Toffee",
+    "description": "",
+    "dealPrice": 143,
+    "mrp": 239,
+    "savings": 96,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "49,427",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61v-uYzPDfL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08QSQ6QX5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T04:52:01.370Z"
+  },
+  {
     "id": "amz:B0FN4M8JNN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61B5hIAmvdL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F7Y54PJX?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T09:52:16.050Z"
-  },
-  {
-    "id": "amz:B0FJX3925X",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Women's Watch Chelsea Square Dial",
-    "description": "",
-    "dealPrice": 2862,
-    "mrp": 5400,
-    "savings": 2538,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "574",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-EjtmNk5L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FJX3925X?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T09:22:20.922Z"
   }
 ]
