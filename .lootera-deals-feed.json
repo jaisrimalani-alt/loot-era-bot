@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HNDGCSMN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR HEALTH SUPER SOFT Men's Chunky Sole Clogs | Perforated Breathable Upper | Textured Cushioned Footbed | Lightweight Slip-On for Hom...",
+    "description": "",
+    "dealPrice": 632,
+    "mrp": 2499,
+    "savings": 1867,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "72",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71R4Uf8zZuL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HNDGCSMN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T05:52:19.015Z"
+  },
+  {
     "id": "amz:B0GZWNTWXB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Ftheformalclub.in%2Fcollections%2Fmen-wedding-shirts",
     "postedAt": "2026-12-05T12:22:29.329Z"
-  },
-  {
-    "id": "amz:B0CV48C7S3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Portronics Konnect X 60W Type C to Type C Unbreakable Nylon Braided Cable, 2M Fast Charging Cable for iPhone 15 series, iPad, Samsung Gal...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "9,047",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Zp3KE1XzL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CV48C7S3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T11:37:20.364Z"
   }
 ]
