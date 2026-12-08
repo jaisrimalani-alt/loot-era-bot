@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07VP5NB1D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "FLITE FL-330 Flip Flops for Men – Lightweight & Durable Footwear",
+    "description": "",
+    "dealPrice": 187,
+    "mrp": 339,
+    "savings": 152,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "7,280",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Ld5vIFJjL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07VP5NB1D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T03:52:14.813Z"
+  },
+  {
     "id": "amz:B0FJ2LY2JN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71R4Uf8zZuL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HND8T2DY?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T08:51:58.269Z"
-  },
-  {
-    "id": "amz:B01N56X1EW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Classics Analog Couple Watches Set, Round Dial & Water Resistant, Wrist Watch, Anniversary & Wedding Gift for Couples",
-    "description": "",
-    "dealPrice": 2389,
-    "mrp": 5195,
-    "savings": 2806,
-    "discountPct": 54,
-    "rating": null,
-    "reviewCount": "840",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/91rSYoANEbL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01N56X1EW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T08:22:18.043Z"
   }
 ]
