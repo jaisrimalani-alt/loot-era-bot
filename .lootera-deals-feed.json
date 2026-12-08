@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GJDHGH5Z",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Robustt 1.5 Ton Split AC Cover for Indoor and Outdoor Unit | Waterproof & Dustproof AC Covers with Sun Exposure and Rust Protection | Fabric",
+    "description": "",
+    "dealPrice": 225,
+    "mrp": 699,
+    "savings": 474,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "718",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71c4LRNqFbL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GJDHGH5Z?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T23:07:34.938Z"
+  },
+  {
     "id": "amz:B0FLQCZS3N",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61ThjDyUYNL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G5PNCT6F?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T04:52:04.307Z"
-  },
-  {
-    "id": "amz:B0CJ17HHHD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "OpenTech® Military-Grade Gorilla Tempered Glass for iPhone 15 / iPhone 16 with Edge to Edge Coverage - Case Friendly Screen Protector, An...",
-    "description": "",
-    "dealPrice": 298,
-    "mrp": 999,
-    "savings": 701,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "69,635",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61CLNEbK+ML._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CJ17HHHD?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T04:22:15.860Z"
   }
 ]
