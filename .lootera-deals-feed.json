@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DDHM6D3L",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Portronics Conch Theta C in Ear Type C Wired Earphones with in Line HD Mic, Powerful Audio, 14.2mm Driver, Unique Earbuds Design, TPE Ant...",
+    "description": "",
+    "dealPrice": 322,
+    "mrp": 799,
+    "savings": 477,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "15,995",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51GGwjwSr0L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DDHM6D3L?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T04:22:14.932Z"
+  },
+  {
     "id": "amz:B07VP5NB1D",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/4143cMel2GL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FNMQW9HW?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T09:07:20.409Z"
-  },
-  {
-    "id": "amz:B0HND8T2DY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "DOCTOR HEALTH SUPER SOFT Men's Chunky Sole Clogs | Perforated Breathable Upper | Textured Cushioned Footbed | Lightweight Slip-On for Hom...",
-    "description": "",
-    "dealPrice": 657,
-    "mrp": 2499,
-    "savings": 1842,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "63",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71R4Uf8zZuL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HND8T2DY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T08:51:58.269Z"
   }
 ]
