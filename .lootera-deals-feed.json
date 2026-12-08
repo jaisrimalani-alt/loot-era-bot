@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01MYXWDF4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Mens Drexler Stainless Steel Chronograph Watch - AX2600 (Black_Free Size)",
+    "description": "",
+    "dealPrice": 8790,
+    "mrp": 13495,
+    "savings": 4705,
+    "discountPct": 35,
+    "rating": null,
+    "reviewCount": "608",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71cbpeo-c0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01MYXWDF4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-08T08:52:26.224Z"
+  },
+  {
     "id": "amz:B0GF7KP4R9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/710+f7XX2FL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09NKQTDXQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-05T16:07:03.021Z"
-  },
-  {
-    "id": "amz:B0FKSXB3MH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Halo Shampoo & Conditioner with Natural Egg Protein for Soft and Silky Hair - 875ml",
-    "description": "",
-    "dealPrice": 239,
-    "mrp": 399,
-    "savings": 160,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "542",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61FgZoF1hyL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FKSXB3MH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-05T15:52:22.397Z"
   }
 ]
