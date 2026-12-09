@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133628",
+    "type": "cuelinks",
+    "source": "R for Rabbit",
+    "categoryName": "Brand Offer",
+    "title": "Buy 2 Clothing Items & Save Up to 30% Instantly!",
+    "description": "Just add any 2 clothing items to your cart for this amazing deal. Enjoy discounts of up to 30% on your purchase. Remember to use the promo code for maximum savings! Grab this deal and refresh your little one’s outfits!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "CAREDEAL",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2Fcollections%2Fclothing",
+    "postedAt": "2026-12-09T13:52:34.778Z"
+  },
+  {
     "id": "amz:B0GXPD559W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61l14eCuuEL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FT8LXYM1?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T18:52:22.042Z"
-  },
-  {
-    "id": "amz:B0FRY18B79",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Securement Reusable Resealable BOPP Packing Bags, 4x5 Inch, 100 Pcs",
-    "description": "",
-    "dealPrice": 178,
-    "mrp": 399,
-    "savings": 221,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "1,446",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/616G5Ni+aaL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FRY18B79?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T18:37:30.881Z"
   }
 ]
