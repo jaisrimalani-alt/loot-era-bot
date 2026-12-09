@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09VTDMRY7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "FUR JADEN Anti Theft Number Lock Backpack Bag with 15.6 Inch Laptop Compartment, USB Charging Port & Organizer Pocket for Men Women Boys ...",
+    "description": "",
+    "dealPrice": 580,
+    "mrp": 2000,
+    "savings": 1420,
+    "discountPct": 71,
+    "rating": null,
+    "reviewCount": "17,602",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61egMfcDWlL._SL1385_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09VTDMRY7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T22:37:05.473Z"
+  },
+  {
     "id": "amz:B0DTJR1Z2D",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71rJ+Or2grL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B006QHB88O?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T03:52:14.156Z"
-  },
-  {
-    "id": "amz:B01ECMFDMQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "VMS Professional Deluxe Heavy-Duty A3 Hot & Cold Laminator",
-    "description": "",
-    "dealPrice": 3399,
-    "mrp": 6000,
-    "savings": 2601,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "1,896",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61uQ7ujWlnL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01ECMFDMQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T03:37:29.408Z"
   }
 ]
