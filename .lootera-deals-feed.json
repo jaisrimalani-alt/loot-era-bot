@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H2Z21457",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Just Herbs Herb Enriched Lipstick Kit | 8 Creamy Matte Shades | Travel Friendly & Richly Pigmented | Infused with Ashwagandha, Brahmi & C...",
+    "description": "",
+    "dealPrice": 165,
+    "mrp": 350,
+    "savings": 185,
+    "discountPct": 53,
+    "rating": null,
+    "reviewCount": "1,537",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61klw+77xFL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H2Z21457?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T19:07:17.552Z"
+  },
+  {
     "id": "amz:B0HGDRCVNK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71FlP-n8xNL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H6JP1SM4?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T02:36:55.470Z"
-  },
-  {
-    "id": "amz:B0D9S87H53",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Ambrane Magsafe Wireless 10000Mah Fast Charging USB Type-C Input Power Bank, Strong Magnet, 22.5W Output For iPhone 12 & Above, Android &...",
-    "description": "",
-    "dealPrice": 1599,
-    "mrp": 2999,
-    "savings": 1400,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "10,929",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61H84kDDNFL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D9S87H53?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T02:21:56.940Z"
   }
 ]
