@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H748T1W8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR HEALTH SUPER SOFT Women’s Orthopedic Soft Platform Slippers | Ultra-Cushioned Shock Absorbing Footbed | Lightweight Anti-Skid Ever...",
+    "description": "",
+    "dealPrice": 573,
+    "mrp": 2499,
+    "savings": 1926,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "2,161",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71HJPMhPOTL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H748T1W8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T02:37:08.947Z"
+  },
+  {
     "id": "amz:B0BRKSQ7Z2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51CF4EwEADL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FX418XT8?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T08:19:24.005Z"
-  },
-  {
-    "id": "amz:B0GS5LP4BC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "LUMONY® Soft Silicone Bath Brush Set | Long Handle Back Scrubber + Body Scrubber + Scalp Massager + Face Massager | Super Exfoliating & L...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "572",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71aQY8YRhtL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GS5LP4BC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T07:37:16.022Z"
   }
 ]
