@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FPQSN47V",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "AGARO Atom Cordless Tyre Inflator, 150 PSI, 4500mAh Battery, Auto Shut-Off, Digital Display, LED Light, USB-C Charging, 12V DC Output, fo...",
+    "description": "",
+    "dealPrice": 1499,
+    "mrp": 3999,
+    "savings": 2500,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "5,120",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Q1IoCMWBL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FPQSN47V?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T00:22:25.826Z"
+  },
+  {
     "id": "amz:B0GJDHGH5Z",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51g5kI3dHiL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CJJ9H4XK?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T05:52:15.597Z"
-  },
-  {
-    "id": "amz:B0G5PNCT6F",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "NIVEA Derma Control Even Tone Underarm Deo Roll-On for Women | Smoother & Brighter Underarms | 72H Derma Active Protection | With Pure Hy...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 249,
-    "savings": 100,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "1,604",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61ThjDyUYNL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G5PNCT6F?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T04:52:04.307Z"
   }
 ]
