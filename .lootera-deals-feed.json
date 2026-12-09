@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07B9CK88C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Classics Analog Couple Watches Set, Round Dial & Water Resistant, Wrist Watch, Anniversary & Wedding Gift for Couples",
+    "description": "",
+    "dealPrice": 2297,
+    "mrp": 4995,
+    "savings": 2698,
+    "discountPct": 54,
+    "rating": null,
+    "reviewCount": "841",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81EtHS6-AWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07B9CK88C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T03:22:02.959Z"
+  },
+  {
     "id": "amz:B0CP9NSXYJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Uf7cc6k6L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GTN5JVJR?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T08:52:17.797Z"
-  },
-  {
-    "id": "amz:B0DPMXQ8DP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Carbonite 7.0 Football Stud for Men, TPU Sole with Synthetic Leather Upper, Die Cut Lightweight Insole, Ideal for Soft and Hard Grassy Gr...",
-    "description": "",
-    "dealPrice": 521,
-    "mrp": 899,
-    "savings": 378,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "1,466",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71SuP2pqxlL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DPMXQ8DP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T08:37:02.740Z"
   }
 ]
