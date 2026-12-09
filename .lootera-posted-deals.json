@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0C1SZS2VQ",
-    "amz:B0H8XQ49B8",
     "amz:B0GRSJNR56",
     "amz:B0FJMB2NZM",
     "amz:B0FZC3ZJTC",
@@ -599,15 +597,17 @@
     "cue:133620",
     "amz:B0GXPD559W",
     "cue:133628",
-    "cue:133629"
+    "cue:133629",
+    "amz:B0H599HQWG",
+    "cue:133630"
   ],
-  "categoryIndex": 0,
+  "categoryIndex": 4,
   "recentCuelinksBrands": [
-    "Nykaa Fashion",
     "The Formal Club",
     "Plum Goodness",
     "khadi Natural",
     "R for Rabbit",
+    "Beyoung",
     "Beyoung"
   ],
   "postedSocialIds": [],
