@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133629",
+    "type": "cuelinks",
+    "source": "Beyoung",
+    "categoryName": "Brand Offer",
+    "title": "Beyoung Year-End Extravaganza: Up to 70% Off + Extra 15% Savings!",
+    "description": "Shop our fresh fashion collection and score discounts of up to 70%! Use the promo code for an additional 15% off your order. Valid for orders over Rs. 1999 only. Applicable on prepaid orders exclusively. Take action now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "YES15",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
+    "postedAt": "2026-12-09T14:07:39.822Z"
+  },
+  {
     "id": "cue:133628",
     "type": "cuelinks",
     "source": "R for Rabbit",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81PO1aoypjL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7WYLTX6?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T19:22:03.055Z"
-  },
-  {
-    "id": "amz:B0FT8LXYM1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Mario Cable Ties 3.0mm x 250mm (10 Inch) White – 100 Pack Zip Ties, Heavy Duty Nylon, Self-Locking, UV Resistant, Multi-Purpose Wire Orga...",
-    "description": "",
-    "dealPrice": 175,
-    "mrp": 299,
-    "savings": 124,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "184",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61l14eCuuEL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FT8LXYM1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T18:52:22.042Z"
   }
 ]
