@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DTJR1Z2D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Watch Repair Kit for Wristwatch Repair",
+    "description": "",
+    "dealPrice": 694,
+    "mrp": 1421,
+    "savings": 727,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "218",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/717bbwjr8HL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DTJR1Z2D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T21:52:35.952Z"
+  },
+  {
     "id": "amz:B0GZVCPZTQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uQ7ujWlnL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01ECMFDMQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T03:37:29.408Z"
-  },
-  {
-    "id": "amz:B09J8RBPPZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Lip Tins Rosy Lips, 17 g | Provides Hydration, Sheer Pink Tint & Glossy Shine",
-    "description": "",
-    "dealPrice": 182,
-    "mrp": 320,
-    "savings": 138,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "6,479",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51dfE7gyJ2L._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09J8RBPPZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T02:52:16.709Z"
   }
 ]
