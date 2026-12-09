@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BRKSQ7Z2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Portronics Toad 101 Wired Optical Mouse with 1200 DPI, Plug & Play, Hi-Optical Tracking, 1.25M Cable Length, 30Lakhs Click Life(Black)",
+    "description": "",
+    "dealPrice": 99,
+    "mrp": 499,
+    "savings": 400,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "4,679",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61xGw3ZTNGL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BRKSQ7Z2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T02:06:54.244Z"
+  },
+  {
     "id": "amz:B0D14VMBFD",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71aQY8YRhtL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GS5LP4BC?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T07:37:16.022Z"
-  },
-  {
-    "id": "amz:B0GLQ6SH1P",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "FLIPZON Premium 3 Layer Clothes Drying Stand with Wheels | Foldable Wings | Double Pole Alloy Steel Rack | 360° Rotatable Hanger Rods | P...",
-    "description": "",
-    "dealPrice": 1000,
-    "mrp": 5000,
-    "savings": 4000,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "2,805",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71KDLSM5EAL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GLQ6SH1P?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T06:07:02.400Z"
   }
 ]
