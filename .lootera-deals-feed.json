@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C3W3CJPR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Kaspersky | Premium - Total Security (Ultimate Security) | 1 Device | 3 Years | Email Delivery in 1 Hour",
+    "description": "",
+    "dealPrice": 980,
+    "mrp": 2999,
+    "savings": 2019,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "825",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81jC48FYsPL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C3W3CJPR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T07:22:23.343Z"
+  },
+  {
     "id": "amz:B0H9RV5T26",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61qvvNGRzuL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FMYRVQ8Q?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T11:37:24.939Z"
-  },
-  {
-    "id": "amz:B0FY6C3GXS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Parachute Advansed Aloe Vera Enriched Coconut Hair Oil Gold | 5X Aloe Vera With Coconut | Makes Hair Sooperr Soft | 600ml",
-    "description": "",
-    "dealPrice": 291,
-    "mrp": 540,
-    "savings": 249,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "6,652",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51+kQrPoi3L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FY6C3GXS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T11:22:27.670Z"
   }
 ]
