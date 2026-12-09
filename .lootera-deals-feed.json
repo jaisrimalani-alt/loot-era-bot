@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HGDRCVNK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Dr Trust USA 534 Rechargeable Digital Electronic Weight Machine, CE-Approved Personal Weighing Scale for Accurate Body Weight Measurement...",
+    "description": "",
+    "dealPrice": 699,
+    "mrp": 2499,
+    "savings": 1800,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "16,110",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61EZPzLNo7L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HGDRCVNK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T18:52:24.568Z"
+  },
+  {
     "id": "amz:B0FJMB2NZM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61H84kDDNFL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D9S87H53?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T02:21:56.940Z"
-  },
-  {
-    "id": "amz:B0CV7GMSJY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Amazon Brand - Presto! Active Wash Detergent Powder | 4 Kg | Tough On Stains | Gentle On Fabrics | Colour-Safe | Refreshing Fragrance | M...",
-    "description": "",
-    "dealPrice": 233,
-    "mrp": 400,
-    "savings": 167,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "18,131",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71sw37D5N1L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CV7GMSJY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T02:07:17.224Z"
   }
 ]
