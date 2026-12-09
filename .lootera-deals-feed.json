@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FN4GMKG4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Modern Analog Watch, Silver and Black Two-Tone Stainless Steel Band, Octagonal Case, White Dial for Men",
+    "description": "",
+    "dealPrice": 419,
+    "mrp": 1199,
+    "savings": 780,
+    "discountPct": 65,
+    "rating": null,
+    "reviewCount": "684",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51BGiIthBAL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FN4GMKG4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T22:52:21.792Z"
+  },
+  {
     "id": "amz:B09VTDMRY7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61+8YQqHC0L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00KXULGJQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T04:52:09.180Z"
-  },
-  {
-    "id": "amz:B006QHB88O",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "L'Oréal Paris Permanent Hair Colour, Radiant At-Home Hair Colour with up to 100% Grey Coverage, Pro-Keratin, Up to 8 Weeks of Colour, Exc...",
-    "description": "",
-    "dealPrice": 423,
-    "mrp": 769,
-    "savings": 346,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "28,082",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71rJ+Or2grL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B006QHB88O?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T03:52:14.156Z"
   }
 ]
