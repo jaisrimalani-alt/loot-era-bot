@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133620",
+    "type": "cuelinks",
+    "source": "khadi Natural",
+    "categoryName": "Brand Offer",
+    "title": "Limited Time: Snag Up to 30% Off + Extra 5% on Prepaid Orders Now!",
+    "description": "Make a purchase over Rs. 1499 and enjoy discounts up to 30%! Simply apply the coupon code to take advantage of this offer. Save an additional 5% for prepaid transactions. This deal is valid for everyone—don’t miss out!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "KHADI30",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.khadinatural.com%2Fcollections%2Fall-products-offer",
+    "postedAt": "2026-12-09T10:36:52.259Z"
+  },
+  {
     "id": "amz:B0FPGBLBRN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51gkejY0bwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GSZ8DDJX?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T17:37:16.527Z"
-  },
-  {
-    "id": "amz:B0DNPWJLQC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "realme Buds Wireless 5 ANC in Ear Bluetooth Headphones,50dB ANC, 13.6mm Dynamic Bass Driver,360° Spatial Audio,45ms Low Latency,Upto 38hr...",
-    "description": "",
-    "dealPrice": 1479,
-    "mrp": 2799,
-    "savings": 1320,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "96,246",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/412-YzPRcPL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DNPWJLQC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T11:52:21.830Z"
   }
 ]
