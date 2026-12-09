@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07WYMJPVS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "iQOO Z11 Lite 44W 5G (Solar Flame, 4GB RAM, 64GB Storage)",
+    "description": "",
+    "dealPrice": 17499,
+    "mrp": 30999,
+    "savings": 13500,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "330",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61+l5bzv9hL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07WYMJPVS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T02:52:23.472Z"
+  },
+  {
     "id": "amz:B0H748T1W8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/419VNrtrp8L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08HN3N28W?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T08:22:29.783Z"
-  },
-  {
-    "id": "amz:B0FX418XT8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Arencia Vitamin C Booster Shot, 5% Dual Vitamin C + Glutathione Serum for Dark Spot Care | Korean Skincare Products",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 1999,
-    "savings": 1500,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "5,983",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51CF4EwEADL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FX418XT8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T08:19:24.005Z"
   }
 ]
