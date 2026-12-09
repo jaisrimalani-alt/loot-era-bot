@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B005FYNT3G",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "SANDISK Cruzer Blade 32GB, USB 2.0, Flash drive, Pendrive, Red, 5Y Warranty (SDCZ50-032G-I35)",
+    "description": "",
+    "dealPrice": 645,
+    "mrp": 2900,
+    "savings": 2255,
+    "discountPct": 78,
+    "rating": null,
+    "reviewCount": "194,268",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ERDR3tATL._SL1400_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B005FYNT3G?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T05:22:19.642Z"
+  },
+  {
     "id": "amz:B0FBFXPY1N",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51bfIuFGCAL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0B3XX8P9C?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T10:07:14.727Z"
-  },
-  {
-    "id": "amz:B0H4WM1SJ4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute Advansed Rosemary enriched Coconut Hair Oil For Promoting Hair Growth, 100ml| Up to 2x Thicker Hair| Nourishes & Strengthens Ha...",
-    "description": "",
-    "dealPrice": 65,
-    "mrp": 119,
-    "savings": 54,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "4,952",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71-38+96n0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4WM1SJ4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T09:07:15.079Z"
   }
 ]
