@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GZVCPZTQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Kids Edition Super Hero 3D Heads Up with 6 Image Projection Digital Watch for Kids",
+    "description": "",
+    "dealPrice": 265,
+    "mrp": 1499,
+    "savings": 1234,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "600",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-feQQmNuL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GZVCPZTQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T20:37:31.924Z"
+  },
+  {
     "id": "amz:B0H2Z21457",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51dfE7gyJ2L._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09J8RBPPZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T02:52:16.709Z"
-  },
-  {
-    "id": "amz:B0H6JP1SM4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Skybags Brat Pro Max 35L Laptop Backpack (Upto 15.6&#34;), 3 Compartments",
-    "description": "",
-    "dealPrice": 823,
-    "mrp": 2100,
-    "savings": 1277,
-    "discountPct": 61,
-    "rating": null,
-    "reviewCount": "741",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71FlP-n8xNL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H6JP1SM4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T02:36:55.470Z"
   }
 ]
