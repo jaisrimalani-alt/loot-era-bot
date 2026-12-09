@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CP9NSXYJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Arctic Fox Pureview Transparent Wireless and Bluetooth Rechargeable Mouse, USB Receiver,LED Battery Magic Silm for Office/PC/Mac/Laptop/A...",
+    "description": "",
+    "dealPrice": 599,
+    "mrp": 1999,
+    "savings": 1400,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "10,047",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/613dyv2wXdL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CP9NSXYJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T03:06:57.225Z"
+  },
+  {
     "id": "amz:B07WYMJPVS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71SuP2pqxlL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DPMXQ8DP?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T08:37:02.740Z"
-  },
-  {
-    "id": "amz:B08HN3N28W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Lip Care | Rosy Lips Tinted Lip Balm Stick | Up to 48Hr Moisturization | with Almond Oil & Rose Extract | Made in South Korea | ...",
-    "description": "",
-    "dealPrice": 114,
-    "mrp": 299,
-    "savings": 185,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "623",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/419VNrtrp8L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08HN3N28W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T08:22:29.783Z"
   }
 ]
