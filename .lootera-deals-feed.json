@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FBFXPY1N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Careforce Ortho Slippers for Women Daily Use, EVA Cushioned Anti-Slip Sliders & Flip Flops | Arch Support Chappal for Daily Comfort & All...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 799,
+    "savings": 600,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "316",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/510sE7C5XYL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXPY1N?tag=looteradea0b5-21",
+    "postedAt": "2026-12-09T04:52:24.977Z"
+  },
+  {
     "id": "amz:B07B9CK88C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71-38+96n0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H4WM1SJ4?tag=looteradea0b5-21",
     "postedAt": "2026-12-06T09:07:15.079Z"
-  },
-  {
-    "id": "amz:B0GTN5JVJR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "RAVIAD 20W Original (MFi-Certified) Super Fast Charger Adapter & Lightning Cable, Compatible with iPhone 14/14 Plus/14 Pro/14 Pro Max/13/...",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 3800,
-    "savings": 3301,
-    "discountPct": 87,
-    "rating": null,
-    "reviewCount": "38,878",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Uf7cc6k6L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GTN5JVJR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-06T08:52:17.797Z"
   }
 ]
