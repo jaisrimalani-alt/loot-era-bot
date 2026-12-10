@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GHXWGJFS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Cetaphil Oily Skin Cleanser Face Wash 59ml | Deep Cleansing for Oily, Acne Prone Skin | Gentle Foaming, Non-Irritating, pH Balanced | Der...",
+    "description": "",
+    "dealPrice": 161,
+    "mrp": 359,
+    "savings": 198,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "21,225",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61667lS0E9L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GHXWGJFS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T03:07:07.363Z"
+  },
+  {
     "id": "amz:B09NKS6ZG6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61VzHAaM9IL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0924FLJDZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T07:22:27.371Z"
-  },
-  {
-    "id": "amz:B0GPDRBRBX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Wave Sigma 3 Curv Smartwatch with 2.01” (5.33 cm) Immersive Curved Display, Metallic Finish, Functional Crown, BT Calling, Sleep, St...",
-    "description": "",
-    "dealPrice": 1399,
-    "mrp": 6499,
-    "savings": 5100,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "520",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71jku1voAaL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GPDRBRBX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T07:07:17.922Z"
   }
 ]
