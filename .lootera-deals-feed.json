@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133682",
+    "type": "cuelinks",
+    "source": "My Designation",
+    "categoryName": "Brand Offer",
+    "title": "My Designation Christmas Sale | Buy 2, Get 1 FREE!",
+    "description": "Buy any 2 men's fashion pieces and receive 1 free! From stylish shirts to cozy t-shirts, we have it all. Prices jumpstart at just Rs. 999 Grab this deal before it’s gone.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fcollections%2Fchristmas-2026",
+    "postedAt": "2026-12-10T11:07:40.399Z"
+  },
+  {
     "id": "cue:133683",
     "type": "cuelinks",
     "source": "My Designation",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61jkpHqtacL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FJ2LY2JN?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T03:06:53.310Z"
-  },
-  {
-    "id": "amz:B0G6F726G9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "DIZORO® Compatible with iPhone 13 Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft ...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 899,
-    "savings": 600,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "6,671",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61gWG6AMWUL._SL1466_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G6F726G9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T02:52:12.941Z"
   }
 ]
