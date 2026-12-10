@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HTC39WNF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "SANDISK 1TB Portable Drive, Up to 600MB/s Read Speed (SDSSDE10-1T00-IN25)",
+    "description": "",
+    "dealPrice": 14499,
+    "mrp": 29990,
+    "savings": 15491,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71V5W9mA1GL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HTC39WNF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T13:22:28.726Z"
+  },
+  {
     "id": "cue:133691",
     "type": "cuelinks",
     "source": "Boat",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51gShaU1rmL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09SD448ZV?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T06:22:17.505Z"
-  },
-  {
-    "id": "amz:B0HNDGCSMN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "DOCTOR HEALTH SUPER SOFT Men's Chunky Sole Clogs | Perforated Breathable Upper | Textured Cushioned Footbed | Lightweight Slip-On for Hom...",
-    "description": "",
-    "dealPrice": 632,
-    "mrp": 2499,
-    "savings": 1867,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "72",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71R4Uf8zZuL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HNDGCSMN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T05:52:19.015Z"
   }
 ]
