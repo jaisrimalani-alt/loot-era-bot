@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133693",
+    "type": "cuelinks",
+    "source": "Boat",
+    "categoryName": "Brand Offer",
+    "title": "Unlock Rs. 1000 Off on Premium Boat Audio Gear",
+    "description": "No minimum spend necessary! Exclusive savings on select Boat Speakers, Headphones, & moreUse the coupon for instant Rs. 1000 discount. Don't wait—shop now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "GRAB1000",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fcollections%2Fget-extra-1000-off",
+    "postedAt": "2026-12-10T11:36:52.004Z"
+  },
+  {
     "id": "cue:133672",
     "type": "cuelinks",
     "source": "Perfora",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41o7LrdZkxS._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FN4M8JNN?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T04:36:48.440Z"
-  },
-  {
-    "id": "amz:B0DDHM6D3L",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Portronics Conch Theta C in Ear Type C Wired Earphones with in Line HD Mic, Powerful Audio, 14.2mm Driver, Unique Earbuds Design, TPE Ant...",
-    "description": "",
-    "dealPrice": 322,
-    "mrp": 799,
-    "savings": 477,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "15,995",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51GGwjwSr0L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DDHM6D3L?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T04:22:14.932Z"
   }
 ]
