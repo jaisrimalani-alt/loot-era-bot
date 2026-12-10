@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DHB65YGQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "WORKPRO WP209001 8Pc Home Repair Tool Kit | 8 Oz Hammer, 6\" Pliers, 2 x Screwdrivers, 18mm Sliding Knife, 3.5 m Tape Measure, Digital Tes...",
+    "description": "",
+    "dealPrice": 705,
+    "mrp": 1400,
+    "savings": 695,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "1",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51h7-a1nerL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DHB65YGQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T16:07:03.531Z"
+  },
+  {
     "id": "amz:B0DK5PFHGT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71cbpeo-c0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01MYXWDF4?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T08:52:26.224Z"
-  },
-  {
-    "id": "amz:B0GF7KP4R9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "DIZORO® Compatible with iPhone 13 Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft ...",
-    "description": "",
-    "dealPrice": 305,
-    "mrp": 899,
-    "savings": 594,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "6,687",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61XskE6pL1L._SL1466_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GF7KP4R9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T08:37:14.844Z"
   }
 ]
