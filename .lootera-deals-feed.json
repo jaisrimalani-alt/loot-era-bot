@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133713",
+    "type": "cuelinks",
+    "source": "Tyresnmore",
+    "categoryName": "Brand Offer",
+    "title": "Enjoy 10% Off on Car Tyres (12-15 Inch Rims)!",
+    "description": "No minimum spend required! Receive 10% off on car tyres sized 12 to 15 inches. Enter the coupon to save up to Rs 300. Grab this deal and enhance your ride today!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "WINTER300",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Ftyresnmore.com%2Fall%2Fcar-tyres.html",
+    "postedAt": "2026-12-10T13:36:48.824Z"
+  },
+  {
     "id": "amz:B0HTC39WNF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51RqDolGDvL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G7ZK6GJ8?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T06:37:13.430Z"
-  },
-  {
-    "id": "amz:B09SD448ZV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Pikkme Samsung Galaxy M12 / A12 / F12 Back Cover Soft Matte Liquid Silicone TPU | Camera Protection | Shockproof Slim Back Case for Samsu...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "21,168",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51gShaU1rmL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09SD448ZV?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T06:22:17.505Z"
   }
 ]
