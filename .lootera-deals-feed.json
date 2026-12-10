@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133674",
+    "type": "cuelinks",
+    "source": "Perfora",
+    "categoryName": "Brand Offer",
+    "title": "Get Up to 50% Off + Extra 10% on Prepaid Purchases!",
+    "description": "No minimum spend required for your savings. Receive 10% off on Perfora’s stylish oral care offerings. Max discount of Rs. 50 up for grabs! Valid exclusively on prepaid orders. Shop now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fperforacare.com%2F",
+    "postedAt": "2026-12-10T10:07:32.606Z"
+  },
+  {
     "id": "cue:133667",
     "type": "cuelinks",
     "source": "Furlenco",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Gqc7ICL1L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FLKBGGG8?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T01:07:24.687Z"
-  },
-  {
-    "id": "amz:B08KQ7VBYX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Worison 3 mm Thick 8pc Pack Craft Foam Board Set White, 8 x 8 Inches",
-    "description": "",
-    "dealPrice": 284,
-    "mrp": 500,
-    "savings": 216,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "141",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41hJKvbp4XL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08KQ7VBYX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T00:37:31.904Z"
   }
 ]
