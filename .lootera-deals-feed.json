@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GYP3RP99",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Google Fitbit Air - Screenless Activity Tracker with Fitness, Heart Rate, and Sleep Tracking - Personalized AI-Powered Coaching - Up to 7...",
+    "description": "",
+    "dealPrice": 14900,
+    "mrp": 28999,
+    "savings": 14099,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "273",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51itd2cP0EL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GYP3RP99?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T07:37:47.911Z"
+  },
+  {
     "id": "amz:B0GTRTR6VK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71eIXLbSXFL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C1C374G3?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T19:37:26.937Z"
-  },
-  {
-    "id": "amz:B0HRSFGGHQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Smartby Original Remote Control Compatible with Mi All Model Smart 4K LED TV with Voice Control and Bluetooth Connectivity",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 999,
-    "savings": 700,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "12,898",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/3144MpxtjBL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HRSFGGHQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T19:07:29.075Z"
   }
 ]
