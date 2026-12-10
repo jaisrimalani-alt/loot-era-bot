@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GPKJTG8T",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "0.1% Retinol Night Cream | Repairs Wrinkles & Fine Lines with Vitamin C",
+    "description": "",
+    "dealPrice": 140,
+    "mrp": 250,
+    "savings": 110,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "446",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ushF41blL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GPKJTG8T?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T07:52:14.261Z"
+  },
+  {
     "id": "amz:B0GYP3RP99",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71pujn1nAVL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07YPJLTQW?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T21:22:22.034Z"
-  },
-  {
-    "id": "amz:B0C1C374G3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Stunners Quartz Analog White Dial Silver Metal Strap Watch for Guys - 3278SM04",
-    "description": "",
-    "dealPrice": 897,
-    "mrp": 1495,
-    "savings": 598,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "792",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71eIXLbSXFL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C1C374G3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T19:37:26.937Z"
   }
 ]
