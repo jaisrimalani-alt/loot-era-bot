@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DZBYCFP6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Women's Wink Framed | Ladies purse | Gift For Girl, Women",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 2699,
+    "savings": 1800,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "329",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71mqtxaxkvL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DZBYCFP6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T05:07:02.049Z"
+  },
+  {
     "id": "amz:B09GVHKCBD",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/8159yPq365L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09RV5MGQ2?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T11:07:24.476Z"
-  },
-  {
-    "id": "amz:B0GR6MSFTY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Desk Calendar 2027, Motivational Table Planner with Notes",
-    "description": "",
-    "dealPrice": 219,
-    "mrp": 599,
-    "savings": 380,
-    "discountPct": 63,
-    "rating": null,
-    "reviewCount": "31",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71WisbVZZZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GR6MSFTY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T10:52:31.556Z"
   }
 ]
