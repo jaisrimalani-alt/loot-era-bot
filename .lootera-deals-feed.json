@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GPN9R146",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Happi Planet Magic Eraser | Pack of 4 | No Scratch Multi-Surface Cleaning Sponge | Removes 100+ Tough Stains | Just Add Water | Walls, Ki...",
+    "description": "",
+    "dealPrice": 231,
+    "mrp": 699,
+    "savings": 468,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "5,379",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51y6ZRXvr1L._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GPN9R146?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T18:52:22.106Z"
+  },
+  {
     "id": "amz:B0DWT25Y5H",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61SqftU-AmL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CSZ69CHR?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T11:22:24.129Z"
-  },
-  {
-    "id": "amz:B0GHXYQ318",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Cetaphil Moisturising Lotion 59 ml for Face & Body, Hydrating Moisturizer for Normal & Dry Skin, Dermatologist Recommended",
-    "description": "",
-    "dealPrice": 236,
-    "mrp": 399,
-    "savings": 163,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "26,953",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/612opzWyPQL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GHXYQ318?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T09:52:30.037Z"
   }
 ]
