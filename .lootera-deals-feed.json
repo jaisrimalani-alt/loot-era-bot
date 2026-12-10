@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09GVHKCBD",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "BEARDO Godfather & Whisky Smoke Perfume For Man,100ml X 2|Eau De Parfum|Premium Perfume | Strong Long Lasting Fragrance | Perfume for Men...",
+    "description": "",
+    "dealPrice": 676,
+    "mrp": 2400,
+    "savings": 1724,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "612",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71z4KWZpPjL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09GVHKCBD?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T04:52:29.531Z"
+  },
+  {
     "id": "amz:B0987SS1G2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71WisbVZZZL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GR6MSFTY?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T10:52:31.556Z"
-  },
-  {
-    "id": "amz:B0FNDD3TCX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "AGARO Royal Electric Spin Scrubber, Cleaning Brush Scrubber for Home, 400RPM/Mins - 8 Replaceable Brush Heads - 90Mins Work Time,3 Adjust...",
-    "description": "",
-    "dealPrice": 2899,
-    "mrp": 5999,
-    "savings": 3100,
-    "discountPct": 52,
-    "rating": null,
-    "reviewCount": "4,371",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71FNoF-RlSL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FNDD3TCX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T08:52:29.163Z"
   }
 ]
