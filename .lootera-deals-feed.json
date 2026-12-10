@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133702",
+    "type": "cuelinks",
+    "source": "Indian Gifts Portal",
+    "categoryName": "Brand Offer",
+    "title": "Sagittarius Gifts on Sale - Up to 55% Off!",
+    "description": "Uncover gifts that embody the Sagittarius zodiac traits. Delight in discounts of up to 55% across our gift selection. Select thoughtful presents that shine with astrological significance. Don’t wait – this offer is open",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.igp.com%2Fweekly-offers",
+    "postedAt": "2026-12-10T12:22:30.004Z"
+  },
+  {
     "id": "cue:133698",
     "type": "cuelinks",
     "source": "GharSoaps",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61CmAF8p-9L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H5VWCNWN?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T05:12:50.069Z"
-  },
-  {
-    "id": "amz:B0BTLSPV1D",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Shoe Crease Protector for Sneakers | Anti Crease Toe Box Guard Insert | Breathable, Flexible & Washable | Crease Free Shoes",
-    "description": "",
-    "dealPrice": 269,
-    "mrp": 549,
-    "savings": 280,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "968",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Iax8z3cLL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BTLSPV1D?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T05:07:01.816Z"
   }
 ]
