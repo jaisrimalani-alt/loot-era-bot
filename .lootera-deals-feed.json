@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133704",
+    "type": "cuelinks",
+    "source": "Indian Gifts Portal",
+    "categoryName": "Brand Offer",
+    "title": "Celebrate with Savings: Up to 50% Off + Extra 15% on Gifts!",
+    "description": "Explore unique Christmas gifts with massive savings up to 50%! Plus, snag an extra 15% off your entire purchase. Make your holiday shopping seamless and affordable. Join this limited-time offer—everyone's welcome!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "MAGIC15",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.igp.com%2Fchristmas",
+    "postedAt": "2026-12-10T12:37:49.931Z"
+  },
+  {
     "id": "cue:133702",
     "type": "cuelinks",
     "source": "Indian Gifts Portal",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71jZFqTDcTL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G5GM5P59?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T05:21:57.779Z"
-  },
-  {
-    "id": "amz:B0H5VWCNWN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "JioTag (2nd Generation) (Grey) - Android or iOS Compatible IP64 Rated Worldwide Item Finder for Keys, Wallets, Luggage, Gadgets and More ...",
-    "description": "",
-    "dealPrice": 1249,
-    "mrp": 2999,
-    "savings": 1750,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "771",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61CmAF8p-9L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H5VWCNWN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T05:12:50.069Z"
   }
 ]
