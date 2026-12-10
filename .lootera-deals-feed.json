@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HSNJZT5V",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Black Ginger Nabhi Oil | Ayurvedic Belly Button Oil with Black Ginger Extract | For Your Active Lifestyle and Daily Wellness Routine | Gl...",
+    "description": "",
+    "dealPrice": 489,
+    "mrp": 999,
+    "savings": 510,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Q9u6bSa-L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HSNJZT5V?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T20:07:05.780Z"
+  },
+  {
     "id": "amz:B0HKD6X36D",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61upNDLhFNL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09GLTW99D?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T13:22:27.268Z"
-  },
-  {
-    "id": "cue:133608",
-    "type": "cuelinks",
-    "source": "Plum Goodness",
-    "categoryName": "Brand Offer",
-    "title": "Last Chance! 40% Off on Plum’s Best Selling Combos",
-    "description": "This special deal won’t last long! Indulge in 100% vegan beauty delightsScore 40% off on popular combo packsClaim your savings and shine with Plum!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2Fcollections%2Fplum-best-offers",
-    "postedAt": "2026-12-08T12:37:31.041Z"
   }
 ]
