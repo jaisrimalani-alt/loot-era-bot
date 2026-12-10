@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0FNN4954M",
-    "amz:B0H3KZ4VQR",
     "amz:B008FWZGSG",
     "amz:B0FCFC9ZTV",
     "amz:B073VKKNN9",
@@ -599,15 +597,17 @@
     "amz:B0GPKJTG8T",
     "amz:B0G2H4R5YB",
     "cue:133667",
-    "cue:133674"
+    "cue:133674",
+    "amz:B0FSRNBCMT",
+    "cue:133676"
   ],
-  "categoryIndex": 6,
+  "categoryIndex": 7,
   "recentCuelinksBrands": [
-    "khadi Natural",
     "R for Rabbit",
     "Beyoung",
     "Beyoung",
     "Furlenco",
+    "Perfora",
     "Perfora"
   ],
   "postedSocialIds": [],
