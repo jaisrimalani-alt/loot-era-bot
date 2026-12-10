@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08TV2P1N8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt Rockerz 255 Pro+, 60H Battery, Fast Charge, IPX7, Dual Pair,Low Latency,Magnetic Buds, App Support, in Ear Wireless Bluetooth Neckba...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 3990,
+    "savings": 2991,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "208,524",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61+SW9nDTEL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08TV2P1N8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T05:37:15.578Z"
+  },
+  {
     "id": "amz:B0DZBYCFP6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51fSAo9QtVL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H1WVW8VY?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T13:22:32.663Z"
-  },
-  {
-    "id": "amz:B09RV5MGQ2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Dual Gel Heavy Duty Trimmable Insoles | For Loose Shoes or Replacing Existing Insoles | Thick Shoe Inserts | Extra Comfort and Support | ...",
-    "description": "",
-    "dealPrice": 689,
-    "mrp": 1699,
-    "savings": 1010,
-    "discountPct": 59,
-    "rating": null,
-    "reviewCount": "8,718",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/8159yPq365L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09RV5MGQ2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T11:07:24.476Z"
   }
 ]
