@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133703",
+    "type": "cuelinks",
+    "source": "Indian Gifts Portal",
+    "categoryName": "Brand Offer",
+    "title": "Up to 40% Off Secret Santa Gifts + Extra 15% Off Just for You!",
+    "description": "Shop Secret Santa gifts at Up to 40% discount. Enjoy an additional 15% off your amazing finds. Act fast—these seasonal deals are here for a short time! Open to all customers—get your gifts now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "MAGIC15",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.igp.com%2Fchristmas-secret-santa-gifts",
+    "postedAt": "2026-12-10T12:52:43.661Z"
+  },
+  {
     "id": "cue:133704",
     "type": "cuelinks",
     "source": "Indian Gifts Portal",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41fOhjSykeL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GZWNTWXB?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T05:36:46.548Z"
-  },
-  {
-    "id": "amz:B0G5GM5P59",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "TAGPR 100 PCS Air Fryer Paper Sheets Disposable Oil-Proof Parchment Liners Non-Stick Round Paper for Air Fryer, Baking, Frying, Cooking, ...",
-    "description": "",
-    "dealPrice": 159,
-    "mrp": 649,
-    "savings": 490,
-    "discountPct": 76,
-    "rating": null,
-    "reviewCount": "127",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71jZFqTDcTL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G5GM5P59?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T05:21:57.779Z"
   }
 ]
