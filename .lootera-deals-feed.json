@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HHRJZNF8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Dubstep Squad Chrome Wired Earphones with USB Type-C, 14mm Dynamic Drivers, X-Bass® Technology, in-Line Microphone & Controls, Tangle-Fre...",
+    "description": "",
+    "dealPrice": 449,
+    "mrp": 999,
+    "savings": 550,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "77",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61omshvf07L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HHRJZNF8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T23:52:02.447Z"
+  },
+  {
     "id": "amz:B0GHXJ4LLP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61EE8ugY2CL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FFYRS84Q?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T19:52:21.730Z"
-  },
-  {
-    "id": "amz:B0G8K2ZY5N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Sounce USB Mouse Jiggler & Auto Clicker | Undetectable Cursor Shaker & Vibration Device | Plug & Play | 1 Click/Sec in Auto Clicker Mode ...",
-    "description": "",
-    "dealPrice": 369,
-    "mrp": 1299,
-    "savings": 930,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "169",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/615kE7wqvvL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G8K2ZY5N?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T19:06:57.309Z"
   }
 ]
