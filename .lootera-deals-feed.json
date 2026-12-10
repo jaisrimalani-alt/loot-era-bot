@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DK5PFHGT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Rexona Advanced Brightening Roll On Motion Activated Deodorant for Women | 72-Hour Freshness | 45 ML",
+    "description": "",
+    "dealPrice": 100,
+    "mrp": 199,
+    "savings": 99,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "274",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51NH3rxXg7L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DK5PFHGT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T15:52:27.876Z"
+  },
+  {
     "id": "amz:B0CXTG2STS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61XskE6pL1L._SL1466_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GF7KP4R9?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T08:37:14.844Z"
-  },
-  {
-    "id": "amz:B0DTTZ6N6J",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Vyb Bliss Quartz Analog Dusty Pink Dial Watch for Women",
-    "description": "",
-    "dealPrice": 892,
-    "mrp": 1785,
-    "savings": 893,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "359",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81L8mj-XkVL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DTTZ6N6J?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T08:07:29.626Z"
   }
 ]
