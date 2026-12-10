@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133698",
+    "type": "cuelinks",
+    "source": "GharSoaps",
+    "categoryName": "Brand Offer",
+    "title": "Grab Detan Soap Deal: Buy 4, Get 4 Complimentary!",
+    "description": "Buy 4 Detan Soaps and enjoy 4 more at no extra cost! A fantastic way to replenish your favorite soaps. Act fast—this special offer is time-limited! Open to everyone—claim your soaps today!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.gharsoaps.shop%2Fproducts%2Fmagic-soap-saffron-and-sandal-wood-soap-1",
+    "postedAt": "2026-12-10T12:07:33.243Z"
+  },
+  {
     "id": "cue:133666",
     "type": "cuelinks",
     "source": "Furlenco",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Iax8z3cLL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BTLSPV1D?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T05:07:01.816Z"
-  },
-  {
-    "id": "amz:B08QSQ6QX5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Maybelline New York Fit Me Matte + Poreless Compact Powder, 330 Toffee",
-    "description": "",
-    "dealPrice": 143,
-    "mrp": 239,
-    "savings": 96,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "49,427",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61v-uYzPDfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08QSQ6QX5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T04:52:01.370Z"
   }
 ]
