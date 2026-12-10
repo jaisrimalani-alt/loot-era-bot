@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133666",
+    "type": "cuelinks",
+    "source": "Furlenco",
+    "categoryName": "Brand Offer",
+    "title": "Unlock 25% Off + Free 72-Hour Delivery on Furniture Purchases!",
+    "description": "Explore stunning furniture or home appliances at Furlenco. Use the coupon code for an instant 25% discount. Save up to Rs. 25000 on your order. Minimum spend of Rs. 25000 is required to avail this offer.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "CITY25",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.furlenco.com%2Fbuy",
+    "postedAt": "2026-12-10T11:52:28.296Z"
+  },
+  {
     "id": "cue:133693",
     "type": "cuelinks",
     "source": "Boat",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61v-uYzPDfL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08QSQ6QX5?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T04:52:01.370Z"
-  },
-  {
-    "id": "amz:B0FN4M8JNN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "10g Thermal Paste Grey, Silicone Heat Sink Compound Conductive Grease for CPU, GPU, Chipset, Heatsink, PC Cooling – High Performance Ther...",
-    "description": "",
-    "dealPrice": 94,
-    "mrp": 199,
-    "savings": 105,
-    "discountPct": 53,
-    "rating": null,
-    "reviewCount": "255",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41o7LrdZkxS._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FN4M8JNN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T04:36:48.440Z"
   }
 ]
