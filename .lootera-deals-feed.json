@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GXB9M2HW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt 2026 Launch Airdopes Plus 224, Powerful Spatial Audio, 60H Playback, Quad Mics AI-ENx™, 13 mm Drivers, App Support, Multi Connect, G...",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 3499,
+    "savings": 2600,
+    "discountPct": 74,
+    "rating": null,
+    "reviewCount": "9,273",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61vlsTlymZL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GXB9M2HW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T02:22:00.642Z"
+  },
+  {
     "id": "amz:B0CV7J49TQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71A-T7rYeGL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DJQXKJ3B?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T06:37:19.390Z"
-  },
-  {
-    "id": "amz:B0FYNVXX4Q",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "CEDO Samsung Galaxy A17 / M17 / F17 (5G) Bumper Case | Soft Jel Flexible Thin Full Protection Shock Proof Clear TPU Back Case Cover for S...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 990,
-    "savings": 841,
-    "discountPct": 85,
-    "rating": null,
-    "reviewCount": "4,345",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71zKPmAnAML._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FYNVXX4Q?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T06:22:00.469Z"
   }
 ]
