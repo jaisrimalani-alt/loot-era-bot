@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CV7J49TQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Amazon Brand - Presto! Active Wash Detergent Powder | 8 Kg | Tough On Stains | Gentle On Fabrics | Colour-Safe | Refreshing Fragrance | M...",
+    "description": "",
+    "dealPrice": 479,
+    "mrp": 800,
+    "savings": 321,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "18,216",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hx-ExBRhL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CV7J49TQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T02:07:18.899Z"
+  },
+  {
     "id": "amz:B0FMR7XH7W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71zKPmAnAML._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FYNVXX4Q?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T06:22:00.469Z"
-  },
-  {
-    "id": "amz:B0D2DQ7NPF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Sturlite Konvert Multiplug| 6-16 Amp| 2-Pin & 3-Pin Socket| Universal AC Travel Adapter| Premium Polycarbonate Body Socket| Compact Conve...",
-    "description": "",
-    "dealPrice": 129,
-    "mrp": 599,
-    "savings": 470,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "3,258",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61nCteuyiYL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D2DQ7NPF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T05:36:59.247Z"
   }
 ]
