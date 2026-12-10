@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B00A0VCJPI",
-    "amz:B0DRKM7XH7",
     "amz:B0BVQMQ1XS",
     "amz:B0BL6S8KHM",
     "cue:132769",
@@ -599,16 +597,18 @@
     "amz:B0H3KZ4VQR",
     "cue:133684",
     "cue:133683",
-    "cue:133682"
+    "cue:133682",
+    "amz:B0DRPGB1GS",
+    "cue:133672"
   ],
-  "categoryIndex": 3,
+  "categoryIndex": 7,
   "recentCuelinksBrands": [
-    "Furlenco",
     "Perfora",
     "Perfora",
     "My Designation",
     "My Designation",
-    "My Designation"
+    "My Designation",
+    "Perfora"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
