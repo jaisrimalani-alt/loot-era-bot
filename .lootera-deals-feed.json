@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H2J959XK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Portronics Power Shutter 20000mAh 15W Magnetic Wireless Fast Charging Powerbank with in-Built Type C & 8 Pin Cable, 22.5W Type C PD Outpu...",
+    "description": "",
+    "dealPrice": 2246,
+    "mrp": 4999,
+    "savings": 2753,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "2,608",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ZovZ2Gj0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H2J959XK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T21:37:25.659Z"
+  },
+  {
     "id": "amz:B0HSNJZT5V",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/612F3CWcQQL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8Y83TPD?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T13:51:50.469Z"
-  },
-  {
-    "id": "amz:B09GLTW99D",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "ELECTOMANIA ® 500ML Plastic Retractable Handheld Bidet Portable of Antislip, Bidet Angled Nozzle Spray with Travel Bag (Green)",
-    "description": "",
-    "dealPrice": 328,
-    "mrp": 999,
-    "savings": 671,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "2,036",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61upNDLhFNL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09GLTW99D?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T13:22:27.268Z"
   }
 ]
