@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GCQCTBVQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Hyaluronic SPF 50 PA++++ Sunscreen | In-Vivo Tested | Lightweight, Matte, No White Cast | Oily, Dry, Sensitive & Combination Skin | Women...",
+    "description": "",
+    "dealPrice": 140,
+    "mrp": 250,
+    "savings": 110,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "620",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51JGRDSkaPL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GCQCTBVQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T05:52:15.058Z"
+  },
+  {
     "id": "amz:B08TV2P1N8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71bR5g9nWGL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H26GPSGK?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T17:07:33.692Z"
-  },
-  {
-    "id": "amz:B0H1WVW8VY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "iQOO Z11 Lite 44W 5G (Midnight Blue, 6GB RAM, 128GB Storage) | 6500mAh Battery with 44W Fast Charging* | Dimensity 6300 with 579k+ AnTuTu...",
-    "description": "",
-    "dealPrice": 22499,
-    "mrp": 38499,
-    "savings": 16000,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "625",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51fSAo9QtVL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H1WVW8VY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T13:22:32.663Z"
   }
 ]
