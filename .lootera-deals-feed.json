@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133691",
+    "type": "cuelinks",
+    "source": "Boat",
+    "categoryName": "Brand Offer",
+    "title": "Limited Time Offer: Snap Up 50% Off at Boat Right Now!",
+    "description": "Act quickly – this offer won’t last long! Discover fantastic Boat headphones, smart devices, and accessories. Apply the coupon for an instant 50% discount! Don’t miss out – shop today and save big!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "DROP50",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fcollections%2Fhalf-price-steals",
+    "postedAt": "2026-12-10T13:07:46.161Z"
+  },
+  {
     "id": "cue:133703",
     "type": "cuelinks",
     "source": "Indian Gifts Portal",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71R4Uf8zZuL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HNDGCSMN?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T05:52:19.015Z"
-  },
-  {
-    "id": "amz:B0GZWNTWXB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "LUMONY® Makeup Pouch Bag PVC Travel Toiletries Organizer Cosmetic Bags Wash Bag Pouch for Travel Kit Toiletry Bag Portable Organizer Case...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 599,
-    "savings": 400,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "3,455",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41fOhjSykeL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GZWNTWXB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T05:36:46.548Z"
   }
 ]
