@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GTRTR6VK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Parachute Advansed Gold Vitamin E with Pure Coconut Hair Oil | 475ml| Soft & Smooth Hair | For All Hair Type| No Paraben & Silicones",
+    "description": "",
+    "dealPrice": 225,
+    "mrp": 400,
+    "savings": 175,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "2,012",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51mMuJsTHKL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GTRTR6VK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T06:52:08.869Z"
+  },
+  {
     "id": "amz:B0CDGYCZF9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/3144MpxtjBL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HRSFGGHQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T19:07:29.075Z"
-  },
-  {
-    "id": "amz:B0H4H12WZG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Qubo InstaView Edge Wired Video Door Phone | 2MP Full HD Camera, 7-inch TFT Display, 150° Wide View, Motion Detection, IR Night Vision, A...",
-    "description": "",
-    "dealPrice": 7990,
-    "mrp": 15990,
-    "savings": 8000,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "28",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/610qStwyAoL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4H12WZG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T17:22:21.679Z"
   }
 ]
