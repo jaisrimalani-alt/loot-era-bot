@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FMR7XH7W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Cetaphil Gentle Exfoliating SA Lotion 29ml | Lightweight Daily Moisturizer with Salicylic Acid, Mandelic Acid & Gluconolactone | 48 Hr Hy...",
+    "description": "",
+    "dealPrice": 99,
+    "mrp": 341,
+    "savings": 242,
+    "discountPct": 71,
+    "rating": null,
+    "reviewCount": "1,092",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61uwM5vQhaL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FMR7XH7W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-10T01:22:15.384Z"
+  },
+  {
     "id": "amz:B0FN4KHG5C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61nCteuyiYL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D2DQ7NPF?tag=looteradea0b5-21",
     "postedAt": "2026-12-07T05:36:59.247Z"
-  },
-  {
-    "id": "amz:B0B6Y3FNV7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "L'Oreal Paris Hyaluron Moisture 72H Conditioner - Hyaluronic Acid, 175ml",
-    "description": "",
-    "dealPrice": 175,
-    "mrp": 345,
-    "savings": 170,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "26,266",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/511fPrnY+bL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0B6Y3FNV7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-07T05:07:19.355Z"
   }
 ]
