@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133683",
+    "type": "cuelinks",
+    "source": "My Designation",
+    "categoryName": "Brand Offer",
+    "title": "Enjoy a Cool 18% Off on Stylish Men's Hoodies!",
+    "description": "Take advantage of a flat 18% off on hoodies. Select from multiple trendy colors. Score yours for just Rs. 1799. Designed using 100% premium cotton fleece.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "Get Flat 18% Off on Hoodie for Men",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fproducts%2Fbeige-hoodie",
+    "postedAt": "2026-12-10T10:52:35.404Z"
+  },
+  {
     "id": "cue:133684",
     "type": "cuelinks",
     "source": "My Designation",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61gWG6AMWUL._SL1466_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G6F726G9?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T02:52:12.941Z"
-  },
-  {
-    "id": "amz:B0H74HSXGK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "DOCTOR HEALTH SUPER SOFT Women’s Orthopedic Soft Platform Slippers | Ultra-Cushioned Shock Absorbing Footbed | Lightweight Anti-Skid Ever...",
-    "description": "",
-    "dealPrice": 573,
-    "mrp": 2499,
-    "savings": 1926,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "2,156",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71HJPMhPOTL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H74HSXGK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T02:21:56.670Z"
   }
 ]

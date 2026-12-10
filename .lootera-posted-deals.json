@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B073VKKNN9",
     "amz:B0DJY485RB",
     "amz:B00A0VCJPI",
     "amz:B0DRKM7XH7",
@@ -599,15 +598,16 @@
     "amz:B0FSRNBCMT",
     "cue:133676",
     "amz:B0H3KZ4VQR",
-    "cue:133684"
+    "cue:133684",
+    "cue:133683"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 2,
   "recentCuelinksBrands": [
-    "Beyoung",
     "Beyoung",
     "Furlenco",
     "Perfora",
     "Perfora",
+    "My Designation",
     "My Designation"
   ],
   "postedSocialIds": [],
