@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G1GWWJPC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Premium Golden Wooden 3D Peel and Stick Wallpaper Roll 45x300cm | Waterproof PVC Self-Adhesive Vinyl Wall Sticker | Decorative Wood Textu...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "247",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71yO+GWqOoL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G1GWWJPC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T18:52:28.556Z"
+  },
+  {
     "id": "amz:B0GF8G7955",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71vy-Z2vQhL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FN4KHG5C?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T00:22:38.832Z"
-  },
-  {
-    "id": "amz:B0FN4GMKG4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Modern Analog Watch, Silver and Black Two-Tone Stainless Steel Band, Octagonal Case, White Dial for Men",
-    "description": "",
-    "dealPrice": 419,
-    "mrp": 1199,
-    "savings": 780,
-    "discountPct": 65,
-    "rating": null,
-    "reviewCount": "684",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51BGiIthBAL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FN4GMKG4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T22:52:21.792Z"
   }
 ]
