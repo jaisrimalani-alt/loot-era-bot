@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CZPJRDQN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "ADISA Women's Crossbody Sling Bag - Stylish Cross Body Handbag for Girls & Women - Adjustable Strap Shoulder Bag (SL5141)",
+    "description": "",
+    "dealPrice": 411,
+    "mrp": 1499,
+    "savings": 1088,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "1,832",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71I4Yx1anzL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CZPJRDQN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T03:07:16.216Z"
+  },
+  {
     "id": "amz:B0DNFSSF3F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Q1IoCMWBL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FPQSN47V?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T00:22:25.826Z"
-  },
-  {
-    "id": "amz:B0GJDHGH5Z",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Robustt 1.5 Ton Split AC Cover for Indoor and Outdoor Unit | Waterproof & Dustproof AC Covers with Sun Exposure and Rust Protection | Fabric",
-    "description": "",
-    "dealPrice": 225,
-    "mrp": 699,
-    "savings": 474,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "718",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71c4LRNqFbL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GJDHGH5Z?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T23:07:34.938Z"
   }
 ]
