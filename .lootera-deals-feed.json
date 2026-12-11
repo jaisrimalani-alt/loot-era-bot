@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3T2WYMJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "AC Remotes Competible with Repected Brands (Carrier)",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "4",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/616B3NYfM5L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3T2WYMJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T06:07:03.627Z"
+  },
+  {
     "id": "amz:B07XTG2YSP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81EtHS6-AWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07B9CK88C?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T03:22:02.959Z"
-  },
-  {
-    "id": "amz:B0CP9NSXYJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Arctic Fox Pureview Transparent Wireless and Bluetooth Rechargeable Mouse, USB Receiver,LED Battery Magic Silm for Office/PC/Mac/Laptop/A...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 1999,
-    "savings": 1400,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "10,047",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/613dyv2wXdL._SL1200_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CP9NSXYJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T03:06:57.225Z"
   }
 ]
