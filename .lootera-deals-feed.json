@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133740",
+    "type": "cuelinks",
+    "source": "Tyresnmore",
+    "categoryName": "Brand Offer",
+    "title": "Save 10% on All Car Tyres with 16+ Inch Rims – Up to Rs. 1000 Off!",
+    "description": "Grab amazing deals on every car tyre with 16-inch rims or more. No minimum purchase required—enjoy instant savings! Redeem the coupon code for a 10% discount (maximum Rs. 1000). Take action now and transform your vehicle",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "WINTER1000",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Ftyresnmore.com%2Fall%2Fcar-tyres.html",
+    "postedAt": "2026-12-11T07:37:42.989Z"
+  },
+  {
     "id": "cue:133737",
     "type": "cuelinks",
     "source": "Tyresnmore",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51WfqAXb85L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F9TGLHXB?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T05:52:19.425Z"
-  },
-  {
-    "id": "amz:B005FYNT3G",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "SANDISK Cruzer Blade 32GB, USB 2.0, Flash drive, Pendrive, Red, 5Y Warranty (SDCZ50-032G-I35)",
-    "description": "",
-    "dealPrice": 645,
-    "mrp": 2900,
-    "savings": 2255,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "194,268",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61ERDR3tATL._SL1400_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B005FYNT3G?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T05:22:19.642Z"
   }
 ]
