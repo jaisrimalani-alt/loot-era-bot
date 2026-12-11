@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FBFXR3YS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Slippers for Man Soft Cushioned Flip Flops for Man Comfortable Chappal for Men Lightweight Slippers for Men Indoor and Outdoor Chappal Me...",
+    "description": "",
+    "dealPrice": 180,
+    "mrp": 999,
+    "savings": 819,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "551",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51LTvLoL5JL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXR3YS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T05:22:18.788Z"
+  },
+  {
     "id": "amz:B0H3T2P46N",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71HJPMhPOTL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H748T1W8?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T02:37:08.947Z"
-  },
-  {
-    "id": "amz:B0BRKSQ7Z2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Portronics Toad 101 Wired Optical Mouse with 1200 DPI, Plug & Play, Hi-Optical Tracking, 1.25M Cable Length, 30Lakhs Click Life(Black)",
-    "description": "",
-    "dealPrice": 99,
-    "mrp": 499,
-    "savings": 400,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "4,679",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61xGw3ZTNGL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BRKSQ7Z2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T02:06:54.244Z"
   }
 ]
