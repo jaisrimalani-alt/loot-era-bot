@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G151MCJR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Happi Planet | Washing Machine Cleaner & Descaler Tablets | 8 Tablets | Removes Tough Grime, Limescale & Soap Scum | Used for Top & Front...",
+    "description": "",
+    "dealPrice": 165,
+    "mrp": 299,
+    "savings": 134,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "9,949",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/513ZUC5RfIL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G151MCJR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T02:07:20.830Z"
+  },
+  {
     "id": "amz:B0BRL1WYPH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71jk6kcCw7L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FLQCZS3N?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T22:52:02.663Z"
-  },
-  {
-    "id": "amz:B0746B4718",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Toureal 10 ml Metal Glass Aluminum Perfume Atomizer Refillable Spray Bottle for Travel, Black",
-    "description": "",
-    "dealPrice": 147,
-    "mrp": 399,
-    "savings": 252,
-    "discountPct": 63,
-    "rating": null,
-    "reviewCount": "5,241",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41MyCzrIOXL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0746B4718?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T22:22:03.745Z"
   }
 ]
