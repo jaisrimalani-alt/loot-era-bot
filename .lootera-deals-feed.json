@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G2B251KD",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Redmi 15C 5G Prime Edition (Moonlight Blue, 6GB + 128GB) | Massive 6000mAh Battery | Segment's Largest Display 17.53cm Up to 120Hz | Medi...",
+    "description": "",
+    "dealPrice": 19999,
+    "mrp": 31999,
+    "savings": 12000,
+    "discountPct": 38,
+    "rating": null,
+    "reviewCount": "1,769",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/815IEApVGvL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G2B251KD?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T11:07:05.694Z"
+  },
+  {
     "id": "cue:133758",
     "type": "cuelinks",
     "source": "Thrillophilia",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
     "postedAt": "2026-12-09T14:22:48.443Z"
-  },
-  {
-    "id": "amz:B0H599HQWG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Jade Roller and Gua Sha Set – Natural Jade Face Roller & Gua Sha Tool for Face, Under Eye & Neck | Cooling Facial Massager for Women & Men",
-    "description": "",
-    "dealPrice": 150,
-    "mrp": 699,
-    "savings": 549,
-    "discountPct": 79,
-    "rating": null,
-    "reviewCount": "394",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61bDt4V9t8L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H599HQWG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T14:22:34.603Z"
   }
 ]
