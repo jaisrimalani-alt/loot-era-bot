@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07FSS4R16",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "DJI Osmo Mobile 7 Gimbal Stabilizer for iPhone & Android, 3-Axis Gimbal",
+    "description": "",
+    "dealPrice": 5999,
+    "mrp": 10990,
+    "savings": 4991,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "13,202",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61KyU5QgXXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07FSS4R16?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T19:07:14.824Z"
+  },
+  {
     "id": "amz:B0G1GWWJPC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uwM5vQhaL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FMR7XH7W?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T01:22:15.384Z"
-  },
-  {
-    "id": "amz:B0FN4KHG5C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Affordable men's watches branded | men watches under 500 | Classic Round Dial | Quartz Movement | Stainless Steel Belt | watch for men or...",
-    "description": "",
-    "dealPrice": 355,
-    "mrp": 899,
-    "savings": 544,
-    "discountPct": 61,
-    "rating": null,
-    "reviewCount": "179",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71vy-Z2vQhL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FN4KHG5C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T00:22:38.832Z"
   }
 ]
