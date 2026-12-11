@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133737",
+    "type": "cuelinks",
+    "source": "Tyresnmore",
+    "categoryName": "Brand Offer",
+    "title": "Enjoy Rs. 500 Off on Goodyear Car Tyres 16 Inches & Up—Limited Time!",
+    "description": "Minimum transaction value not required! Valid on Goodyear 16 inch & above car tyres. Open to all users! Grab this deal now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "GY500",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Ftyresnmore.com%2Fall%2Ftyre-brands%2Fgoodyear.html",
+    "postedAt": "2026-12-11T07:22:41.772Z"
+  },
+  {
     "id": "amz:B0GQV4ZTPF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61ERDR3tATL._SL1400_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B005FYNT3G?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T05:22:19.642Z"
-  },
-  {
-    "id": "amz:B0FBFXPY1N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Careforce Ortho Slippers for Women Daily Use, EVA Cushioned Anti-Slip Sliders & Flip Flops | Arch Support Chappal for Daily Comfort & All...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 799,
-    "savings": 600,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "316",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/510sE7C5XYL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXPY1N?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T04:52:24.977Z"
   }
 ]
