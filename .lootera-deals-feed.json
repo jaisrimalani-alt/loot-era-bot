@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H2ZJR4RP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "DARKIS Callus remover for feet, dead skin remover electronic pedicure tools | Perfect foot scrubber and cleaner machine (White)",
+    "description": "",
+    "dealPrice": 449,
+    "mrp": 999,
+    "savings": 550,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "257",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61O+cOgkxSL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H2ZJR4RP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T01:37:15.466Z"
+  },
+  {
     "id": "amz:B0HHRJZNF8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71ED+l7cTbL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HF7X1XS1?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T22:07:19.818Z"
-  },
-  {
-    "id": "amz:B0FFYRS84Q",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Toilet Paper Roll Holder for Bathroom Tissue Paper Holder Toilet Tissue Rolls Holder Self Adhesive Toilet Paper Roll Holder Bathroom Tiss...",
-    "description": "",
-    "dealPrice": 189,
-    "mrp": 399,
-    "savings": 210,
-    "discountPct": 53,
-    "rating": null,
-    "reviewCount": "88",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61EE8ugY2CL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FFYRS84Q?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T19:52:21.730Z"
   }
 ]
