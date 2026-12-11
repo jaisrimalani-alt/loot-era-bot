@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B00A0VCJPI",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "TP-Link TL-WA850RE N300 Wireless Range Extender, Broadband/Wi-Fi Extender, Wi-Fi Booster/Hotspot with 1 Ethernet Port, Plug and Play, Bui...",
+    "description": "",
+    "dealPrice": 1410,
+    "mrp": 2499,
+    "savings": 1089,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "207,406",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51V9QaJnTxL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B00A0VCJPI?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T03:37:22.574Z"
+  },
+  {
     "id": "amz:B0CZPJRDQN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51RpJx22g-L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D14VMBFD?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T01:52:07.815Z"
-  },
-  {
-    "id": "amz:B0FPQSN47V",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "AGARO Atom Cordless Tyre Inflator, 150 PSI, 4500mAh Battery, Auto Shut-Off, Digital Display, LED Light, USB-C Charging, 12V DC Output, fo...",
-    "description": "",
-    "dealPrice": 1499,
-    "mrp": 3999,
-    "savings": 2500,
-    "discountPct": 63,
-    "rating": null,
-    "reviewCount": "5,120",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Q1IoCMWBL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FPQSN47V?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T00:22:25.826Z"
   }
 ]
