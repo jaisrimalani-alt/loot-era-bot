@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FXXTCH54",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "MotorOctane Car Air Refresher & Sanitizer Spray | CITRUS Fragrance | 100ml | AC Disinfectant | Sanitizes Cabin | Eliminates Odour | Fresh...",
+    "description": "",
+    "dealPrice": 298,
+    "mrp": 499,
+    "savings": 201,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "469",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71feBdDxzgL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FXXTCH54?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T20:52:08.120Z"
+  },
+  {
     "id": "amz:B07FSS4R16",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61hx-ExBRhL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CV7J49TQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T02:07:18.899Z"
-  },
-  {
-    "id": "amz:B0FMR7XH7W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Cetaphil Gentle Exfoliating SA Lotion 29ml | Lightweight Daily Moisturizer with Salicylic Acid, Mandelic Acid & Gluconolactone | 48 Hr Hy...",
-    "description": "",
-    "dealPrice": 99,
-    "mrp": 341,
-    "savings": 242,
-    "discountPct": 71,
-    "rating": null,
-    "reviewCount": "1,092",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61uwM5vQhaL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FMR7XH7W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T01:22:15.384Z"
   }
 ]
