@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FPG8Y8MH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Paris Bercy Collection Modern Chronograph Watch for Men with Square Dial and Silicon Band-DHM1001",
+    "description": "",
+    "dealPrice": 2343,
+    "mrp": 5450,
+    "savings": 3107,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "2,798",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/7158AgHDCEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FPG8Y8MH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T21:07:05.915Z"
+  },
+  {
     "id": "amz:B0FXXTCH54",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61vlsTlymZL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GXB9M2HW?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T02:22:00.642Z"
-  },
-  {
-    "id": "amz:B0CV7J49TQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Amazon Brand - Presto! Active Wash Detergent Powder | 8 Kg | Tough On Stains | Gentle On Fabrics | Colour-Safe | Refreshing Fragrance | M...",
-    "description": "",
-    "dealPrice": 479,
-    "mrp": 800,
-    "savings": 321,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "18,216",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61hx-ExBRhL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CV7J49TQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T02:07:18.899Z"
   }
 ]
