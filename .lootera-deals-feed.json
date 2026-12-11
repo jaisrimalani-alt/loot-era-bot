@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HFSSKZD9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "E GATE Atom 7X, C-Type USB, Fully Automatic Projector 4k Ultra HD | Brightest 700 ISO | Native 1080p | Android 12, Netflix, Prime, LiveTV...",
+    "description": "",
+    "dealPrice": 11990,
+    "mrp": 24990,
+    "savings": 13000,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "397",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71BzXlloGxL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HFSSKZD9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T11:52:27.753Z"
+  },
+  {
     "id": "amz:B0FNN4954M",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51C9Gp7+RpL._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0744K8LWY?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T17:07:20.466Z"
-  },
-  {
-    "id": "amz:B0H8XQ49B8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Nothing Phone (4b) 5G (Black, 8GB RAM, 128GB Storage) | Snapdragon 6 Gen 4 Octa-Core Processor | 50MP + 8MP Dual Rear Camera | 16MP Front...",
-    "description": "",
-    "dealPrice": 32000,
-    "mrp": 54999,
-    "savings": 22999,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "179",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51py9rdEJaL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H8XQ49B8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T14:53:01.426Z"
   }
 ]
