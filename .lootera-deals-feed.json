@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HQJDZX9K",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "VW 109 cm (43 inches) Frameless Series Full HD QLED TV VW-43NS",
+    "description": "",
+    "dealPrice": 12999,
+    "mrp": 24999,
+    "savings": 12000,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "923",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/814lE-H0UUL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HQJDZX9K?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T09:52:29.707Z"
+  },
+  {
     "id": "amz:B0DTTWCDDZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.khadinatural.com%2Fcollections%2Fall-products-offer",
     "postedAt": "2026-12-09T10:36:52.259Z"
-  },
-  {
-    "id": "amz:B0FPGBLBRN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Delivery Pax Hot Gun Machine for Packing Wrapping 2000W WITH 3 MONTHS WARRANTY Heat Gun Machine Dual Temperature | Hot Air Gun for paint ...",
-    "description": "",
-    "dealPrice": 629,
-    "mrp": 1500,
-    "savings": 871,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "163",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51I4L9YqxkL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FPGBLBRN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T08:22:03.376Z"
   }
 ]
