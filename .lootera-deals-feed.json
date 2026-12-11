@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DTTWCDDZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Vyb Aura Quartz Analog Silver & Peach Dial Watch for Women",
+    "description": "",
+    "dealPrice": 1324,
+    "mrp": 2420,
+    "savings": 1096,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "451",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rioN3VbmL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DTTWCDDZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T09:37:27.090Z"
+  },
+  {
     "id": "amz:B0FPXHT6HP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51I4L9YqxkL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FPGBLBRN?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T08:22:03.376Z"
-  },
-  {
-    "id": "amz:B0C3W3CJPR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Kaspersky | Premium - Total Security (Ultimate Security) | 1 Device | 3 Years | Email Delivery in 1 Hour",
-    "description": "",
-    "dealPrice": 980,
-    "mrp": 2999,
-    "savings": 2019,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "825",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81jC48FYsPL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C3W3CJPR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T07:22:23.343Z"
   }
 ]
