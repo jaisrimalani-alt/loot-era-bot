@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BRL1WYPH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "YOHO Drizzle Soft Slippers for Women, Mild Acupressure, Lightweight, Anti Skid & Slip, Diabetic Footwear for Woman, Home Wear Bathroom Ch...",
+    "description": "",
+    "dealPrice": 503,
+    "mrp": 1499,
+    "savings": 996,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "4,315",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BRL1WYPH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T01:52:09.841Z"
+  },
+  {
     "id": "amz:B0H2ZJR4RP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41MyCzrIOXL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0746B4718?tag=looteradea0b5-21",
     "postedAt": "2026-12-08T22:22:03.745Z"
-  },
-  {
-    "id": "amz:B0HF7X1XS1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Lenovo Yoga Slim 7 Smartchoice Aura Edition Intel Evo Core Ultra 7 256V (16GB RAM/512GB SSD/14 (35.5cm)/WUXGA OLED/Copilot+ PC/Windows 11...",
-    "description": "",
-    "dealPrice": 146990,
-    "mrp": 246490,
-    "savings": 99500,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "25",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71ED+l7cTbL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HF7X1XS1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-08T22:07:19.818Z"
   }
 ]
