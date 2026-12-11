@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GX9KQN5V",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Zebronics NS2000 Plus Laptop Stand, Supports Up to 17-Inch Laptops, 5kg Load Capacity, 7-Level Adjustable Height, Ergonomic Foldable Desi...",
+    "description": "",
+    "dealPrice": 346,
+    "mrp": 1499,
+    "savings": 1153,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "5,351",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61OjMAZnxEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GX9KQN5V?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T23:22:27.534Z"
+  },
+  {
     "id": "amz:B0FPG8Y8MH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/710+f7XX2FL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09NKS6ZG6?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T02:52:28.024Z"
-  },
-  {
-    "id": "amz:B0GXB9M2HW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt 2026 Launch Airdopes Plus 224, Powerful Spatial Audio, 60H Playback, Quad Mics AI-ENx™, 13 mm Drivers, App Support, Multi Connect, G...",
-    "description": "",
-    "dealPrice": 899,
-    "mrp": 3499,
-    "savings": 2600,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "9,273",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61vlsTlymZL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GXB9M2HW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T02:22:00.642Z"
   }
 ]
