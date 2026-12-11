@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3T2P46N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "LIT Fan Remote Compatible with Atomberg Renesa Elite, Halo Smart, Enzel",
+    "description": "",
+    "dealPrice": 219,
+    "mrp": 799,
+    "savings": 580,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "111",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51eN-uumX4L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3T2P46N?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T05:07:17.196Z"
+  },
+  {
     "id": "amz:B00A0VCJPI",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61xGw3ZTNGL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BRKSQ7Z2?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T02:06:54.244Z"
-  },
-  {
-    "id": "amz:B0D14VMBFD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Pikkme Redmi Note 13 Pro 5G Back Cover Camera Protection Shockproof Soft Matte Silicone Back Case for Redmi Note 13 Pro 5G (Black)",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "21,187",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51RpJx22g-L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D14VMBFD?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T01:52:07.815Z"
   }
 ]
