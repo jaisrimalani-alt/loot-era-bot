@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GKGM7VHR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Regent Collection Analog Quartz Watch for Men with Round Dial and Stainless Steel Strap, Metal Case, Date Display, Luminous Hands & Hour ...",
+    "description": "",
+    "dealPrice": 1399,
+    "mrp": 2950,
+    "savings": 1551,
+    "discountPct": 53,
+    "rating": null,
+    "reviewCount": "683",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71N9LW6FdCL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GKGM7VHR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T16:21:48.323Z"
+  },
+  {
     "id": "amz:B0FMXW5DR3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-feQQmNuL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GZVCPZTQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T20:37:31.924Z"
-  },
-  {
-    "id": "amz:B0H2Z21457",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Just Herbs Herb Enriched Lipstick Kit | 8 Creamy Matte Shades | Travel Friendly & Richly Pigmented | Infused with Ashwagandha, Brahmi & C...",
-    "description": "",
-    "dealPrice": 165,
-    "mrp": 350,
-    "savings": 185,
-    "discountPct": 53,
-    "rating": null,
-    "reviewCount": "1,537",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61klw+77xFL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H2Z21457?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T19:07:17.552Z"
   }
 ]
