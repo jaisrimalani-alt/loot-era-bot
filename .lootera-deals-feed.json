@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CZLLZ98Z",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Mantra MFS110 L1 Biometric Fingerprint Scanner",
+    "description": "",
+    "dealPrice": 2563,
+    "mrp": 4500,
+    "savings": 1937,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "2,091",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/31IMJ+ymo-L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CZLLZ98Z?tag=looteradea0b5-21",
+    "postedAt": "2026-12-11T14:22:24.598Z"
+  },
+  {
     "id": "amz:B0HFSSKZD9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41ot8W5Wn9L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FJMB2NZM?tag=looteradea0b5-21",
     "postedAt": "2026-12-09T18:22:28.697Z"
-  },
-  {
-    "id": "amz:B0744K8LWY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Pears Original Glycerin Soap Bar - Pure & Gentle Glow | With 98% Pure Glycerin | For Hydration & Glow | With Plant Based Cleanser for Ski...",
-    "description": "",
-    "dealPrice": 237,
-    "mrp": 401,
-    "savings": 164,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "33,150",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51C9Gp7+RpL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0744K8LWY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-09T17:07:20.466Z"
   }
 ]
