@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CXTG4BD8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch for Pair with Round Dial & Water Resistant Couple's Wrist Watches",
+    "description": "",
+    "dealPrice": 3462,
+    "mrp": 6295,
+    "savings": 2833,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "132",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81jLxK5X70L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CXTG4BD8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T12:52:06.266Z"
+  },
+  {
     "id": "cue:133820",
     "type": "cuelinks",
     "source": "Libas",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.furlenco.com%2Fbuy",
     "postedAt": "2026-12-10T09:52:26.761Z"
-  },
-  {
-    "id": "amz:B0G2H4R5YB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Kratos TW02 Ear Buds Wireless with 60H Playtime, Noise Isolation & Clear Calls, Bluetooth Earbuds with Voice Assistant, Ear Buds with Blu...",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 1999,
-    "savings": 1500,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "4,426",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61IgAVQe1yL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G2H4R5YB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T08:52:18.754Z"
   }
 ]
