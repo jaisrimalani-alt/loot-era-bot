@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GKH75HT4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Regent Collection Analog Quartz Watch for Men with Round Dial and Stainless Steel Strap, Metal Case, Date Display, Luminous Hands & Hour ...",
+    "description": "",
+    "dealPrice": 1399,
+    "mrp": 2950,
+    "savings": 1551,
+    "discountPct": 53,
+    "rating": null,
+    "reviewCount": "688",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71buBUsXJLL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GKH75HT4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T15:37:21.740Z"
+  },
+  {
     "id": "amz:B0GTRM616F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fcollections%2Fchristmas-2026",
     "postedAt": "2026-12-10T11:07:40.399Z"
-  },
-  {
-    "id": "cue:133683",
-    "type": "cuelinks",
-    "source": "My Designation",
-    "categoryName": "Brand Offer",
-    "title": "Enjoy a Cool 18% Off on Stylish Men's Hoodies!",
-    "description": "Take advantage of a flat 18% off on hoodies. Select from multiple trendy colors. Score yours for just Rs. 1799. Designed using 100% premium cotton fleece.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "Get Flat 18% Off on Hoodie for Men",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fproducts%2Fbeige-hoodie",
-    "postedAt": "2026-12-10T10:52:35.404Z"
   }
 ]
