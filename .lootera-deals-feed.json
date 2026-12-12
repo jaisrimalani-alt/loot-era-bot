@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DPSL9CG3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Women's Faux Leather Quilted Sling Bag with Adjustable Strap",
+    "description": "",
+    "dealPrice": 346,
+    "mrp": 990,
+    "savings": 644,
+    "discountPct": 65,
+    "rating": null,
+    "reviewCount": "200",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/519BJCf-XiL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DPSL9CG3?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T06:37:18.034Z"
+  },
+  {
     "id": "amz:B0F9X8Z27X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71mqtxaxkvL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DZBYCFP6?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T05:07:02.049Z"
-  },
-  {
-    "id": "amz:B09GVHKCBD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "BEARDO Godfather & Whisky Smoke Perfume For Man,100ml X 2|Eau De Parfum|Premium Perfume | Strong Long Lasting Fragrance | Perfume for Men...",
-    "description": "",
-    "dealPrice": 676,
-    "mrp": 2400,
-    "savings": 1724,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "612",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71z4KWZpPjL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09GVHKCBD?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T04:52:29.531Z"
   }
 ]
