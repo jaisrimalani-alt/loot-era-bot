@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133814",
+    "type": "cuelinks",
+    "source": "Sugar Cosmetics",
+    "categoryName": "Brand Offer",
+    "title": "Flat 10% Off Your Favorite Foundation Stick!",
+    "description": "Flat 10% off on the Ace Of Face Foundation Stick. Only Rs. 1169 while stocks last! Achieve flawless skin with buildable coverage. Order yours and shine bright!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fproducts%2Face-of-face-foundation-stick",
+    "postedAt": "2026-12-12T11:22:29.782Z"
+  },
+  {
     "id": "amz:B0H1WY1D37",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51mMuJsTHKL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GTRTR6VK?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T06:52:08.869Z"
-  },
-  {
-    "id": "amz:B0CDGYCZF9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Zapcase Back Case Cover for OnePlus Nord CE 3 5G | Compatible for OnePlus Nord CE 3 5G Back Case Cover | Matte Case | Liquid Silicon Magi...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 899,
-    "savings": 600,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "39,509",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81Im3Q7AUAL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CDGYCZF9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T06:37:17.420Z"
   }
 ]
