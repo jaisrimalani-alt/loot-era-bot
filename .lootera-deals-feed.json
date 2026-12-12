@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DCZ3WDTB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Xiaomi Power Bank 4i 20000mAh 33W Super Fast Charging PD |Smart 12 Layer Protection|Type C Input & Output|Triple Output Ports|Supports An...",
+    "description": "",
+    "dealPrice": 2149,
+    "mrp": 3999,
+    "savings": 1850,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "17,174",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41vBAaU8clL._SL1024_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DCZ3WDTB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T06:52:34.107Z"
+  },
+  {
     "id": "amz:B0DPSL9CG3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61+SW9nDTEL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08TV2P1N8?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T05:37:15.578Z"
-  },
-  {
-    "id": "amz:B0DZBYCFP6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Women's Wink Framed | Ladies purse | Gift For Girl, Women",
-    "description": "",
-    "dealPrice": 899,
-    "mrp": 2699,
-    "savings": 1800,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "329",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71mqtxaxkvL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DZBYCFP6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T05:07:02.049Z"
   }
 ]
