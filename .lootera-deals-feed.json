@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FW4WKL5X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Portronics Vayu 9.0 Portable & Rechargeable Tyre Inflator with 2-in-1 Cordless & Corded Modes, 3×2000 mAh Battery, LED Display, Auto Shut...",
+    "description": "",
+    "dealPrice": 2089,
+    "mrp": 3999,
+    "savings": 1910,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "2,094",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61uZdQ73OvL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FW4WKL5X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T13:36:56.911Z"
+  },
+  {
     "id": "amz:B0DB5RV1YQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fperforacare.com%2Fcollections%2F6-in-899",
     "postedAt": "2026-12-10T10:22:00.093Z"
-  },
-  {
-    "id": "amz:B0FSRNBCMT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "SWAPKART (Pack of 5, 39 Inches) Door Guard Bottom Seal Strip Gap Filler for Doors,Soundproof, Noise Reduction, Energy Saving, Dust & Inse...",
-    "description": "",
-    "dealPrice": 176,
-    "mrp": 499,
-    "savings": 323,
-    "discountPct": 65,
-    "rating": null,
-    "reviewCount": "1,142",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71FQK6abekL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FSRNBCMT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T10:21:47.662Z"
   }
 ]
