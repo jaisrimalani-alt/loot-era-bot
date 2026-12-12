@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GTRM616F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "realme narzo 100 Lite 5G (Thunder Black,4GB+128GB) | 7000mAh Titan Battery | 4 Years, Zero Lag | 144 Hz Ultra Bright Display | 6 nm Octa-...",
+    "description": "",
+    "dealPrice": 17499,
+    "mrp": 27999,
+    "savings": 10500,
+    "discountPct": 38,
+    "rating": null,
+    "reviewCount": "545",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81VLfISX7NL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GTRM616F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T15:07:25.174Z"
+  },
+  {
     "id": "amz:B0HLZ779GB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fproducts%2Fbeige-hoodie",
     "postedAt": "2026-12-10T10:52:35.404Z"
-  },
-  {
-    "id": "cue:133684",
-    "type": "cuelinks",
-    "source": "My Designation",
-    "categoryName": "Brand Offer",
-    "title": "Avail Men's Vintage Hoodies at 27% Discount!",
-    "description": "Take advantage of a thrilling 27% off on our men's vintage hoodies. Grab this stylish piece for just Rs. 2199! Designed from 100% breathable cotton fleece. Don't miss out—buy now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fcollections%2Fmen-hoodies-and-jackets",
-    "postedAt": "2026-12-10T10:37:13.789Z"
   }
 ]
