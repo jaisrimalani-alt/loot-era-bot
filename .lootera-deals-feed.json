@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HTD654W1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Diamondbrite Anti-Fog Coating Kit for Car Windshields & Interior Glass | 15-Day Protection Guaranteed | Advanced Fog & Condensation Prote...",
+    "description": "",
+    "dealPrice": 549,
+    "mrp": 999,
+    "savings": 450,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "237",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61kUyJ98kyL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HTD654W1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T14:07:27.700Z"
+  },
+  {
     "id": "amz:B0FW4WKL5X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71tm+onvK+L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H3KZ4VQR?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T10:37:12.323Z"
-  },
-  {
-    "id": "cue:133676",
-    "type": "cuelinks",
-    "source": "Perfora",
-    "categoryName": "Brand Offer",
-    "title": "Exclusive Offer: Buy 6 Perfora Products for Rs. 899 + Get 10% Off Now!",
-    "description": "Seize the opportunity to upgrade your dental care routine with Perfora! Available to new users and existing customers alike. Choose any 6 products for an unbeatable price of Rs. 899! Receive an extra 10% off if you opt f",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fperforacare.com%2Fcollections%2F6-in-899",
-    "postedAt": "2026-12-10T10:22:00.093Z"
   }
 ]
