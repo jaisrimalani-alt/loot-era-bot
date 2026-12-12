@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HLZ779GB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Lifelong Smartchoice 4HP Motorized Treadmill for Home | Best for Daily Walking, Jogging & Running | 2-Level Manual Incline | 10 km/h Spee...",
+    "description": "",
+    "dealPrice": 10499,
+    "mrp": 36999,
+    "savings": 26500,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "1,785",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61f-pLkt-XL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HLZ779GB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T14:22:03.140Z"
+  },
+  {
     "id": "amz:B0HTD654W1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fcollections%2Fmen-hoodies-and-jackets",
     "postedAt": "2026-12-10T10:37:13.789Z"
-  },
-  {
-    "id": "amz:B0H3KZ4VQR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Pikkme Flip Cover for Motorola Moto G37 Power 5G Leather Finish | Inside TPU with Card Pockets | Wallet Stand and Shock Proof | Complete ...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "59,492",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71tm+onvK+L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H3KZ4VQR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T10:37:12.323Z"
   }
 ]
