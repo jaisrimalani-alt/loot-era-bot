@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BVNRXFHT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Yubico - Security Key C NFC - Basic Compatibility - Multi-Factor authentication (MFA) Security Key and passkey, Connect via USB-C or NFC,...",
+    "description": "",
+    "dealPrice": 4903,
+    "mrp": 9868,
+    "savings": 4965,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "3,070",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41DkFsG8yEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BVNRXFHT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T07:06:46.698Z"
+  },
+  {
     "id": "amz:B0DCZ3WDTB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51JGRDSkaPL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GCQCTBVQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T05:52:15.058Z"
-  },
-  {
-    "id": "amz:B08TV2P1N8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt Rockerz 255 Pro+, 60H Battery, Fast Charge, IPX7, Dual Pair,Low Latency,Magnetic Buds, App Support, in Ear Wireless Bluetooth Neckba...",
-    "description": "",
-    "dealPrice": 999,
-    "mrp": 3990,
-    "savings": 2991,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "208,524",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61+SW9nDTEL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08TV2P1N8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T05:37:15.578Z"
   }
 ]
