@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133815",
+    "type": "cuelinks",
+    "source": "Sugar Cosmetics",
+    "categoryName": "Brand Offer",
+    "title": "Sugar Cosmetics Drop A Tint Lip Oil at 35% Off Today!",
+    "description": "Save 35% on Drop A Tint Lip Oil. Only Rs. 389 for this beauty essential! Delight in a unique gel-to-oil finish. Pick your favorite from our lovely shade collection!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fproducts%2Fsugar-drop-a-tint-lip-oil",
+    "postedAt": "2026-12-12T11:37:43.450Z"
+  },
+  {
     "id": "cue:133814",
     "type": "cuelinks",
     "source": "Sugar Cosmetics",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51itd2cP0EL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GYP3RP99?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T07:37:47.911Z"
-  },
-  {
-    "id": "amz:B0GTRTR6VK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute Advansed Gold Vitamin E with Pure Coconut Hair Oil | 475ml| Soft & Smooth Hair | For All Hair Type| No Paraben & Silicones",
-    "description": "",
-    "dealPrice": 225,
-    "mrp": 400,
-    "savings": 175,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "2,012",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51mMuJsTHKL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GTRTR6VK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T06:52:08.869Z"
   }
 ]
