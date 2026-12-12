@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:133820",
+    "type": "cuelinks",
+    "source": "Libas",
+    "categoryName": "Brand Offer",
+    "title": "Affordable Women's Ethnic Wear Under Rs. 999",
+    "description": "Discover stunning range of Ethnic Wear for under Rs. 999. Choose from an array of suit sets, co-ords, and gorgeous dresses. Fashion at a price you’ll love! Don’t wait, shop now and redefine your look!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Funder-999%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
+    "postedAt": "2026-12-12T12:37:39.025Z"
+  },
+  {
     "id": "cue:133819",
     "type": "cuelinks",
     "source": "Libas",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61IgAVQe1yL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2H4R5YB?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T08:52:18.754Z"
-  },
-  {
-    "id": "amz:B0GPKJTG8T",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "0.1% Retinol Night Cream | Repairs Wrinkles & Fine Lines with Vitamin C",
-    "description": "",
-    "dealPrice": 140,
-    "mrp": 250,
-    "savings": 110,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "446",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61ushF41blL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GPKJTG8T?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T07:52:14.261Z"
   }
 ]
