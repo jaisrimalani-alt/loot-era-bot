@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7S6LT9P",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "OnePlus N6x | 4GB+128GB | Burgundy Red | 7000mAh Battery | Power for Days | 48-Months Smoothness | Smooth 120Hz Display | Largest 5300mm2...",
+    "description": "",
+    "dealPrice": 19997,
+    "mrp": 28999,
+    "savings": 9002,
+    "discountPct": 31,
+    "rating": null,
+    "reviewCount": "702",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61rbuaZn+AL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7S6LT9P?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T02:37:23.430Z"
+  },
+  {
     "id": "amz:B0GZW1CPVZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/7156HUlSOmL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0987SS1G2?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T04:07:19.491Z"
-  },
-  {
-    "id": "amz:B0GHXWGJFS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Cetaphil Oily Skin Cleanser Face Wash 59ml | Deep Cleansing for Oily, Acne Prone Skin | Gentle Foaming, Non-Irritating, pH Balanced | Der...",
-    "description": "",
-    "dealPrice": 161,
-    "mrp": 359,
-    "savings": 198,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "21,225",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61667lS0E9L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GHXWGJFS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T03:07:07.363Z"
   }
 ]
