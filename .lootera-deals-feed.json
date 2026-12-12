@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H8YVK6SZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Microfiber Feather Duster with Extendable Long Pole (100 Inches), Bendable Head for Cleaning High Ceiling Fans, Interior Roof, Cobwebs – ...",
+    "description": "",
+    "dealPrice": 179,
+    "mrp": 799,
+    "savings": 620,
+    "discountPct": 78,
+    "rating": null,
+    "reviewCount": "272",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-RN-+OjOL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H8YVK6SZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T13:07:01.587Z"
+  },
+  {
     "id": "amz:B0CXTG4BD8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fperforacare.com%2F",
     "postedAt": "2026-12-10T10:07:32.606Z"
-  },
-  {
-    "id": "cue:133667",
-    "type": "cuelinks",
-    "source": "Furlenco",
-    "categoryName": "Brand Offer",
-    "title": "Grab 20% Off Your Furniture Today | Max Discount Rs. 40,000",
-    "description": "Transform your space with a 20% discount on any furniture purchase! Apply the promo code for maximum savings of Rs. 40,000. Minimum spend of Rs. 2000 is required to enjoy this offer. This promotion is valid for one use p",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "STYLE20",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.furlenco.com%2Fbuy",
-    "postedAt": "2026-12-10T09:52:26.761Z"
   }
 ]
