@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GZW1CPVZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Campus Women's Spero Walking Shoes",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 1599,
+    "savings": 700,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "369",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71zVrUWIU+L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GZW1CPVZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T02:22:13.107Z"
+  },
+  {
     "id": "amz:B0GX9KQN5V",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61667lS0E9L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GHXWGJFS?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T03:07:07.363Z"
-  },
-  {
-    "id": "amz:B09NKS6ZG6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Men's Lace-up Formal Shoes",
-    "description": "",
-    "dealPrice": 729,
-    "mrp": 1749,
-    "savings": 1020,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "4,401",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/710+f7XX2FL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09NKS6ZG6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-10T02:52:28.024Z"
   }
 ]
