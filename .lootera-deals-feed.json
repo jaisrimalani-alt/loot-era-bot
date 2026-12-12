@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DB5RV1YQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Samsung Original 45W Type-C Travel Adaptor with Cable, Black",
+    "description": "",
+    "dealPrice": 864,
+    "mrp": 3799,
+    "savings": 2935,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "1,879",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71hUPwNiLfL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DB5RV1YQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-12T13:22:02.247Z"
+  },
+  {
     "id": "amz:B0H8YVK6SZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71FQK6abekL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FSRNBCMT?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T10:21:47.662Z"
-  },
-  {
-    "id": "cue:133674",
-    "type": "cuelinks",
-    "source": "Perfora",
-    "categoryName": "Brand Offer",
-    "title": "Get Up to 50% Off + Extra 10% on Prepaid Purchases!",
-    "description": "No minimum spend required for your savings. Receive 10% off on Perfora’s stylish oral care offerings. Max discount of Rs. 50 up for grabs! Valid exclusively on prepaid orders. Shop now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fperforacare.com%2F",
-    "postedAt": "2026-12-10T10:07:32.606Z"
   }
 ]
