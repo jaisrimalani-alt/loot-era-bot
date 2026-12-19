@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GY11K7X1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "LUMONY® Ice Face Bowl Silicone Face Ice Bowl For Ice With Built-In Ice Tray Collapsible Face Tub For Ice Bath, Facial Ice Plunge Bowl Ice...",
+    "description": "",
+    "dealPrice": 271,
+    "mrp": 599,
+    "savings": 328,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "2,265",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/7127koX2d2L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GY11K7X1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T23:07:08.764Z"
+  },
+  {
     "id": "amz:B0FBGTCN41",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81VLfISX7NL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GTRM616F?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T15:07:25.174Z"
-  },
-  {
-    "id": "amz:B0HLZ779GB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Lifelong Smartchoice 4HP Motorized Treadmill for Home | Best for Daily Walking, Jogging & Running | 2-Level Manual Incline | 10 km/h Spee...",
-    "description": "",
-    "dealPrice": 10499,
-    "mrp": 36999,
-    "savings": 26500,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "1,785",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61f-pLkt-XL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HLZ779GB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T14:22:03.140Z"
   }
 ]
