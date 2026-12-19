@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0CB5M4G8M",
-    "amz:B0CG17DT8T",
     "cue:133048",
     "cue:133047",
     "amz:B0GLPF5GBP",
@@ -599,16 +597,18 @@
     "amz:B0H7SCVXYP",
     "cue:134107",
     "amz:B08MC2RWRS",
-    "cue:133971"
+    "cue:133971",
+    "amz:B07B99HP8N",
+    "cue:134026"
   ],
-  "categoryIndex": 2,
+  "categoryIndex": 5,
   "recentCuelinksBrands": [
-    "Eternz",
     "Aldo",
     "Voyage Eyewear",
     "Timex",
     "Adventuras",
-    "My Designation"
+    "My Designation",
+    "Boat"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
