@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CSYYL3K6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Motul Petrol System Clean Plus E20(Pea) 50 ml for Bikes & Scooters – Fuel System & Injector Cleaner, Improves Mileage, Restores Engine Pe...",
+    "description": "",
+    "dealPrice": 125,
+    "mrp": 215,
+    "savings": 90,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "399",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51RSe6QgmOL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CSYYL3K6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T22:30:26.167Z"
+  },
+  {
     "id": "amz:B0FMRLJ9LF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uZdQ73OvL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FW4WKL5X?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T13:36:56.911Z"
-  },
-  {
-    "id": "amz:B0DB5RV1YQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Samsung Original 45W Type-C Travel Adaptor with Cable, Black",
-    "description": "",
-    "dealPrice": 864,
-    "mrp": 3799,
-    "savings": 2935,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "1,879",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71hUPwNiLfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DB5RV1YQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T13:22:02.247Z"
   }
 ]
