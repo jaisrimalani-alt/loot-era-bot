@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GZVYF7N5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Helium Air Smart Inverter Split AC | 0.8 Ton, 3 star| 2700 W Cooling Capacity | App Controlled | AI Energy Saving | Gas Leakage Detection...",
+    "description": "",
+    "dealPrice": 22990,
+    "mrp": 40100,
+    "savings": 17110,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "403",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51diNudbdOL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GZVYF7N5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T21:06:50.714Z"
+  },
+  {
     "id": "amz:B098NS6PVG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fproducts%2Fsugar-drop-a-tint-lip-oil",
     "postedAt": "2026-12-12T11:37:43.450Z"
-  },
-  {
-    "id": "cue:133814",
-    "type": "cuelinks",
-    "source": "Sugar Cosmetics",
-    "categoryName": "Brand Offer",
-    "title": "Flat 10% Off Your Favorite Foundation Stick!",
-    "description": "Flat 10% off on the Ace Of Face Foundation Stick. Only Rs. 1169 while stocks last! Achieve flawless skin with buildable coverage. Order yours and shine bright!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fproducts%2Face-of-face-foundation-stick",
-    "postedAt": "2026-12-12T11:22:29.782Z"
   }
 ]
