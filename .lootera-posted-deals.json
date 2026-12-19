@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0756HZPSP",
-    "amz:B0FR5DJGWW",
     "amz:B0D78Y3KRP",
     "amz:B09XJ33TYD",
     "cue:132989",
@@ -599,16 +597,18 @@
     "amz:B083973WX4",
     "cue:134138",
     "amz:B0GY916SGS",
-    "cue:134116"
+    "cue:134116",
+    "amz:B0GNRF626K",
+    "cue:134109"
   ],
-  "categoryIndex": 6,
+  "categoryIndex": 0,
   "recentCuelinksBrands": [
-    "Sugar Cosmetics",
     "Libas",
     "Libas",
     "Aldo",
     "Flower Aura",
-    "Timex"
+    "Timex",
+    "Adventuras"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
