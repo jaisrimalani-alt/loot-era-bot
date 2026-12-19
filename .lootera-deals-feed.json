@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134052",
+    "type": "cuelinks",
+    "source": "Neemans",
+    "categoryName": "Brand Offer",
+    "title": "Happy 8th Anniversary Neeman's: Get 50% OFF + Extra 30% OFF on All Shoes!",
+    "description": "Enjoy a fabulous 50% discount on shoes, sneakers, and slides. Plus, snag an extra 30% off with a code, saving you up to Rs. 500. These deals are limited-time, so act fast! Everyone's invited—take advantage of these offer",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "NEW30",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fneemans.com%2F",
+    "postedAt": "2026-12-19T13:07:11.452Z"
+  },
+  {
     "id": "cue:134109",
     "type": "cuelinks",
     "source": "Adventuras",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71V5W9mA1GL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HTC39WNF?tag=looteradea0b5-21",
     "postedAt": "2026-12-10T13:22:28.726Z"
-  },
-  {
-    "id": "cue:133691",
-    "type": "cuelinks",
-    "source": "Boat",
-    "categoryName": "Brand Offer",
-    "title": "Limited Time Offer: Snap Up 50% Off at Boat Right Now!",
-    "description": "Act quickly – this offer won’t last long! Discover fantastic Boat headphones, smart devices, and accessories. Apply the coupon for an instant 50% discount! Don’t miss out – shop today and save big!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "DROP50",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fcollections%2Fhalf-price-steals",
-    "postedAt": "2026-12-10T13:07:46.161Z"
   }
 ]
