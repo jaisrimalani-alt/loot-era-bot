@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H8TG6ZM2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Motorola g37 Power (Pantone Impenetrable, 4GB RAM, 64GB Storage) | MediaTek Dimensity 6400 Octa-Core Processor | 50MP AI Rear Camera | 8M...",
+    "description": "",
+    "dealPrice": 14900,
+    "mrp": 26499,
+    "savings": 11599,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "146",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61iP3Z2jTuL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H8TG6ZM2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T20:37:07.678Z"
+  },
+  {
     "id": "cue:133839",
     "type": "cuelinks",
     "source": "Muscleblaze",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61+l5bzv9hL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H1WY1D37?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T10:37:04.847Z"
-  },
-  {
-    "id": "amz:B0BVNRXFHT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Yubico - Security Key C NFC - Basic Compatibility - Multi-Factor authentication (MFA) Security Key and passkey, Connect via USB-C or NFC,...",
-    "description": "",
-    "dealPrice": 4903,
-    "mrp": 9868,
-    "savings": 4965,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "3,070",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41DkFsG8yEL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BVNRXFHT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T07:06:46.698Z"
   }
 ]
