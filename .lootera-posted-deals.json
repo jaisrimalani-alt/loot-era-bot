@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0GLPF5GBP",
-    "cue:133058",
     "amz:B092SXPTZM",
     "amz:B09YJ2YDGS",
     "amz:B0GV3VYZM6",
@@ -599,16 +597,18 @@
     "amz:B07B99HP8N",
     "cue:134026",
     "amz:B09SHVCTZF",
-    "cue:133982"
+    "cue:133982",
+    "amz:B0FR56TK6T",
+    "cue:133960"
   ],
-  "categoryIndex": 6,
+  "categoryIndex": 0,
   "recentCuelinksBrands": [
-    "Voyage Eyewear",
     "Timex",
     "Adventuras",
     "My Designation",
     "Boat",
-    "Eternz"
+    "Eternz",
+    "Acer"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
