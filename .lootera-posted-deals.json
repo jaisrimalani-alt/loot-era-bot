@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0FBGTCN41",
-    "amz:B0H8TG6ZM2",
     "amz:B00TGXJBNE",
     "amz:B0G4MZ85QG",
     "amz:B0FRG77LZ9",
@@ -599,16 +597,18 @@
     "amz:B08Q4SD253",
     "cue:133980",
     "amz:B0G1YLGDN2",
-    "cue:133911"
+    "cue:133911",
+    "amz:B0FN87F535",
+    "cue:133907"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 2,
   "recentCuelinksBrands": [
-    "Sugar Cosmetics",
     "Plum Goodness",
     "My Designation",
     "Boat",
     "Eternz",
-    "RealMe"
+    "RealMe",
+    "World of Asaya"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
