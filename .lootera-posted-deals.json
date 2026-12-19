@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0HG123859",
-    "cue:133090",
     "amz:B0CQRNWJM2",
     "amz:B0HHFYFL7G",
     "amz:B0HJDCLBRC",
@@ -599,15 +597,17 @@
     "amz:B0H7S62F6T",
     "cue:133909",
     "amz:B0G4MZ85QG",
-    "cue:133906"
+    "cue:133906",
+    "amz:B0GLZSD24R",
+    "cue:133905"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 4,
   "recentCuelinksBrands": [
-    "Plum Goodness",
     "Muscleblaze",
     "Boat",
     "Plum Goodness",
     "RealMe",
+    "World of Asaya",
     "World of Asaya"
   ],
   "postedSocialIds": [],
