@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H74SZKHV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Xiaomi Power Bank 5i 20000mAh 67W Turbo Charging PD 3.0 & PPS|in-Built Cable|12 Layer Protection|Digital Display|Triple Output Ports|Supp...",
+    "description": "",
+    "dealPrice": 3499,
+    "mrp": 5999,
+    "savings": 2500,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "17,452",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/513FWGu6CWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H74SZKHV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T22:07:28.219Z"
+  },
+  {
     "id": "amz:B0CVS3V7MH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-RN-+OjOL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8YVK6SZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T13:07:01.587Z"
-  },
-  {
-    "id": "amz:B0CXTG4BD8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch for Pair with Round Dial & Water Resistant Couple's Wrist Watches",
-    "description": "",
-    "dealPrice": 3462,
-    "mrp": 6295,
-    "savings": 2833,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "132",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81jLxK5X70L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CXTG4BD8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T12:52:06.266Z"
   }
 ]
