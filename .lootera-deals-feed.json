@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7LV3CM9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "RIXTEC Neem Wooden Comb Set for Women & Men | Wooden combs combo Hair Comb Set | Kachi neem comb for Women for Hair Growth | Dandruff rem...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 299,
+    "savings": 150,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "85",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71xijtshGKL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7LV3CM9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T21:21:53.030Z"
+  },
+  {
     "id": "amz:B0GZVYF7N5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2F%3Fclick_id%3D6b1d3b1132d3b2bacb7743d7%26utm_campaign%3Dtrackier_2%26utm_source%3D5_301233_20261212cljla2mu1z8a%26utm_term%3D6b1d3b1132d3b2bacb7743d7",
     "postedAt": "2026-12-12T12:22:15.745Z"
-  },
-  {
-    "id": "cue:133815",
-    "type": "cuelinks",
-    "source": "Sugar Cosmetics",
-    "categoryName": "Brand Offer",
-    "title": "Sugar Cosmetics Drop A Tint Lip Oil at 35% Off Today!",
-    "description": "Save 35% on Drop A Tint Lip Oil. Only Rs. 389 for this beauty essential! Delight in a unique gel-to-oil finish. Pick your favorite from our lovely shade collection!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fproducts%2Fsugar-drop-a-tint-lip-oil",
-    "postedAt": "2026-12-12T11:37:43.450Z"
   }
 ]
