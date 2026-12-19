@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B098NS6PVG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Ambrane Unbreakable 3A Fast Charging 1.5m Braided Type C Cable for Smartphones, Tablets & other Type C devices, 480Mbps Data Sync, Quick ...",
+    "description": "",
+    "dealPrice": 179,
+    "mrp": 349,
+    "savings": 170,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "39,901",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61W8xeZTwxL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B098NS6PVG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T20:51:53.629Z"
+  },
+  {
     "id": "amz:B0H8TG6ZM2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fproducts%2Face-of-face-foundation-stick",
     "postedAt": "2026-12-12T11:22:29.782Z"
-  },
-  {
-    "id": "amz:B0H1WY1D37",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "iQOO Z11 Lite 44W 5G (Solar Flame, 4GB RAM, 128GB Storage) | 6500mAh Battery with 44W Fast Charging* | Dimensity 6300 with 579k+ AnTuTu S...",
-    "description": "",
-    "dealPrice": 19999,
-    "mrp": 33999,
-    "savings": 14000,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "710",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61+l5bzv9hL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H1WY1D37?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T10:37:04.847Z"
   }
 ]
