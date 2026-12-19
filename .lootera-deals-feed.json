@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DGGTP5MY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Astor FS2 Pro Smartwatch Comes with 1.92” Amoled Display with 410 * 502 Pixel Resolution|SingleSync BT Calling|AI Voice Assistant|100+ Sp...",
+    "description": "",
+    "dealPrice": 3366,
+    "mrp": 5999,
+    "savings": 2633,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "42",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71GzGEYoHuL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DGGTP5MY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T23:52:22.822Z"
+  },
+  {
     "id": "amz:B0CQRNWJM2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61hC5c6TcWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GVJZ56K5?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T12:07:04.767Z"
-  },
-  {
-    "id": "amz:B0HNHFLSM9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "100W Fast Charger Adapter with Type C Cable | Warp/Dash Fast Charging Compatible for OnePlus 13/13R/12/12R/11/11R/10/10 Pro/9/8T/8/7/Nord...",
-    "description": "",
-    "dealPrice": 579,
-    "mrp": 999,
-    "savings": 420,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "22,241",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61tyyc8hesL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HNHFLSM9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T15:52:30.842Z"
   }
 ]
