@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CQRNWJM2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ZEBRONICS Blanc Slim Wireless Mouse with Rechargeable Battery, BT + 2.4GHz, 4 Buttons, 800/1200/1600 DPI, Silent Operation, Multicolor LE...",
+    "description": "",
+    "dealPrice": 429,
+    "mrp": 799,
+    "savings": 370,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "10,702",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51vMo-pHZ5L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CQRNWJM2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T23:36:53.658Z"
+  },
+  {
     "id": "amz:B0GXNND5DS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61tyyc8hesL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HNHFLSM9?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T15:52:30.842Z"
-  },
-  {
-    "id": "amz:B0GKH75HT4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Regent Collection Analog Quartz Watch for Men with Round Dial and Stainless Steel Strap, Metal Case, Date Display, Luminous Hands & Hour ...",
-    "description": "",
-    "dealPrice": 1399,
-    "mrp": 2950,
-    "savings": 1551,
-    "discountPct": 53,
-    "rating": null,
-    "reviewCount": "688",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71buBUsXJLL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GKH75HT4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T15:37:21.740Z"
   }
 ]
