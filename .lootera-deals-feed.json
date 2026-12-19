@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FBGTCN41",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Shoe Cleaner Shoe Wipes, Fast & Easy Cleanup, Resealable Travel Friendly Shoe Cleaning Wipes, Multi-Use Sneaker Wipes for All Shoes, Bags...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 599,
+    "savings": 400,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "439",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61dzrRDylnL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FBGTCN41?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T22:51:50.892Z"
+  },
+  {
     "id": "amz:B0FBMDW32C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61f-pLkt-XL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HLZ779GB?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T14:22:03.140Z"
-  },
-  {
-    "id": "amz:B0HTD654W1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Diamondbrite Anti-Fog Coating Kit for Car Windshields & Interior Glass | 15-Day Protection Guaranteed | Advanced Fog & Condensation Prote...",
-    "description": "",
-    "dealPrice": 549,
-    "mrp": 999,
-    "savings": 450,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "237",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61kUyJ98kyL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HTD654W1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T14:07:27.700Z"
   }
 ]
