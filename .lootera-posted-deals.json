@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0H25YRKN5",
-    "cue:133124",
     "amz:B0CVS3V7MH",
     "cue:133091",
     "amz:B0BC8MH6YY",
@@ -599,16 +597,18 @@
     "amz:B0BQWF3TJK",
     "cue:133840",
     "amz:B0CJJ6VP34",
-    "cue:133951"
+    "cue:133951",
+    "amz:B000LQUA6M",
+    "cue:133940"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 4,
   "recentCuelinksBrands": [
-    "RealMe",
     "World of Asaya",
     "Sugar Cosmetics",
     "Plum Goodness",
     "Muscleblaze",
-    "Boat"
+    "Boat",
+    "Plum Goodness"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
