@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B09XJ33TYD",
-    "cue:132989",
     "cue:132997",
     "amz:B0DDYZMLFQ",
     "cue:133002",
@@ -599,16 +597,18 @@
     "cue:134116",
     "amz:B0GNRF626K",
     "cue:134109",
-    "cue:134052"
+    "cue:134052",
+    "amz:B0CSMKSKQZ",
+    "cue:134027"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 2,
   "recentCuelinksBrands": [
-    "Libas",
     "Aldo",
     "Flower Aura",
     "Timex",
     "Adventuras",
-    "Neemans"
+    "Neemans",
+    "Boat"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
