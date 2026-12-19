@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FMRLJ9LF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Type C to C 65W Fast Charging Cable with 480 Mbps Data Transfer, Tangle-Free Cable in Premium Nylon Braided Design (Martian Red)",
+    "description": "",
+    "dealPrice": 179,
+    "mrp": 799,
+    "savings": 620,
+    "discountPct": 78,
+    "rating": null,
+    "reviewCount": "2,203",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61wXjeWobPL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FMRLJ9LF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T22:21:49.227Z"
+  },
+  {
     "id": "amz:B0H74SZKHV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71hUPwNiLfL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DB5RV1YQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T13:22:02.247Z"
-  },
-  {
-    "id": "amz:B0H8YVK6SZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Microfiber Feather Duster with Extendable Long Pole (100 Inches), Bendable Head for Cleaning High Ceiling Fans, Interior Roof, Cobwebs – ...",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 799,
-    "savings": 620,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "272",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-RN-+OjOL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H8YVK6SZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T13:07:01.587Z"
   }
 ]
