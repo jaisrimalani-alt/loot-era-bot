@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GL8DLCMZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Paris Lea Collection Watch for Women with Square Dial, Crystal and Rose Gold Markers, Date Display and Silicone Strap",
+    "description": "",
+    "dealPrice": 1999,
+    "mrp": 3990,
+    "savings": 1991,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "122",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61dKmFnFqML._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GL8DLCMZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T21:36:52.343Z"
+  },
+  {
     "id": "amz:B0H7LV3CM9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Funder-999%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
     "postedAt": "2026-12-12T12:37:39.025Z"
-  },
-  {
-    "id": "cue:133819",
-    "type": "cuelinks",
-    "source": "Libas",
-    "categoryName": "Brand Offer",
-    "title": "Libas End of Season Sale | Up to 70% Off + Extra Rs. 200",
-    "description": "Enjoy spectacular discounts of up to 70% off. Receive an extra Rs. 200 off when you spend over Rs. 2899. Dive into vibrant selection of ethnic clothing and jewelry. Shop now to make the most of this offer!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "SALE200",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2F%3Fclick_id%3D6b1d3b1132d3b2bacb7743d7%26utm_campaign%3Dtrackier_2%26utm_source%3D5_301233_20261212cljla2mu1z8a%26utm_term%3D6b1d3b1132d3b2bacb7743d7",
-    "postedAt": "2026-12-12T12:22:15.745Z"
   }
 ]
