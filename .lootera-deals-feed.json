@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CVS3V7MH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Memory Foam Shoe Insoles for Men & Women | Shock Absorbing Orthotic Insoles with Arch Support | Anti-Slip Soft Cushioned Trim-to-Fit Spor...",
+    "description": "",
+    "dealPrice": 249,
+    "mrp": 999,
+    "savings": 750,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "2,051",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71i4OGI35AL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CVS3V7MH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T21:52:03.197Z"
+  },
+  {
     "id": "amz:B0GL8DLCMZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81jLxK5X70L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CXTG4BD8?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T12:52:06.266Z"
-  },
-  {
-    "id": "cue:133820",
-    "type": "cuelinks",
-    "source": "Libas",
-    "categoryName": "Brand Offer",
-    "title": "Affordable Women's Ethnic Wear Under Rs. 999",
-    "description": "Discover stunning range of Ethnic Wear for under Rs. 999. Choose from an array of suit sets, co-ords, and gorgeous dresses. Fashion at a price you’ll love! Don’t wait, shop now and redefine your look!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Funder-999%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
-    "postedAt": "2026-12-12T12:37:39.025Z"
   }
 ]
