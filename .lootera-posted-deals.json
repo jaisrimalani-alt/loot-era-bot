@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B098NS6PVG",
-    "amz:B0CCDG2LY6",
     "amz:B0H2HVVNXN",
     "amz:B07VLKB66C",
     "amz:B08RWR63JD",
@@ -599,16 +597,18 @@
     "amz:B0DZTNVL2M",
     "cue:133943",
     "amz:B09ND9N1FT",
-    "cue:133968"
+    "cue:133968",
+    "amz:B0BP2QZ9M3",
+    "cue:134025"
   ],
-  "categoryIndex": 6,
+  "categoryIndex": 7,
   "recentCuelinksBrands": [
-    "Eternz",
     "Acer",
     "Voyage Eyewear",
     "Sugar Cosmetics",
     "Plum Goodness",
-    "My Designation"
+    "My Designation",
+    "Boat"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
