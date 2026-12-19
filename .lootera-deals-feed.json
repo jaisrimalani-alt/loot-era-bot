@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GXNND5DS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Visio World VW 101 cm (40 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW40AQ3",
+    "description": "",
+    "dealPrice": 12499,
+    "mrp": 24999,
+    "savings": 12500,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "18,133",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81KvQUwuSkL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GXNND5DS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-19T23:21:47.374Z"
+  },
+  {
     "id": "amz:B0GY11K7X1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71buBUsXJLL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GKH75HT4?tag=looteradea0b5-21",
     "postedAt": "2026-12-12T15:37:21.740Z"
-  },
-  {
-    "id": "amz:B0GTRM616F",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "realme narzo 100 Lite 5G (Thunder Black,4GB+128GB) | 7000mAh Titan Battery | 4 Years, Zero Lag | 144 Hz Ultra Bright Display | 6 nm Octa-...",
-    "description": "",
-    "dealPrice": 17499,
-    "mrp": 27999,
-    "savings": 10500,
-    "discountPct": 38,
-    "rating": null,
-    "reviewCount": "545",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81VLfISX7NL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GTRM616F?tag=looteradea0b5-21",
-    "postedAt": "2026-12-12T15:07:25.174Z"
   }
 ]
