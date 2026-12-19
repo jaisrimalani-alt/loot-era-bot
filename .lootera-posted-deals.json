@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "cue:133020",
-    "cue:133019",
     "cue:133033",
     "cue:133035",
     "cue:133037",
@@ -599,16 +597,18 @@
     "amz:B093BN3T7S",
     "cue:134145",
     "amz:B0BQN2VNND",
-    "cue:133977"
+    "cue:133977",
+    "amz:B0DTDFSVM9",
+    "cue:134058"
   ],
-  "categoryIndex": 6,
+  "categoryIndex": 0,
   "recentCuelinksBrands": [
-    "Adventuras",
     "Neemans",
     "Boat",
     "Eternz",
     "Aldo",
-    "Voyage Eyewear"
+    "Voyage Eyewear",
+    "Timex"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
