@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GX52LD7V",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Visio World VW 109 cm (43 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW43AQ3",
+    "description": "",
+    "dealPrice": 15499,
+    "mrp": 29999,
+    "savings": 14500,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "18,134",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/817R+GUhSXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GX52LD7V?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T01:52:39.232Z"
+  },
+  {
     "id": "amz:B07Y8RFJCF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.floweraura.com%2Fchristmas%3Fref%3Dhome_banner_pos1_desk",
     "postedAt": "2026-12-19T12:22:03.390Z"
-  },
-  {
-    "id": "amz:B083973WX4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Orient Electric Areva Portable Room Heater | 2000W | Two Heating Modes | Advanced Overheat Protection | Horizontal & Vertical Mount | 1-y...",
-    "description": "",
-    "dealPrice": 1539,
-    "mrp": 3990,
-    "savings": 2451,
-    "discountPct": 61,
-    "rating": null,
-    "reviewCount": "11,349",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71QfC+NELFL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B083973WX4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T12:22:01.173Z"
   }
 ]
