@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BNHD7MM3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Matrix Black, Blue, White Dial, Day & Date Functioning, Stainless Steel Strap Analog Watch for Men & Women",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 2499,
+    "savings": 2200,
+    "discountPct": 88,
+    "rating": null,
+    "reviewCount": "4,576",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/816eXKgDfIL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BNHD7MM3?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T21:06:58.989Z"
+  },
+  {
     "id": "amz:B0DG3253XC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51RSe6QgmOL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CSYYL3K6?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T22:30:26.167Z"
-  },
-  {
-    "id": "amz:B0FMRLJ9LF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Type C to C 65W Fast Charging Cable with 480 Mbps Data Transfer, Tangle-Free Cable in Premium Nylon Braided Design (Martian Red)",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 799,
-    "savings": 620,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "2,203",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61wXjeWobPL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FMRLJ9LF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T22:21:49.227Z"
   }
 ]
