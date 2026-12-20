@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CVTJ9SZR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Daisy Collection | Stone Studded Dial with Designer Stone Studded Bracelet Chain Analog Watch for Women & Girls",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 1999,
+    "savings": 1700,
+    "discountPct": 85,
+    "rating": null,
+    "reviewCount": "665",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71-AwogLPqL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CVTJ9SZR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T07:07:19.270Z"
+  },
+  {
     "id": "amz:B0HRNQXLMK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fcollections%2Fdiwali-festival-essentials",
     "postedAt": "2026-12-19T14:52:03.445Z"
-  },
-  {
-    "id": "amz:B08MC2RWRS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "ZEBRONICS ZEB-LPC88A Laser Toner Printer Cartridge for HP Laser Jet P1007/P1008/P1106/P1108, Pro M1136/M1213nf/M1216, Pro M202dw / MFP M1...",
-    "description": "",
-    "dealPrice": 419,
-    "mrp": 1199,
-    "savings": 780,
-    "discountPct": 65,
-    "rating": null,
-    "reviewCount": "3,731",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71HMSUEKQ8L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08MC2RWRS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T14:51:54.089Z"
   }
 ]
