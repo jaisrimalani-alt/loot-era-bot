@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FXG5SCZC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "BOB CAT Yellow Sticky Trap for Whiteflies & Aphids | Insect Catcher Pads for Home, Kitchen, Office & Agriculture | Pesticide Free, Non-To...",
+    "description": "",
+    "dealPrice": 282,
+    "mrp": 499,
+    "savings": 217,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "1,187",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61uS1ig0TmL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FXG5SCZC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T20:51:54.655Z"
+  },
+  {
     "id": "amz:B0G2GMN6Y6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/513FWGu6CWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H74SZKHV?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T22:07:28.219Z"
-  },
-  {
-    "id": "amz:B0CVS3V7MH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Memory Foam Shoe Insoles for Men & Women | Shock Absorbing Orthotic Insoles with Arch Support | Anti-Slip Soft Cushioned Trim-to-Fit Spor...",
-    "description": "",
-    "dealPrice": 249,
-    "mrp": 999,
-    "savings": 750,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "2,051",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71i4OGI35AL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CVS3V7MH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T21:52:03.197Z"
   }
 ]
