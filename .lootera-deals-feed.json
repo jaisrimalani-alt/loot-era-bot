@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FB8VST2G",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Robustt Heavy Duty Rubber Hand gloves - 1 Pair (Free Size, Multicolor) for Dishwashing, gardening, kitchen cleaning",
+    "description": "",
+    "dealPrice": 118,
+    "mrp": 249,
+    "savings": 131,
+    "discountPct": 53,
+    "rating": null,
+    "reviewCount": "3,667",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71kw7Pk0pAL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FB8VST2G?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T22:36:57.043Z"
+  },
+  {
     "id": "amz:B0FL7Q3H3W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71GzGEYoHuL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DGGTP5MY?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T23:52:22.822Z"
-  },
-  {
-    "id": "amz:B0CQRNWJM2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "ZEBRONICS Blanc Slim Wireless Mouse with Rechargeable Battery, BT + 2.4GHz, 4 Buttons, 800/1200/1600 DPI, Silent Operation, Multicolor LE...",
-    "description": "",
-    "dealPrice": 429,
-    "mrp": 799,
-    "savings": 370,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "10,702",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51vMo-pHZ5L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CQRNWJM2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T23:36:53.658Z"
   }
 ]
