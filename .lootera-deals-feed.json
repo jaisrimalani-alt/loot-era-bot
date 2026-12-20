@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HK2GHWF7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Revoltt S1 with 1.83” Ultra UV Sqaure Display with Singlesync BT Calling, Heart Rate, SpO2 & Sleep Tracking,IP68,Nitro Fast Charging,Upto...",
+    "description": "",
+    "dealPrice": 1321,
+    "mrp": 2299,
+    "savings": 978,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "161",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61KtEoqw3TL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HK2GHWF7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T02:51:50.866Z"
+  },
+  {
     "id": "amz:B0DTTPCZHM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.adventuras.in%2Fproducts%2Fwhirlibird-iv-interchange-jacket-we1155-858%3Fvariant%3D51189909782802",
     "postedAt": "2026-12-19T12:52:15.561Z"
-  },
-  {
-    "id": "amz:B0GNRF626K",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Havells 8 in 1 Men's Trimmer |2-in-1 Special Blade|Beard,Nose & Ear Grooming Kit|4 Beard & 2 Hair Combs| Nose Trimmer Attachment| Type C ...",
-    "description": "",
-    "dealPrice": 1049,
-    "mrp": 1999,
-    "savings": 950,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "3,736",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81pnsfWB2mL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GNRF626K?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T12:52:12.614Z"
   }
 ]
