@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H8P895HL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ASUS Vivobook 15 (2026),Intel Core 5 120U,(i5-14th Gen),Fingerprint Sensor,8GB RAM,512GB SSD,FHD,15.6\"(39.6 cm),Win 11,M365 Basic(1Y),Off...",
+    "description": "",
+    "dealPrice": 59990,
+    "mrp": 159990,
+    "savings": 100000,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "28",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71RJYzbKRrL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H8P895HL?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T17:51:17.980Z"
+  },
+  {
     "id": "amz:B0HTJ51DK4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2Fproducts%2Ffluid-sunscreen-spf-50",
     "postedAt": "2026-12-19T19:37:16.485Z"
-  },
-  {
-    "id": "amz:B0G4MZ85QG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Kratos Selfie Stick with Tripod Stand,Extendable Selfie Stick for Mobile Phone with Bluetooth Remote,3-in-1 Multifunctional Design for Re...",
-    "description": "",
-    "dealPrice": 219,
-    "mrp": 1999,
-    "savings": 1780,
-    "discountPct": 89,
-    "rating": null,
-    "reviewCount": "4,355",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61YUCBUcpPL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G4MZ85QG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T19:37:06.697Z"
   }
 ]
