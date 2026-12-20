@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CW2ZGN38",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Quarter Socks Pack of 3",
+    "description": "",
+    "dealPrice": 359,
+    "mrp": 599,
+    "savings": 240,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "1,483",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ANtqWpoXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CW2ZGN38?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T20:07:09.265Z"
+  },
+  {
     "id": "amz:B0H6RYY9GJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71xijtshGKL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7LV3CM9?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T21:21:53.030Z"
-  },
-  {
-    "id": "amz:B0GZVYF7N5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Helium Air Smart Inverter Split AC | 0.8 Ton, 3 star| 2700 W Cooling Capacity | App Controlled | AI Energy Saving | Gas Leakage Detection...",
-    "description": "",
-    "dealPrice": 22990,
-    "mrp": 40100,
-    "savings": 17110,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "403",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51diNudbdOL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GZVYF7N5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T21:06:50.714Z"
   }
 ]
