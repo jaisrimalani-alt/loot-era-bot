@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GN36R8HW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics HDMI 2.0 Cable with ARC, 4K@60Hz UHD, 1.5 Meter Cable, 18 Gbps High Speed Data Transmission, Supports 3D, CEC, 32 Audio Channel...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 699,
+    "savings": 550,
+    "discountPct": 79,
+    "rating": null,
+    "reviewCount": "1,410",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61tfrifc32L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GN36R8HW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T13:36:49.354Z"
+  },
+  {
     "id": "amz:B0D9S9TV5Q",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61tpLEbIgsL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G1YLGDN2?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T17:36:48.968Z"
-  },
-  {
-    "id": "cue:133980",
-    "type": "cuelinks",
-    "source": "Eternz",
-    "categoryName": "Brand Offer",
-    "title": "Flat 22% Off + Extra Rs. 500 Off on the Stunning Fantasy Bra Earrings",
-    "description": "Get 22% discount on the gorgeous Fantasy Bra Earrings. Available now for just Rs. 7772! Unlock an extra Rs. 500 off with our coupon. Shop this deal right away!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "FANTASY",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eternz.com%2Fproducts%2Ffrostfire-royale-cascade-earring",
-    "postedAt": "2026-12-19T17:22:12.115Z"
   }
 ]
