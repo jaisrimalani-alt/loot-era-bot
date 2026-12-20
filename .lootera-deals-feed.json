@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DG3253XC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Cetaphil Baby Mild Cleansing Bar for Newborns & Babies 4 x 100 gm | With Shea Butter, Avocado Oil & Olive Oil | Gentle, Hypoallergenic, P...",
+    "description": "",
+    "dealPrice": 484,
+    "mrp": 850,
+    "savings": 366,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "4,078",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Lyk57F3QL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DG3253XC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T20:54:44.283Z"
+  },
+  {
     "id": "amz:B0FXG5SCZC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61wXjeWobPL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FMRLJ9LF?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T22:21:49.227Z"
-  },
-  {
-    "id": "amz:B0H74SZKHV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Xiaomi Power Bank 5i 20000mAh 67W Turbo Charging PD 3.0 & PPS|in-Built Cable|12 Layer Protection|Digital Display|Triple Output Ports|Supp...",
-    "description": "",
-    "dealPrice": 3499,
-    "mrp": 5999,
-    "savings": 2500,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "17,452",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/513FWGu6CWL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H74SZKHV?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T22:07:28.219Z"
   }
 ]
