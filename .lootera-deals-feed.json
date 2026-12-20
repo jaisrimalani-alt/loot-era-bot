@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJ85P481",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Acer Aspire 3 (2026),AMD Ryzen 3 3200U, 8GB DDR4 RAM/256 SSD, 39.62 cm /15.6\" FHD IPS Display, Win 11Home, Silver, 1.7 Kg, A325-39, Thin ...",
+    "description": "",
+    "dealPrice": 36990,
+    "mrp": 79999,
+    "savings": 43009,
+    "discountPct": 54,
+    "rating": null,
+    "reviewCount": "3",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71EQK0z99+L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJ85P481?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T16:36:52.085Z"
+  },
+  {
     "id": "amz:B0HTJFGPWJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51wqZYWGr+L._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B000LQUA6M?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T19:21:57.388Z"
-  },
-  {
-    "id": "cue:133951",
-    "type": "cuelinks",
-    "source": "Boat",
-    "categoryName": "Brand Offer",
-    "title": "Boat’s Holiday Blowout: Snap Up to 80% Off + Extra 5% Discount Code!",
-    "description": "Score up to 80% off on Boat’s trendy earbuds, headphones, and gear! This exclusive coupon code is available for all customers. Unlock an additional 5% off with the promo code provided. No minimum required—hurry and grab",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "XMAS26",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2F",
-    "postedAt": "2026-12-19T18:52:02.879Z"
   }
 ]
