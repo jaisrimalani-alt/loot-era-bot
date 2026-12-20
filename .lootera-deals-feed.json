@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HG123859",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "HAMMER Airflow Go Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voice Assistant...",
+    "description": "",
+    "dealPrice": 649,
+    "mrp": 2499,
+    "savings": 1850,
+    "discountPct": 74,
+    "rating": null,
+    "reviewCount": "3,650",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51wrQ-wXCtL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HG123859?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T20:22:28.041Z"
+  },
+  {
     "id": "amz:B0CW2ZGN38",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61dKmFnFqML._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GL8DLCMZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T21:36:52.343Z"
-  },
-  {
-    "id": "amz:B0H7LV3CM9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "RIXTEC Neem Wooden Comb Set for Women & Men | Wooden combs combo Hair Comb Set | Kachi neem comb for Women for Hair Growth | Dandruff rem...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 299,
-    "savings": 150,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "85",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71xijtshGKL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H7LV3CM9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T21:21:53.030Z"
   }
 ]
