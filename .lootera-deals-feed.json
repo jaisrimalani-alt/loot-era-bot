@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B097JJ2CK6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Safari Omega spacious/large laptop backpack with Raincover, college bag, travel bag for men and women, Black, 30 Litre",
+    "description": "",
+    "dealPrice": 761,
+    "mrp": 3396,
+    "savings": 2635,
+    "discountPct": 78,
+    "rating": null,
+    "reviewCount": "19,116",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71maWXZscfL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B097JJ2CK6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T18:36:54.290Z"
+  },
+  {
     "id": "amz:B0H3BXLJ3T",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2Fcollections%2Foffers",
     "postedAt": "2026-12-19T20:07:20.417Z"
-  },
-  {
-    "id": "amz:B0BSXLHM9S",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Flap Sling Bag | Crossbody Bags for Women | Women's Handbags | Stylish | Vegan Leather Evening Bag | Travel & Office Use | Purse and Wall...",
-    "description": "",
-    "dealPrice": 722,
-    "mrp": 3298,
-    "savings": 2576,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "307",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Su4CxFbSL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BSXLHM9S?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T20:07:08.125Z"
   }
 ]
