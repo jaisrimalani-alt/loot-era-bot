@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07MDGSP8F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Day Date Functioning Stainless Steel Chain Watch for Men",
+    "description": "",
+    "dealPrice": 278,
+    "mrp": 1799,
+    "savings": 1521,
+    "discountPct": 85,
+    "rating": null,
+    "reviewCount": "17,714",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81nj6IlZpVL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07MDGSP8F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T10:21:49.976Z"
+  },
+  {
     "id": "amz:B00CBRJ34E",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2F%3Futm_source%3Daffiliate%26utm_campaign%3DADG%26utm_medium%3D20261216clvajhsbzbl4",
     "postedAt": "2026-12-19T16:07:17.727Z"
-  },
-  {
-    "id": "amz:B0HJQPP149",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "VSK Professionals Hydra+ Ceramide Barrier Repair Moisturizer for Dry Skin | Face Cream with PDRN, 5 Ceramides & Hyaluronic Acid for Deep ...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 399,
-    "savings": 200,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "6",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71IooQqoU-L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HJQPP149?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T16:07:08.498Z"
   }
 ]
