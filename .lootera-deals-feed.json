@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJDCLBRC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Winter Slippers for Man & Woman Unisex Warm Plush Slides Anti Skid Soft Flip Flop Fluffy Sliders for Men & Women for Home, Bedroom & Indo...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 799,
+    "savings": 400,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "82",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/714qVKV2M4L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJDCLBRC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T17:06:51.473Z"
+  },
+  {
     "id": "amz:B0DR5T2DVP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81VEwWb9pbL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7S62F6T?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T19:26:33.394Z"
-  },
-  {
-    "id": "cue:133940",
-    "type": "cuelinks",
-    "source": "Plum Goodness",
-    "categoryName": "Brand Offer",
-    "title": "Unleash Your Beauty with 20% Off on Plum Products!",
-    "description": "Explore a wide range of Plum skin and hair care essentials. Enjoy a fantastic 20% discount on your purchase! Spend over Rs. 1999 and earn a stylish tote bag for free. Don’t wait—shop now and glow!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "Deal-Activated",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2Fcollections%2Fflat-30-off-1",
-    "postedAt": "2026-12-19T19:22:10.972Z"
   }
 ]
