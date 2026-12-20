@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G5PH7QLV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "NIVEA Derma Control Eventone, 0% Alcohol, Pure Hyaluron & VitC Underarm Deo SprayWomen 150ml | Fresh, Pure Underarm Care for Women, Event...",
+    "description": "",
+    "dealPrice": 128,
+    "mrp": 299,
+    "savings": 171,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "74",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61KJb+gPb4L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G5PH7QLV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T18:52:04.354Z"
+  },
+  {
     "id": "amz:B097JJ2CK6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61pt5hmBFaL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09YJ2YDGS?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T20:21:50.300Z"
-  },
-  {
-    "id": "cue:133904",
-    "type": "cuelinks",
-    "source": "World of Asaya",
-    "categoryName": "Brand Offer",
-    "title": "Buy 3 for Rs. 1299 + Enjoy Gifts Worth Rs. 747",
-    "description": "Pick any 3 Asaya products for just Rs. 1299! Take home additional gifts worth Rs. 747. Select from luxurious skincare and body care. Order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2Fcollections%2Foffers",
-    "postedAt": "2026-12-19T20:07:20.417Z"
   }
 ]
