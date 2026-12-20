@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CZXYPS3R",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Wayona Type C to Type C 10Ft/3M Long 65W Fast Charging Braided USB C to C Cable Compatible with iPhone 16 15 Pro Series,Samsung Galaxy S2...",
+    "description": "",
+    "dealPrice": 469,
+    "mrp": 1099,
+    "savings": 630,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "11,889",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71c5nszR1XL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CZXYPS3R?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T05:21:54.573Z"
+  },
+  {
     "id": "amz:B0GTRHJYYF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/7174W+Y5GJL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DTDFSVM9?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T14:22:06.854Z"
-  },
-  {
-    "id": "cue:133977",
-    "type": "cuelinks",
-    "source": "Voyage Eyewear",
-    "categoryName": "Brand Offer",
-    "title": "Flat 63% Off The OG Round Black Silver Sunglasses",
-    "description": "Get 63% OFF on The OG Round Black Silver Sunglasses! Only Rs. 1099 for trend-setters like you! Protect your eyes with premium UV defense. Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.voyageeyewear.com%2Fproducts%2Fround-black-silver-sunglasses-2036mg2977",
-    "postedAt": "2026-12-19T14:07:16.429Z"
   }
 ]
