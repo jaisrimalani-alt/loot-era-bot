@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08M4QF7V9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Deep Moisture Body Lotion |For Dry Skin | Cushion Soft Skin| With Ceramides Hyaluron Moisture Fillers 400ml",
+    "description": "",
+    "dealPrice": 278,
+    "mrp": 580,
+    "savings": 302,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "75,240",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51ik8kWsenL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08M4QF7V9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T23:07:26.037Z"
+  },
+  {
     "id": "amz:B0F63BY6LT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71MdbvGD1vL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07Y8RFJCF?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T00:22:05.167Z"
-  },
-  {
-    "id": "amz:B0H33P37J7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Arch Support Gel Insoles for Men & Women – Shoe Insoles for High Arches, Plantar Fasciitis, Arch Pain & Foot Pain Relief, Massaging Gel, ...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 1299,
-    "savings": 900,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "58",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61ZkN4AyWoL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H33P37J7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T00:06:50.641Z"
   }
 ]
