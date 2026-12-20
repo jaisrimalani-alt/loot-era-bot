@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DTTPCZHM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "DOVE MEN+CARE EXTRA FRESH ANTI-PERSPIRANT ROLL ON 50 ML | Provides 48-hour Protection from Odour |",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 249,
+    "savings": 100,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "337",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41w0bll93vL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DTTPCZHM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T02:37:09.108Z"
+  },
+  {
     "id": "amz:B0FR58SSFP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81pnsfWB2mL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GNRF626K?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T12:52:12.614Z"
-  },
-  {
-    "id": "cue:134116",
-    "type": "cuelinks",
-    "source": "Timex",
-    "categoryName": "Brand Offer",
-    "title": "Celebrate the Season with Gifts From Rs. 2000!",
-    "description": "Share joy with meaningful gifts for everyone on your list. Select amazing items starting at only Rs. 2,000. Act fast! Limited-time offers are here for you! Accessible to all shoppers looking for great gifts.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshop.timexindia.com%2Fcollections%2Fholiday-gift-guide",
-    "postedAt": "2026-12-19T12:37:03.687Z"
   }
 ]
