@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GZW34XS2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Campus Women's Spero Walking Shoes",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 1599,
+    "savings": 700,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "419",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DMHGkr0dL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GZW34XS2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T21:22:00.532Z"
+  },
+  {
     "id": "amz:B0BNHD7MM3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81uO-rAPMpL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FBMDW32C?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T22:37:10.375Z"
-  },
-  {
-    "id": "amz:B0CSYYL3K6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Motul Petrol System Clean Plus E20(Pea) 50 ml for Bikes & Scooters – Fuel System & Injector Cleaner, Improves Mileage, Restores Engine Pe...",
-    "description": "",
-    "dealPrice": 125,
-    "mrp": 215,
-    "savings": 90,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "399",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51RSe6QgmOL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CSYYL3K6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T22:30:26.167Z"
   }
 ]
