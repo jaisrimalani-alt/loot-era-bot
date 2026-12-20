@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0B9LDCX89",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "STRIFF Desk Pad Protector, Mouse Pad, Office Desk Mat, Non-Slip PU Leather Desk Blotter (Mpad Mouse Mat)",
+    "description": "",
+    "dealPrice": 99,
+    "mrp": 1299,
+    "savings": 1200,
+    "discountPct": 92,
+    "rating": null,
+    "reviewCount": "18,017",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61zroMjd9FL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0B9LDCX89?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T02:06:48.216Z"
+  },
+  {
     "id": "amz:B0GX52LD7V",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71nubNfTppL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GY916SGS?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T12:37:00.284Z"
-  },
-  {
-    "id": "cue:134138",
-    "type": "cuelinks",
-    "source": "Flower Aura",
-    "categoryName": "Brand Offer",
-    "title": "Get Festive with Christmas Gifts—Save Up to 40%!",
-    "description": "Shop our charming collection of Christmas gifts online. Take advantage of discounts reaching up to 40%. Find the perfect surprises for your loved ones. Act fast on this limited-time offer, available to all!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.floweraura.com%2Fchristmas%3Fref%3Dhome_banner_pos1_desk",
-    "postedAt": "2026-12-19T12:22:03.390Z"
   }
 ]
