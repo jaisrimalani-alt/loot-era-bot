@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D78Y3KRP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "pTron Bassbuds Astra in-Ear TWS Earbuds w/Stereo Sound, 50Hrs Playtime, Stereo Calls, Custom EQ, Mobile App, BTv5.3 Headphones, Touch Con...",
+    "description": "",
+    "dealPrice": 599,
+    "mrp": 2899,
+    "savings": 2300,
+    "discountPct": 79,
+    "rating": null,
+    "reviewCount": "4,611",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/511a5xoskhL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D78Y3KRP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T12:37:02.808Z"
+  },
+  {
     "id": "amz:B0000TIIVE",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fproducts%2Fblack-gurkha-pants",
     "postedAt": "2026-12-19T16:51:59.569Z"
-  },
-  {
-    "id": "amz:B09ND9N1FT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Unicorn Toddler Bag Princess Cute Crossbody Handbags Gift for Girls",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 1499,
-    "savings": 1200,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "3,286",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61g3Dsn+lwL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09ND9N1FT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T16:51:49.981Z"
   }
 ]
