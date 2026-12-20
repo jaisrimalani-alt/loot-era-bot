@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FN7ZQ16J",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics 2.5\" SSD/HDD Enclosure, Max. 4TB Storage, Upto 5Gbps Transfer Speed, Tool-Free Slide Design, USB to Micro B Connector, Windows,...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 1299,
+    "savings": 1000,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "2,372",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61yYxfezonL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FN7ZQ16J?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T15:51:52.653Z"
+  },
+  {
     "id": "amz:B0HTJCHN1X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fcategories%2Fpre-post-workout%3FnavKey%3DCL-1709",
     "postedAt": "2026-12-19T18:37:04.495Z"
-  },
-  {
-    "id": "amz:B0BQWF3TJK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "ZOUK Flap Sling Bag_1",
-    "description": "",
-    "dealPrice": 722,
-    "mrp": 3298,
-    "savings": 2576,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "1,411",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71SNfzcZmAL._SL1448_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BQWF3TJK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T18:36:52.201Z"
   }
 ]
