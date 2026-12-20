@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FR58SSFP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "One94Store 3-in-1 LED Desk Lamp with Pen & Phone Holder – USB Rechargeable Study Lamp with Touch Sensor, 3 Light Modes, Eye Protection & ...",
+    "description": "",
+    "dealPrice": 379,
+    "mrp": 999,
+    "savings": 620,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "1,036",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61mrrwbnTnL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FR58SSFP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T02:21:51.190Z"
+  },
+  {
     "id": "amz:B0B9LDCX89",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshop.timexindia.com%2Fcollections%2Fholiday-gift-guide",
     "postedAt": "2026-12-19T12:37:03.687Z"
-  },
-  {
-    "id": "amz:B0GY916SGS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Campus Women's Spero Walking Shoes",
-    "description": "",
-    "dealPrice": 899,
-    "mrp": 1599,
-    "savings": 700,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "412",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71nubNfTppL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GY916SGS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T12:37:00.284Z"
   }
 ]
