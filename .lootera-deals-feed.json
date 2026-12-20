@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FCYQJF3G",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Women’s hamper Gift Set Wallet, Watch, Perfume | gifts for woman | birthday gifts for women | gift for Girlfriend | gift for wife | Chris...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 1999,
+    "savings": 1000,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "465",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71OPHdVDFEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FCYQJF3G?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T19:07:05.612Z"
+  },
+  {
     "id": "amz:B0G5PH7QLV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fsv%2Fmuscleblaze-creatine-monohydrate-creamp%2FSP-33852%3FnavKey%3DVRNT-139937",
     "postedAt": "2026-12-19T20:22:00.984Z"
-  },
-  {
-    "id": "amz:B09YJ2YDGS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Lifelong LLYM94 Yoga mat for Women & Men EVA Material 6mm Anti-Slip Yoga-Mat with Strap for Gym Workout|Exercise Mat For Home Gym Workout...",
-    "description": "",
-    "dealPrice": 349,
-    "mrp": 799,
-    "savings": 450,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "13,896",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61pt5hmBFaL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09YJ2YDGS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T20:21:50.300Z"
   }
 ]
