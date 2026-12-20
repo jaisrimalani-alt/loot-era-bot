@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CCM8L54V",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Zulaxy Photo Frame Hooks for Wall Without Drilling, 10 Pack Self Adhesive Hooks for Wall Heavy Duty Strong Nail Free for Hanging Photo Fr...",
+    "description": "",
+    "dealPrice": 248,
+    "mrp": 1299,
+    "savings": 1051,
+    "discountPct": 81,
+    "rating": null,
+    "reviewCount": "11,843",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61WnmpLwAQL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CCM8L54V?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T15:21:59.262Z"
+  },
+  {
     "id": "amz:B0CXPY1X7G",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2Fcollections%2Fflat-30-off",
     "postedAt": "2026-12-19T18:22:14.817Z"
-  },
-  {
-    "id": "amz:B0DZ2XMMWB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Amazon Basics Unisex Faux Leather Watch Organiser Box with 9 Slots | 6 Watch Storage Compartments | 3 Sunglasses Holder | Transparent Lid...",
-    "description": "",
-    "dealPrice": 744,
-    "mrp": 1899,
-    "savings": 1155,
-    "discountPct": 61,
-    "rating": null,
-    "reviewCount": "1,299",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81beMfnnBVL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DZ2XMMWB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T18:22:04.527Z"
   }
 ]
