@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FPR25FS4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "BLACK OLIVE® Portable Cordless Heating Pad for Menstrual Cramps Relief, for Stomach, 3-Speed Temperature Adjustment and 4-Speed Massage M...",
+    "description": "",
+    "dealPrice": 549,
+    "mrp": 1999,
+    "savings": 1450,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "30,736",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71kc9YXQJ7L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FPR25FS4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T06:07:01.710Z"
+  },
+  {
     "id": "amz:B0CZXYPS3R",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshop.timexindia.com%2Fcollections%2Fend-of-season-deals%3Fusf_sort%3Dbestselling",
     "postedAt": "2026-12-19T14:22:12.027Z"
-  },
-  {
-    "id": "amz:B0DTDFSVM9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "DERMATOUCH Bright & Even Tone Face Wash with Niacinamide, Vitamin E and Kojic Acid | For Tan, Pigmentation Dark Spots & Uneven Skin Tone ...",
-    "description": "",
-    "dealPrice": 584,
-    "mrp": 998,
-    "savings": 414,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "11,244",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/7174W+Y5GJL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DTDFSVM9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T14:22:06.854Z"
   }
 ]
