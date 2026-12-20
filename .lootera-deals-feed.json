@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H33P37J7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Arch Support Gel Insoles for Men & Women – Shoe Insoles for High Arches, Plantar Fasciitis, Arch Pain & Foot Pain Relief, Massaging Gel, ...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 1299,
+    "savings": 900,
+    "discountPct": 69,
+    "rating": null,
+    "reviewCount": "58",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ZkN4AyWoL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H33P37J7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T00:06:50.641Z"
+  },
+  {
     "id": "amz:B0DGGTP5MY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.aldoshoes.in%2Fnew%2Fmen%2Ffootwear%2F",
     "postedAt": "2026-12-19T12:07:06.449Z"
-  },
-  {
-    "id": "amz:B0GVJZ56K5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "HIKVISION Extreme 16GB microSDXC Memory Card Class 10, V30 | 92MB/s Read, 15MB/s Write Speed | Compitable with Smartphones, Camera, CCTV ...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 1499,
-    "savings": 900,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "1,329",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61hC5c6TcWL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GVJZ56K5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T12:07:04.767Z"
   }
 ]
