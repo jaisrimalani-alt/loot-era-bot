@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BQRNY6FM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Rose Gold Plated Mesh Chain Analog Wrist Watch for Women (Black/Blue/Rose Gold Dial) | RG162",
+    "description": "",
+    "dealPrice": 379,
+    "mrp": 2599,
+    "savings": 2220,
+    "discountPct": 85,
+    "rating": null,
+    "reviewCount": "3,470",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71R7AfsSLuL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BQRNY6FM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T04:21:59.105Z"
+  },
+  {
     "id": "amz:B0HHFYFL7G",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81-+kFtcp-L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B093BN3T7S?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T13:52:05.587Z"
-  },
-  {
-    "id": "cue:133993",
-    "type": "cuelinks",
-    "source": "Eternz",
-    "categoryName": "Brand Offer",
-    "title": "Sparkle with Lab Grown Diamonds: Prices Starting at Rs. 1441!",
-    "description": "Shop lab grown diamond collection from just Rs. 1441. Find beautiful earrings, rings, and more. Crafted for those who appreciate fine jewelry. Order yours now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eternz.com%2Fjewelry%2Ffine%2Csilver%2Cmaterial-Lab-Grown%2520Diamond",
-    "postedAt": "2026-12-19T13:37:12.205Z"
   }
 ]
