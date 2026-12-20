@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HTJFGPWJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "vivo V80 FE 5G (Canyon Red, 8GB RAM, 256GB Storage) with No Cost EMI/Additional Exchange Offers",
+    "description": "",
+    "dealPrice": 59999,
+    "mrp": 104999,
+    "savings": 45000,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lX714A8NL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HTJFGPWJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T16:22:28.503Z"
+  },
+  {
     "id": "amz:B09W1B1M26",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2F",
     "postedAt": "2026-12-19T18:52:02.879Z"
-  },
-  {
-    "id": "amz:B0CJJ6VP34",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "DIZORO Compatible for iPhone 15 Case 6.1, Slim Liquid Silicone Case 3 Layers Full Covered Soft Gel Rubber Phone Case Protective Cover 6.1...",
-    "description": "",
-    "dealPrice": 295,
-    "mrp": 899,
-    "savings": 604,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "6,839",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/613BPe5Pa2L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CJJ6VP34?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T18:51:54.103Z"
   }
 ]
