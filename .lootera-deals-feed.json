@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3BXLJ3T",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Noise New Launch ColorFit Pulse Air Smartwatch with BT Calling, 1.85\" TFT Display, Lightweight 45g Design, Heart Rate & Step Tracking, Mu...",
+    "description": "",
+    "dealPrice": 1199,
+    "mrp": 4999,
+    "savings": 3800,
+    "discountPct": 76,
+    "rating": null,
+    "reviewCount": "8,716",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Vz7+rNAxL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3BXLJ3T?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T18:22:08.730Z"
+  },
+  {
     "id": "amz:B0BTTNR391",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Su4CxFbSL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BSXLHM9S?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T20:07:08.125Z"
-  },
-  {
-    "id": "cue:133905",
-    "type": "cuelinks",
-    "source": "World of Asaya",
-    "categoryName": "Brand Offer",
-    "title": "Get 2 Premium Skincare Essentials for Just Rs. 849 + Free Gifts Worth Rs. 598",
-    "description": "Pick any 2 products for just Rs. 849Get free gifts worth Rs. 598Don’t miss out; this offer won’t last! Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2Fcollections%2Foffers",
-    "postedAt": "2026-12-19T19:52:17.980Z"
   }
 ]
