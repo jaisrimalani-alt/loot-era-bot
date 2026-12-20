@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H6RYY9GJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "LUMONY® Migraine Relief Cap for Headache & Migraine Pain | Hot & Cold Therapy Cooling Gel Mask | Sinus, Stress, Tension Relief Head Wrap ...",
+    "description": "",
+    "dealPrice": 304,
+    "mrp": 799,
+    "savings": 495,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "14,221",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Q2vCxG3ML._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H6RYY9GJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T19:52:00.185Z"
+  },
+  {
     "id": "amz:B0GDTRYXYF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51diNudbdOL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GZVYF7N5?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T21:06:50.714Z"
-  },
-  {
-    "id": "amz:B098NS6PVG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Ambrane Unbreakable 3A Fast Charging 1.5m Braided Type C Cable for Smartphones, Tablets & other Type C devices, 480Mbps Data Sync, Quick ...",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 349,
-    "savings": 170,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "39,901",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61W8xeZTwxL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B098NS6PVG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T20:51:53.629Z"
   }
 ]
