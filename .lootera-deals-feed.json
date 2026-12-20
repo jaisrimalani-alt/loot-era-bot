@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01MTQ5M7B",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "ASIAN Wonder-13 Men's Running Shoe | Lightweight Sports Design, Soft Cushioning, Reliable Grip for Casual, Travel & Gym",
+    "description": "",
+    "dealPrice": 567,
+    "mrp": 999,
+    "savings": 432,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "115,013",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61utX8kBDlL._SL1100_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01MTQ5M7B?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T10:36:57.051Z"
+  },
+  {
     "id": "amz:B07MDGSP8F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71nkmKFmQqL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DZTNVL2M?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T16:22:03.728Z"
-  },
-  {
-    "id": "cue:133954",
-    "type": "cuelinks",
-    "source": "Sugar Cosmetics",
-    "categoryName": "Brand Offer",
-    "title": "Get 4 Satin Matte Lipsticks + Pouch for Free on Orders Over Rs. 1699",
-    "description": "Get 4 stunning Satin Matte Lipsticks along with a trendy pouch for free! Just shop with us for Rs. 1699 or more. Indulge in makeup magic today! Grab this deal while it lasts!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "LIPKIT",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2F%3Futm_source%3Daffiliate%26utm_campaign%3DADG%26utm_medium%3D20261216clvajhsbzbl4",
-    "postedAt": "2026-12-19T16:07:17.727Z"
   }
 ]
