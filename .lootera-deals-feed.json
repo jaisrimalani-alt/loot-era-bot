@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09W1B1M26",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Women Lightgreen Zip Top Sling Bag (66-7354)",
+    "description": "",
+    "dealPrice": 475,
+    "mrp": 990,
+    "savings": 515,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "533",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/716urAg+QYL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09W1B1M26?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T16:07:25.827Z"
+  },
+  {
     "id": "amz:B0FN7ZQ16J",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/613BPe5Pa2L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CJJ6VP34?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T18:51:54.103Z"
-  },
-  {
-    "id": "cue:133840",
-    "type": "cuelinks",
-    "source": "Muscleblaze",
-    "categoryName": "Brand Offer",
-    "title": "10% Extra Off on Pre Workout Nutrition Today!",
-    "description": "Perfect for first-time customers! Save an additional 10% on our Pre Workout range. No minimum shopping value required! Hurry and shop to boost your workout!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "PWNEW",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fcategories%2Fpre-post-workout%3FnavKey%3DCL-1709",
-    "postedAt": "2026-12-19T18:37:04.495Z"
   }
 ]
