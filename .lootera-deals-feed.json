@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H4RXHMV6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Epson 003 Ink Original Black, Cyan, Yellow, Magenta Ink Bottles - Compatible with Printer L3110, L3150, L3250, L3252 L3115, L3116, L3101,...",
+    "description": "",
+    "dealPrice": 1245,
+    "mrp": 2999,
+    "savings": 1754,
+    "discountPct": 58,
+    "rating": null,
+    "reviewCount": "1,286",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81DQNEXI1+L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H4RXHMV6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T06:36:54.543Z"
+  },
+  {
     "id": "amz:B0FPR25FS4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61PRoytn3wL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7SCVXYP?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T14:36:56.378Z"
-  },
-  {
-    "id": "cue:134058",
-    "type": "cuelinks",
-    "source": "Timex",
-    "categoryName": "Brand Offer",
-    "title": "End Of Season Sale: Up to 50% Off + Additional 15% Savings!",
-    "description": "Take advantage of up to 50% discount on various Timex watches. Unlock an extra 15% off with our special coupon. This limited-time offer won’t last long! Open to all customers – don’t wait!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "DD15",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshop.timexindia.com%2Fcollections%2Fend-of-season-deals%3Fusf_sort%3Dbestselling",
-    "postedAt": "2026-12-19T14:22:12.027Z"
   }
 ]
