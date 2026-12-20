@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FVM34BQM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "DALUCI Top Load Fully Automatic Washing Machine Cover for 6 kg, 6.5 kg, 7kg & 7.5 kg | Waterproof & Dustproof Polyester Fabric with Zippe...",
+    "description": "",
+    "dealPrice": 269,
+    "mrp": 999,
+    "savings": 730,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "2,009",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61yl1XCjIyL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FVM34BQM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T21:36:50.885Z"
+  },
+  {
     "id": "amz:B0GZW34XS2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61dzrRDylnL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FBGTCN41?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T22:51:50.892Z"
-  },
-  {
-    "id": "amz:B0FBMDW32C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Man’s Gift Set | Combo with Wrist Watch, Reversible Belt, Leather Wallet & Long-Lasting Perfume | Gift For Man | Birthday gift for Husban...",
-    "description": "",
-    "dealPrice": 999,
-    "mrp": 1999,
-    "savings": 1000,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "133",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81uO-rAPMpL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FBMDW32C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T22:37:10.375Z"
   }
 ]
