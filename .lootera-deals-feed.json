@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G2H8SGPR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Gel Heel cups Silicone Heel Pad for Heel Ankle Pain, Heel Spur Shoe Support Pad for Men and Women Shock Cushion Pad for Heels",
+    "description": "",
+    "dealPrice": 169,
+    "mrp": 499,
+    "savings": 330,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "1,555",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/614fZ-1+aQL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G2H8SGPR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T17:52:06.503Z"
+  },
+  {
     "id": "amz:B0H8P895HL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51+J0o-QWtL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GLZSD24R?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T19:52:07.717Z"
-  },
-  {
-    "id": "cue:133906",
-    "type": "cuelinks",
-    "source": "World of Asaya",
-    "categoryName": "Brand Offer",
-    "title": "Flat 15% Off on Asaya Sheer Milk Sunscreen!",
-    "description": "Secure a fabulous 15% discount on Asaya Sheer Milk Sunscreen. Just Rs. 424 for your flawless protection. Matte Fluid with SPF 50 to keep you covered. Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2Fproducts%2Ffluid-sunscreen-spf-50",
-    "postedAt": "2026-12-19T19:37:16.485Z"
   }
 ]
