@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DR5T2DVP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "3 Pieces Kids Unicorn Watch Rabbit Watch Unicorn Bracelet Waterproof Toddler Analog Watch Light Watch Unicorn Christmas Valentine Day Gif...",
+    "description": "",
+    "dealPrice": 398,
+    "mrp": 1999,
+    "savings": 1601,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "830",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51PG0juxrEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DR5T2DVP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T16:52:24.391Z"
+  },
+  {
     "id": "amz:B0HJ85P481",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2Fcollections%2Fflat-30-off-1",
     "postedAt": "2026-12-19T19:22:10.972Z"
-  },
-  {
-    "id": "amz:B000LQUA6M",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Simple Kind To Skin Refreshing Facial Wash 150 ml | 100% Soap-Free Facewash that doesn't dry out your skin| For All Skin Types",
-    "description": "",
-    "dealPrice": 273,
-    "mrp": 499,
-    "savings": 226,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "40,679",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51wqZYWGr+L._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B000LQUA6M?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T19:21:57.388Z"
   }
 ]
