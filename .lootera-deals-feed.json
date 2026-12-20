@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B00J420JEC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "The Original Scrub Daddy - FlexTexture Sponge, Soft in Warm Water, Firm in Cold, Deep Cleaning, Dishwasher Safe, Multi-use, Scratch Free,...",
+    "description": "",
+    "dealPrice": 219,
+    "mrp": 499,
+    "savings": 280,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "3,299",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lWC50vu-L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B00J420JEC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T19:21:58.573Z"
+  },
+  {
     "id": "amz:B0FCYQJF3G",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61iP3Z2jTuL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8TG6ZM2?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T20:37:07.678Z"
-  },
-  {
-    "id": "cue:133839",
-    "type": "cuelinks",
-    "source": "Muscleblaze",
-    "categoryName": "Brand Offer",
-    "title": "Grab 15% Discount on 400gm Creatine Monohydrate CreAMP Now",
-    "description": "Get an extra 15% off when you purchase Creatine! This deal is for new customers only. Don’t forget to enter the promo code at checkout. Limited period offer—don’t miss out!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "CREA15",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2Fsv%2Fmuscleblaze-creatine-monohydrate-creamp%2FSP-33852%3FnavKey%3DVRNT-139937",
-    "postedAt": "2026-12-19T20:22:00.984Z"
   }
 ]
