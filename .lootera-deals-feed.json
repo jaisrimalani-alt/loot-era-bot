@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F5GS19M1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Lyrovo Travel Crossbody Crescent Bags for Women Over Shoulder Purse with Zipper Half Moon Sling Bag & Waist Bag Unisex Chest Bag",
+    "description": "",
+    "dealPrice": 479,
+    "mrp": 999,
+    "savings": 520,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "1,464",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71sdmaWiDOL._SL1424_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F5GS19M1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T08:51:56.502Z"
+  },
+  {
     "id": "amz:B095YWP668",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fstore.acer.com%2Fen-in%2Facer-aspire-3-intel-celeron-n4500-processor-windows-11-home-11-6-hd-29-46-cm-display-8-gb-ram-128-gb-ssd-blue-a311-45-1-kg-thin-and-light-laptop-bundled-with-infinity-vijay-course",
     "postedAt": "2026-12-19T15:37:14.467Z"
-  },
-  {
-    "id": "amz:B0FR56TK6T",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Oral-B Kids Iron Man Battery Electric Toothbrush, 90 Day Battery, 2 Year Warranty by Oral-B, IPX7 Water Resistant, Soft Bristles, Removes...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 799,
-    "savings": 400,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "24,937",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71jiwwJgrqL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FR56TK6T?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T15:37:03.770Z"
   }
 ]
