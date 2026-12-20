@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FLF44GTQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports Modes, IP68, HR, Sp...",
+    "description": "",
+    "dealPrice": 1099,
+    "mrp": 6999,
+    "savings": 5900,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "27,960",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71UdDIKDlEL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FLF44GTQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T07:51:51.210Z"
+  },
+  {
     "id": "amz:B0GTRXVQ8N",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71hi7j5ta3L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09SHVCTZF?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T15:21:59.092Z"
-  },
-  {
-    "id": "cue:134026",
-    "type": "cuelinks",
-    "source": "Boat",
-    "categoryName": "Brand Offer",
-    "title": "Get Rs. 300 Off Your Favorite Boat Electronics: Grab Them All!",
-    "description": "No minimum shopping value needed—hurry up! Check out our awesome Boat earbuds, headphones, and smartwatches! Just use the promo code and save an extra Rs. 300! Limited time only—claim your savings!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "WINTER300",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fcollections%2Fbestdeals",
-    "postedAt": "2026-12-19T15:07:12.821Z"
   }
 ]
