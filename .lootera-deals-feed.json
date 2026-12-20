@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G2S6FRWS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Portronics Bubble 3.0 Wireless Keyboard with Bluetooth + 2.4 GHz USB Receiver, Rechargeable Battery, Dual Height Adjustment, Multimedia H...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 2999,
+    "savings": 2000,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "2,770",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/7145-Bby56L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G2S6FRWS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T03:36:57.768Z"
+  },
+  {
     "id": "amz:B0D2R2MXXJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fcollections%2Fbig100",
     "postedAt": "2026-12-19T13:22:00.300Z"
-  },
-  {
-    "id": "amz:B0CSMKSKQZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Portronics Konnect X 3A Unbreakable Nylon Braided USB to Type C Fast Charging Cable 2M Long, Supports All Type C Smartphones and Devices(...",
-    "description": "",
-    "dealPrice": 171,
-    "mrp": 899,
-    "savings": 728,
-    "discountPct": 81,
-    "rating": null,
-    "reviewCount": "11,177",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61qsIhub23L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CSMKSKQZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T13:21:53.868Z"
   }
 ]
