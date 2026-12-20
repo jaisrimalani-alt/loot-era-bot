@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07Y8RFJCF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Sofy AntiBacteria XL - 290mm | 51 Count pads | For Women Sanitary Pads | Keep Skin Dry | 6 Layer Deep Absorption | Herbal Shield | Hygien...",
+    "description": "",
+    "dealPrice": 269,
+    "mrp": 480,
+    "savings": 211,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "12,560",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71MdbvGD1vL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07Y8RFJCF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T00:22:05.167Z"
+  },
+  {
     "id": "amz:B0H33P37J7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71QfC+NELFL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B083973WX4?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T12:22:01.173Z"
-  },
-  {
-    "id": "cue:134146",
-    "type": "cuelinks",
-    "source": "Aldo",
-    "categoryName": "Brand Offer",
-    "title": "Men's Footwear Flash Sale: 40% OFF Now!",
-    "description": "Get ready to save 40% on stylish men's shoes. Grab your favorite pairs starting at Rs. 13,199. This deal won’t last long—seize it! Available to everyone—shop today!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.aldoshoes.in%2Fnew%2Fmen%2Ffootwear%2F",
-    "postedAt": "2026-12-19T12:07:06.449Z"
   }
 ]
