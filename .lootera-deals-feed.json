@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B095YWP668",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Premium Brand - A Digital Watch Shockproof Multi-Functional Automatic 5 Color Army Strap Waterproof Digital Sports Watch for Men's Kids W...",
+    "description": "",
+    "dealPrice": 324,
+    "mrp": 1999,
+    "savings": 1675,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "3,849",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61wP1+eh4+S._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B095YWP668?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T08:37:02.761Z"
+  },
+  {
     "id": "amz:B0F54GKQ38",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71jiwwJgrqL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FR56TK6T?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T15:37:03.770Z"
-  },
-  {
-    "id": "cue:133982",
-    "type": "cuelinks",
-    "source": "Eternz",
-    "categoryName": "Brand Offer",
-    "title": "Avail Chunky Bangles for Women from Rs. 315",
-    "description": "Eternz offers Chunky Bangles for Women Starting from Rs. 315Select products come with express delivery. Discover a wide selection of chic designs. Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eternz.com%2Fcollections%2Fchunky-bangles",
-    "postedAt": "2026-12-19T15:22:07.927Z"
   }
 ]
