@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HTJ51DK4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "vivo V80 FE 5G (Mist Green, 8GB RAM, 256GB Storage) with No Cost EMI/Additional Exchange Offers",
+    "description": "",
+    "dealPrice": 59999,
+    "mrp": 104999,
+    "savings": 45000,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71gsA+osMzL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HTJ51DK4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T17:37:09.293Z"
+  },
+  {
     "id": "amz:B094VL1V76",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61YUCBUcpPL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G4MZ85QG?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T19:37:06.697Z"
-  },
-  {
-    "id": "cue:133909",
-    "type": "cuelinks",
-    "source": "RealMe",
-    "categoryName": "Brand Offer",
-    "title": "Don't Miss Out: 31% Off realme Buds Air7 Pro!",
-    "description": "Take advantage of a 31% price drop on realme Buds Air7 Pro. Your price: just Rs. 5,499! Experience cutting-edge AI sound technology. Hurry, this offer is for a limited time only!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbuy.realme.com%2Fin%2Fgoods%2F755",
-    "postedAt": "2026-12-19T19:26:41.770Z"
   }
 ]
