@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HRNQXLMK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Alternate Scents Liberal Lady Eau de Parfum for Women, 40ml | Premium French Fragrance | 30% Perfume Oil Concentration | Long Lasting Flo...",
+    "description": "",
+    "dealPrice": 340,
+    "mrp": 999,
+    "savings": 659,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "13",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61cy8PNkiXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HRNQXLMK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T07:02:52.848Z"
+  },
+  {
     "id": "amz:B0BBFCG66M",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71HMSUEKQ8L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08MC2RWRS?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T14:51:54.089Z"
-  },
-  {
-    "id": "cue:134107",
-    "type": "cuelinks",
-    "source": "Adventuras",
-    "categoryName": "Brand Offer",
-    "title": "Adventuras Season Sale | Get Up to 30% Off Your Adventure Gear",
-    "description": "Get up to 30% on all your favorite Adventuras gear. From clothing to footwear, find everything you need for your next trek! Limited period offer. Order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.adventuras.in%2F%3Futm_campaign%3Dcps_6b24d5dbbea58a3b44eaf6ba_57_20261218clutuj9t6esq%26utm_medium%3Daffiliate%26utm_source%3DAD",
-    "postedAt": "2026-12-19T14:36:58.970Z"
   }
 ]
