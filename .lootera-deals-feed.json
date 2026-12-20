@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F54GKQ38",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Milton Rapid Electric Kettle 1.8L | 1500 Watts | Stainless Steel Hot Water portable Electric Kettle for Home, Office | Auto Shut-Off with...",
+    "description": "",
+    "dealPrice": 649,
+    "mrp": 1499,
+    "savings": 850,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "13,088",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51lYFOP2mUL._SL1080_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F54GKQ38?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T08:06:56.217Z"
+  },
+  {
     "id": "amz:B0FLF44GTQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eternz.com%2Fcollections%2Fchunky-bangles",
     "postedAt": "2026-12-19T15:22:07.927Z"
-  },
-  {
-    "id": "amz:B09SHVCTZF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Reebok Mens Running Shoes - Stride Runner Running Shoes | Running Sports Shoe",
-    "description": "",
-    "dealPrice": 1092,
-    "mrp": 2499,
-    "savings": 1407,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "7,887",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71hi7j5ta3L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09SHVCTZF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T15:21:59.092Z"
   }
 ]
