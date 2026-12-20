@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FJRH1BYH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Zebronics 3 Pin Multiplug Travel Adapter With Universal Socket | 1440 Watts | 6 Amps | Compact & Durable Converter Plug for Travel, Home ...",
+    "description": "",
+    "dealPrice": 119,
+    "mrp": 399,
+    "savings": 280,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "1,894",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51MSC21w+bL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FJRH1BYH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T04:51:52.484Z"
+  },
+  {
     "id": "amz:B08RWR63JD",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/611IrNLarfL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BQN2VNND?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T14:07:07.106Z"
-  },
-  {
-    "id": "cue:134145",
-    "type": "cuelinks",
-    "source": "Aldo",
-    "categoryName": "Brand Offer",
-    "title": "Enjoy 50% Discount on ALDO Surgoine Women's White Satchel!",
-    "description": "Take home the ALDO Surgoine Women’s White Satchel with a 50% price cut. Make it yours for an incredible Rs. 5,999. This could be your perfect opportunity - act fast! Open to all shoppers - seize the moment.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.aldoshoes.in%2Fwomen%2Fhandbags%2Ftotes-and-satchel%2Fsurgoine270034%2F628155531523.html%3Findex%3D1.0",
-    "postedAt": "2026-12-19T13:52:07.374Z"
   }
 ]
