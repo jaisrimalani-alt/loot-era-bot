@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H5C6STCH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wifi only, 12.1\" 2.5K Display, 800nits Peak Brightness |8GB RAM + 256...",
+    "description": "",
+    "dealPrice": 32999,
+    "mrp": 63000,
+    "savings": 30001,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "40",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/714R0oe9c4L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H5C6STCH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T09:51:51.134Z"
+  },
+  {
     "id": "amz:B0BJ72WZQ7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.voyageeyewear.com%2Fproducts%2Frectangle-sunglasses-for-men-women-black-lens-black-frame-mg8556",
     "postedAt": "2026-12-19T15:51:51.054Z"
-  },
-  {
-    "id": "amz:B0G5PN6HHY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "VW Visio World 8.5 kg semiautomatic Top Load Washer Only with Powerful Wash, V8 Supreme-Wash, Black/Grey",
-    "description": "",
-    "dealPrice": 5090,
-    "mrp": 14999,
-    "savings": 9909,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "3,544",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71LDQbpdJqL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G5PN6HHY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T15:51:42.569Z"
   }
 ]
