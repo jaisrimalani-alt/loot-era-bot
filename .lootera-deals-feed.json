@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HTJCHN1X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "vivo V80 FE 5G (Canyon Red, 8GB RAM, 128GB Storage) with No Cost EMI/Additional Exchange Offers",
+    "description": "",
+    "dealPrice": 52999,
+    "mrp": 94999,
+    "savings": 42000,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lX714A8NL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HTJCHN1X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T15:37:06.409Z"
+  },
+  {
     "id": "amz:B0CCM8L54V",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71SNfzcZmAL._SL1448_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BQWF3TJK?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T18:36:52.201Z"
-  },
-  {
-    "id": "cue:133942",
-    "type": "cuelinks",
-    "source": "Plum Goodness",
-    "categoryName": "Brand Offer",
-    "title": "Don't Miss Out: Flat 30% Off on Vegan Beauty at Plum!",
-    "description": "Hurry, offer valid for a limited time! Transform your routine with eco-friendly products. Enjoy 30% off on our entire range. Open to everyone - start your beauty journey now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "Deal-Activated",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2Fcollections%2Fflat-30-off",
-    "postedAt": "2026-12-19T18:22:14.817Z"
   }
 ]
