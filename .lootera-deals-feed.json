@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F63BY6LT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Kratos K9 Selfie Stick Tripod With Light, 67 inch /170CM Reinforced Tripod for Mobile Phone, Multi-Functional Bluetooth Long Selfie Stick...",
+    "description": "",
+    "dealPrice": 599,
+    "mrp": 2699,
+    "savings": 2100,
+    "discountPct": 78,
+    "rating": null,
+    "reviewCount": "1,571",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/617qw0QPA8L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F63BY6LT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T22:52:20.791Z"
+  },
+  {
     "id": "amz:B0FB8VST2G",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61ZkN4AyWoL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H33P37J7?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T00:06:50.641Z"
-  },
-  {
-    "id": "amz:B0DGGTP5MY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Astor FS2 Pro Smartwatch Comes with 1.92” Amoled Display with 410 * 502 Pixel Resolution|SingleSync BT Calling|AI Voice Assistant|100+ Sp...",
-    "description": "",
-    "dealPrice": 3366,
-    "mrp": 5999,
-    "savings": 2633,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "42",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71GzGEYoHuL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DGGTP5MY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T23:52:22.822Z"
   }
 ]
