@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0000TIIVE",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Men's Expedition Metal Field 39mm Watch",
+    "description": "",
+    "dealPrice": 3559,
+    "mrp": 6995,
+    "savings": 3436,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "5,117",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71gj9aIdDdL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0000TIIVE?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T11:52:38.719Z"
+  },
+  {
     "id": "amz:B0H4MB7J19",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61g3Dsn+lwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09ND9N1FT?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T16:51:49.981Z"
-  },
-  {
-    "id": "cue:133943",
-    "type": "cuelinks",
-    "source": "Plum Goodness",
-    "categoryName": "Brand Offer",
-    "title": "Score Flat 40% Off During Plum's Big Finale + Free Tote Bags Await!",
-    "description": "Take advantage of our Season Finale Sale and get 40% off on your vegan beauty essentials! No minimum purchase necessary – dive into savings! Accessible for both new and returning shoppers. Plus, bag a trendy Free Tote on",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "Deal-Activated",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2Fcollections%2Fflat-40-off",
-    "postedAt": "2026-12-19T16:22:13.477Z"
   }
 ]
