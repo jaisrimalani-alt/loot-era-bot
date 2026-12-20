@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BTTNR391",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "LEDO Men's and Women's Watch Box Holder Organizer Case In 12 Slots of watches In PU Leather with Black & Gray",
+    "description": "",
+    "dealPrice": 782,
+    "mrp": 2399,
+    "savings": 1617,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "6,094",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/815s2tmyNkL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BTTNR391?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T18:06:53.625Z"
+  },
+  {
     "id": "amz:B0G2H8SGPR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2Fcollections%2Foffers",
     "postedAt": "2026-12-19T19:52:17.980Z"
-  },
-  {
-    "id": "amz:B0GLZSD24R",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "VASELINE Sun Protect SPF 50 PA++++ Lotion, 400ml, for Skin Protection from Harsh Sun, with Niacinamide, Vitamin C & E, Reduces Tan Lines,...",
-    "description": "",
-    "dealPrice": 479,
-    "mrp": 799,
-    "savings": 320,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "774",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51+J0o-QWtL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GLZSD24R?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T19:52:07.717Z"
   }
 ]
