@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GTRHJYYF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "realme narzo 100 Lite 5G (Frost Silver,4GB+128GB) | 7000mAh Titan Battery | 4 Years, Zero Lag | 144 Hz Ultra Smooth Display | 6 nm Octa-c...",
+    "description": "",
+    "dealPrice": 15499,
+    "mrp": 27999,
+    "savings": 12500,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "554",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81vHnwGKVSL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GTRHJYYF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T05:07:09.412Z"
+  },
+  {
     "id": "amz:B0FJRH1BYH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.voyageeyewear.com%2Fproducts%2Fround-black-silver-sunglasses-2036mg2977",
     "postedAt": "2026-12-19T14:07:16.429Z"
-  },
-  {
-    "id": "amz:B0BQN2VNND",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Baguette Bag | Crossbody Bags for Women | Women's Handbags | Stylish Sling Bag for Woman | Vegan Leather Evening Bag | Travel & Office Us...",
-    "description": "",
-    "dealPrice": 679,
-    "mrp": 4330,
-    "savings": 3651,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "451",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/611IrNLarfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BQN2VNND?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T14:07:07.106Z"
   }
 ]
