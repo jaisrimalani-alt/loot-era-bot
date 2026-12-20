@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GQSRQRF8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Gel Insole for Shoes | Dual Gel Technology for All Day Comfort | Trimmable Sole for Walking, Running, Sports, Formal and Safety Shoes (Si...",
+    "description": "",
+    "dealPrice": 449,
+    "mrp": 1299,
+    "savings": 850,
+    "discountPct": 65,
+    "rating": null,
+    "reviewCount": "12,980",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81JKYjlviJL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GQSRQRF8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T03:07:01.438Z"
+  },
+  {
     "id": "amz:B0HK2GHWF7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fneemans.com%2F",
     "postedAt": "2026-12-19T13:07:11.452Z"
-  },
-  {
-    "id": "cue:134109",
-    "type": "cuelinks",
-    "source": "Adventuras",
-    "categoryName": "Brand Offer",
-    "title": "Enjoy 20% Discount on Columbia Men’s Omni-Heat Reflective Jacket!",
-    "description": "Flat 20% off on the Omni-Heat Reflective Interchange Jacket here at AdventurasAvailable for just Rs. 15199Built with a breathable, waterproof fabric for unbeatable protectionOrder now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.adventuras.in%2Fproducts%2Fwhirlibird-iv-interchange-jacket-we1155-858%3Fvariant%3D51189909782802",
-    "postedAt": "2026-12-19T12:52:15.561Z"
   }
 ]
