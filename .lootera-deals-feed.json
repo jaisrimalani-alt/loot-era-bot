@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BBFCG66M",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "DesiDiya® 35 Feet Long LED Power Pixel Serial String Light, 360 Degree Light in Bulb | Copper Led Pixel String Light for Home Decoration,...",
+    "description": "",
+    "dealPrice": 99,
+    "mrp": 999,
+    "savings": 900,
+    "discountPct": 90,
+    "rating": null,
+    "reviewCount": "7,363",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71PJM4TO20L._SL1254_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BBFCG66M?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T06:51:54.645Z"
+  },
+  {
     "id": "amz:B0H4RXHMV6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.adventuras.in%2F%3Futm_campaign%3Dcps_6b24d5dbbea58a3b44eaf6ba_57_20261218clutuj9t6esq%26utm_medium%3Daffiliate%26utm_source%3DAD",
     "postedAt": "2026-12-19T14:36:58.970Z"
-  },
-  {
-    "id": "amz:B0H7SCVXYP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "OnePlus N6x | 4GB+128GB | Ice Blue | 7000mAh Battery | Power for Days | 48-Months Smoothness | Smooth 120Hz Display | Largest 5300mm2 Coo...",
-    "description": "",
-    "dealPrice": 19997,
-    "mrp": 28999,
-    "savings": 9002,
-    "discountPct": 31,
-    "rating": null,
-    "reviewCount": "747",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61PRoytn3wL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H7SCVXYP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T14:36:56.378Z"
   }
 ]
