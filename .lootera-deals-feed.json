@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CXPY1X7G",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Water-Resistant Sling Bag for Men with 1 Year Warranty | Stylish Crossbody & Messenger Bag | Compact Office & Travel Side Bag | Waterproo...",
+    "description": "",
+    "dealPrice": 349,
+    "mrp": 899,
+    "savings": 550,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "1,349",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/91dZ2Es-1zL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CXPY1X7G?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T15:06:46.521Z"
+  },
+  {
     "id": "amz:B0FQ31P21Y",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81beMfnnBVL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DZ2XMMWB?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T18:22:04.527Z"
-  },
-  {
-    "id": "cue:133953",
-    "type": "cuelinks",
-    "source": "Sugar Cosmetics",
-    "categoryName": "Brand Offer",
-    "title": "Get Gorgeous FREE Gold Statement Clutch with Sugar Cosmetics",
-    "description": "Get FREE Gold Statement Clutch with your order today. Requires a minimum spend of Rs. 1999. Select from amazing makeup and beauty range. Apply the code to avail the offer.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "CLUTCH1999",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fcollections%2Fsling-clutch",
-    "postedAt": "2026-12-19T18:07:01.490Z"
   }
 ]
