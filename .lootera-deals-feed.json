@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GG9ZTCFG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "2-in-1 Penguin Slide for Kids with Basketball Hoop with Ball| Medium | Indoor & Outdoor | Safe for Boys & Girls | Age 2-4 Years | Easy As...",
+    "description": "",
+    "dealPrice": 1799,
+    "mrp": 5999,
+    "savings": 4200,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "6,065",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71nC0AIXhjL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GG9ZTCFG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T14:06:52.083Z"
+  },
+  {
     "id": "amz:B0C2D7QMKV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-OND7923L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FN87F535?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T17:51:57.064Z"
-  },
-  {
-    "id": "cue:133911",
-    "type": "cuelinks",
-    "source": "RealMe",
-    "categoryName": "Brand Offer",
-    "title": "Get Your realme 16 Pro 5G for Only Rs. 44,999!",
-    "description": "Purchase the realme 16 Pro 5G today for just Rs. 44,999! Enjoy all-day usage with a massive 7000mAh battery. This limited-time offer is too good to miss! Everyone can grab this deal. Shop now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbuy.realme.com%2Fin%2Fgoods%2F796",
-    "postedAt": "2026-12-19T17:37:00.362Z"
   }
 ]
