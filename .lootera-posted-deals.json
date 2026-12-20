@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B07MDGSP8F",
     "amz:B0H4MB7J19",
     "amz:B0FQPDGX5D",
     "amz:B083JXPXPZ",
@@ -599,9 +598,10 @@
     "amz:B0FLF44GTQ",
     "amz:B0F54GKQ38",
     "amz:B095YWP668",
-    "amz:B0F5GS19M1"
+    "amz:B0F5GS19M1",
+    "amz:B0BJ72WZQ7"
   ],
-  "categoryIndex": 0,
+  "categoryIndex": 1,
   "recentCuelinksBrands": [
     "Plum Goodness",
     "RealMe",

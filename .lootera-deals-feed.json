@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BJ72WZQ7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Noise Twist Round dial Smart Watch with Bluetooth Calling, 1.38&#34; TFT Display, up-to 7 Days Battery, 100+ Watch Faces, IP68, Heart Rat...",
+    "description": "",
+    "dealPrice": 1199,
+    "mrp": 4999,
+    "savings": 3800,
+    "discountPct": 76,
+    "rating": null,
+    "reviewCount": "59,027",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-vRq2ulOL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BJ72WZQ7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T09:37:02.081Z"
+  },
+  {
     "id": "amz:B0F5GS19M1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71LDQbpdJqL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G5PN6HHY?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T15:51:42.569Z"
-  },
-  {
-    "id": "cue:133960",
-    "type": "cuelinks",
-    "source": "Acer",
-    "categoryName": "Brand Offer",
-    "title": "Buy Acer Aspire 3 Laptop for Rs. 27999",
-    "description": "Don’t miss out on the Acer Aspire 3 laptop for only Rs. 27999! Ultra-thin build makes it ideal for travel. Comes with 8 GB DDR4 RAM, can go up to 16 GB. Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fstore.acer.com%2Fen-in%2Facer-aspire-3-intel-celeron-n4500-processor-windows-11-home-11-6-hd-29-46-cm-display-8-gb-ram-128-gb-ssd-blue-a311-45-1-kg-thin-and-light-laptop-bundled-with-infinity-vijay-course",
-    "postedAt": "2026-12-19T15:37:14.467Z"
   }
 ]
