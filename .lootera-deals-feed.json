@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G2GMN6Y6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "EvoFox Katana S Mini Wired Mechanical Keyboard | Hot-Swappable Silent Red Switches | 68-Key Compact Layout | Vivid Rainbow Backlighting |...",
+    "description": "",
+    "dealPrice": 1599,
+    "mrp": 2999,
+    "savings": 1400,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "760",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61wdrz1rzKL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G2GMN6Y6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-20T20:36:51.999Z"
+  },
+  {
     "id": "amz:B0HG123859",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71i4OGI35AL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CVS3V7MH?tag=looteradea0b5-21",
     "postedAt": "2026-12-19T21:52:03.197Z"
-  },
-  {
-    "id": "amz:B0GL8DLCMZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Paris Lea Collection Watch for Women with Square Dial, Crystal and Rose Gold Markers, Date Display and Silicone Strap",
-    "description": "",
-    "dealPrice": 1999,
-    "mrp": 3990,
-    "savings": 1991,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "122",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61dKmFnFqML._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GL8DLCMZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-19T21:36:52.343Z"
   }
 ]
