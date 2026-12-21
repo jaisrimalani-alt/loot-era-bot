@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DFC56YM1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Height Increase Insoles for Men & Women Soft 4-Layer Height Hoppers for Men Comfortable Breathable & Adjustable Height Insoles for Men Li...",
+    "description": "",
+    "dealPrice": 369,
+    "mrp": 999,
+    "savings": 630,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "953",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71PoGaTt13L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DFC56YM1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T06:07:27.598Z"
+  },
+  {
     "id": "amz:B0H5KCNZQH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71c5nszR1XL._SL1200_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CZXYPS3R?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T05:21:54.573Z"
-  },
-  {
-    "id": "amz:B0GTRHJYYF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "realme narzo 100 Lite 5G (Frost Silver,4GB+128GB) | 7000mAh Titan Battery | 4 Years, Zero Lag | 144 Hz Ultra Smooth Display | 6 nm Octa-c...",
-    "description": "",
-    "dealPrice": 15499,
-    "mrp": 27999,
-    "savings": 12500,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "554",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81vHnwGKVSL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GTRHJYYF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T05:07:09.412Z"
   }
 ]
