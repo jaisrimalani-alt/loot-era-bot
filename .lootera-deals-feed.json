@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CK2DD4RN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "THEMISTO 20 Watt Mini Hot Melt Glue Gun with 10 Glue Sticks for DIY Art and Crafts…",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 499,
+    "savings": 270,
+    "discountPct": 54,
+    "rating": null,
+    "reviewCount": "5,111",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61qlCHUcyRL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CK2DD4RN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T02:22:24.254Z"
+  },
+  {
     "id": "amz:B0FJMGWF5K",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41w0bll93vL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DTTPCZHM?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T02:37:09.108Z"
-  },
-  {
-    "id": "amz:B0FR58SSFP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "One94Store 3-in-1 LED Desk Lamp with Pen & Phone Holder – USB Rechargeable Study Lamp with Touch Sensor, 3 Light Modes, Eye Protection & ...",
-    "description": "",
-    "dealPrice": 379,
-    "mrp": 999,
-    "savings": 620,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "1,036",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61mrrwbnTnL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FR58SSFP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T02:21:51.190Z"
   }
 ]
