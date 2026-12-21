@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CT62NLBW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Vyb Runway Quartz Analog Rose Gold Dial Stainless Steel Strap Watch for Girls - FV60019WM01W",
+    "description": "",
+    "dealPrice": 1132,
+    "mrp": 1920,
+    "savings": 788,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "328",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61FYt44494L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CT62NLBW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T09:52:21.831Z"
+  },
+  {
     "id": "amz:B0GMX2S1L1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71UdDIKDlEL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FLF44GTQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T07:51:51.210Z"
-  },
-  {
-    "id": "amz:B0GTRXVQ8N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "realme narzo 100 Lite 5G (Frost Silver,4GB+64GB) | 7000mAh Titan Battery | 4 Years, Zero Lag | 144 Hz Ultra Smooth Display | 6 nm Octa-co...",
-    "description": "",
-    "dealPrice": 13999,
-    "mrp": 24999,
-    "savings": 11000,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "474",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81vHnwGKVSL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GTRXVQ8N?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T07:37:22.831Z"
   }
 ]
