@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134224",
+    "type": "cuelinks",
+    "source": "Just Herbs",
+    "categoryName": "Brand Offer",
+    "title": "Epic Offer Alert: Buy 3 Get 5 Free + Extra 5% Off at Just Herbs!",
+    "description": "Discover a treasure trove of Just Herbs beauty products! This offer is open to all beauty enthusiasts. Add 4 products to receive 2 free + a special gift! Plus, enjoy a 5% discount on UPI payments!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fcollections%2Fb2g2-new",
+    "postedAt": "2026-12-21T10:37:35.046Z"
+  },
+  {
     "id": "amz:B0CT62NLBW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51lYFOP2mUL._SL1080_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F54GKQ38?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T08:06:56.217Z"
-  },
-  {
-    "id": "amz:B0FLF44GTQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports Modes, IP68, HR, Sp...",
-    "description": "",
-    "dealPrice": 1099,
-    "mrp": 6999,
-    "savings": 5900,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "27,960",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71UdDIKDlEL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FLF44GTQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T07:51:51.210Z"
   }
 ]
