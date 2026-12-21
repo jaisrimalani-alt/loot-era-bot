@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F43VMBD7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Shoe Cleaning Multipack Wipes, Premium Sneaker Cleaner, Sneaker Cleaner Wipes, Travel-Friendly",
+    "description": "",
+    "dealPrice": 329,
+    "mrp": 599,
+    "savings": 270,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "555",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61k9LvQXjrL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F43VMBD7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T13:07:26.748Z"
+  },
+  {
     "id": "amz:B01DGVKBC6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/511a5xoskhL._SL1200_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D78Y3KRP?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T12:37:02.808Z"
-  },
-  {
-    "id": "amz:B0000TIIVE",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Men's Expedition Metal Field 39mm Watch",
-    "description": "",
-    "dealPrice": 3559,
-    "mrp": 6995,
-    "savings": 3436,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "5,117",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71gj9aIdDdL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0000TIIVE?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T11:52:38.719Z"
   }
 ]
