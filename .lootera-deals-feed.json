@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJM2NBWC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Red Tape Walking Shoes for Men in Grey | Walking Shoes",
+    "description": "",
+    "dealPrice": 995,
+    "mrp": 6299,
+    "savings": 5304,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "181",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ls1uivH3L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJM2NBWC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T07:07:06.543Z"
+  },
+  {
     "id": "amz:B0BW3RBC3K",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61cy8PNkiXL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HRNQXLMK?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T07:02:52.848Z"
-  },
-  {
-    "id": "amz:B0BBFCG66M",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "DesiDiya® 35 Feet Long LED Power Pixel Serial String Light, 360 Degree Light in Bulb | Copper Led Pixel String Light for Home Decoration,...",
-    "description": "",
-    "dealPrice": 99,
-    "mrp": 999,
-    "savings": 900,
-    "discountPct": 90,
-    "rating": null,
-    "reviewCount": "7,363",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71PJM4TO20L._SL1254_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BBFCG66M?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T06:51:54.645Z"
   }
 ]
