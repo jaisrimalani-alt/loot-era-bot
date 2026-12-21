@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GFLNQHGK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "ETSAP Premium Stainless Steel Gua Sha,Metal Gua Sha Facial Tool. Firm Face Muscles, Reduce Puffiness, Facial Tension, Helps Lymphatic Dra...",
+    "description": "",
+    "dealPrice": 148,
+    "mrp": 299,
+    "savings": 151,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "891",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51mYk6bW-JL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GFLNQHGK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T12:07:17.171Z"
+  },
+  {
     "id": "amz:B0H8P1NCMN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Zz+g49hvL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00CBRJ34E?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T10:07:17.586Z"
-  },
-  {
-    "id": "amz:B0H5C6STCH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Lenovo Tab Plus Gen 2 {Smartchoice} with JBL 9-unit Speaker System, Wifi only, 12.1\" 2.5K Display, 800nits Peak Brightness |8GB RAM + 256...",
-    "description": "",
-    "dealPrice": 32999,
-    "mrp": 63000,
-    "savings": 30001,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "40",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/714R0oe9c4L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H5C6STCH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T09:51:51.134Z"
   }
 ]
