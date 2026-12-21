@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H751H8RS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Xiaomi Power Bank 5i 20000mAh 67W Turbo Charging PD 3.0 & PPS|in-Built Cable|12 Layer Protection|Digital Display|Triple Output Ports|Supp...",
+    "description": "",
+    "dealPrice": 3499,
+    "mrp": 5999,
+    "savings": 2500,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "17,518",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51uahYFHZ5L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H751H8RS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T07:22:24.334Z"
+  },
+  {
     "id": "amz:B0HJM2NBWC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71-AwogLPqL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CVTJ9SZR?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T07:07:19.270Z"
-  },
-  {
-    "id": "amz:B0HRNQXLMK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Alternate Scents Liberal Lady Eau de Parfum for Women, 40ml | Premium French Fragrance | 30% Perfume Oil Concentration | Long Lasting Flo...",
-    "description": "",
-    "dealPrice": 340,
-    "mrp": 999,
-    "savings": 659,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "13",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61cy8PNkiXL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HRNQXLMK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T07:02:52.848Z"
   }
 ]
