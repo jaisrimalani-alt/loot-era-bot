@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B00M6P65ZQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Gala Stainless Steel Scrubber - 1 Piece for Kitchen Utensils Cleaning",
+    "description": "",
+    "dealPrice": 18,
+    "mrp": 40,
+    "savings": 22,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "3,891",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81zzun11mGL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B00M6P65ZQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T05:37:41.665Z"
+  },
+  {
     "id": "amz:B0GS2H9CFV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51MSC21w+bL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FJRH1BYH?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T04:51:52.484Z"
-  },
-  {
-    "id": "amz:B08RWR63JD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Sling Bag for Men & Women, Water Resistant Crossbody Messenger Bag with Adjustable Strap, Bottle Holder & Multiple Pockets, Shoulder Bag ...",
-    "description": "",
-    "dealPrice": 339,
-    "mrp": 899,
-    "savings": 560,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "2,022",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/91GJE5hsgDL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08RWR63JD?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T04:36:45.838Z"
   }
 ]
