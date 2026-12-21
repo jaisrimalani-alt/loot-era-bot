@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0GFLNQHGK",
-    "amz:B01DGVKBC6",
     "amz:B078XJ45KB",
     "amz:B0FNWNZZ1B",
     "amz:B0HBKYWGL3",
@@ -599,16 +597,18 @@
     "amz:B0GMX2S1L1",
     "amz:B0CT62NLBW",
     "cue:134224",
-    "cue:134226"
+    "cue:134226",
+    "amz:B0HFWWTZ1C",
+    "cue:134225"
   ],
-  "categoryIndex": 2,
+  "categoryIndex": 5,
   "recentCuelinksBrands": [
-    "World of Asaya",
     "World of Asaya",
     "World of Asaya",
     "Muscleblaze",
     "Just Herbs",
-    "Cashify"
+    "Cashify",
+    "Firstcry"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
