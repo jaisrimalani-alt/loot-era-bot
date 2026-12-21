@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G9MQKMRR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "AESTHETIC Women’s Shoulder Handbag | Elegant PU Leather Tote with Chain Strap | Stylish Daily Use Purse for Office, College & Casual Outi...",
+    "description": "",
+    "dealPrice": 248,
+    "mrp": 999,
+    "savings": 751,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "767",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61HmeRumd9L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G9MQKMRR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T15:22:30.865Z"
+  },
+  {
     "id": "amz:B0DFCGB2D6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61tfrifc32L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GN36R8HW?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T13:36:49.354Z"
-  },
-  {
-    "id": "amz:B0D9S9TV5Q",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Ambrane Magsafe Wireless 10000Mah Fast Charging Power Bank, Strong Magnet, Micro USB Input, 22.5W Output For Iphone 12 Above, Android & O...",
-    "description": "",
-    "dealPrice": 1566,
-    "mrp": 2999,
-    "savings": 1433,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "11,177",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/6199hEwNH6L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D9S9TV5Q?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T13:22:06.576Z"
   }
 ]
