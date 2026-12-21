@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BW3RBC3K",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Digital Sports Stylish Multifunctional Electronic LED Black Dial Wrist Watch for Men Boys -WCH78",
+    "description": "",
+    "dealPrice": 499,
+    "mrp": 1999,
+    "savings": 1500,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "1,933",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71CxgCKczdL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BW3RBC3K?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T06:52:24.579Z"
+  },
+  {
     "id": "amz:B0FSCS6592",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71PJM4TO20L._SL1254_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BBFCG66M?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T06:51:54.645Z"
-  },
-  {
-    "id": "amz:B0H4RXHMV6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Epson 003 Ink Original Black, Cyan, Yellow, Magenta Ink Bottles - Compatible with Printer L3110, L3150, L3250, L3252 L3115, L3116, L3101,...",
-    "description": "",
-    "dealPrice": 1245,
-    "mrp": 2999,
-    "savings": 1754,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "1,286",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81DQNEXI1+L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4RXHMV6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T06:36:54.543Z"
   }
 ]
