@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H5KCNZQH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Back Cover for Motorola Moto G37 Power 5G | Camera Protection Shockproof Soft Matte Silicone Bumper Case (Blue)",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "21,394",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61KjTA4pWCL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H5KCNZQH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T05:52:20.040Z"
+  },
+  {
     "id": "amz:B00M6P65ZQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81vHnwGKVSL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GTRHJYYF?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T05:07:09.412Z"
-  },
-  {
-    "id": "amz:B0FJRH1BYH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Zebronics 3 Pin Multiplug Travel Adapter With Universal Socket | 1440 Watts | 6 Amps | Compact & Durable Converter Plug for Travel, Home ...",
-    "description": "",
-    "dealPrice": 119,
-    "mrp": 399,
-    "savings": 280,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "1,894",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51MSC21w+bL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FJRH1BYH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T04:51:52.484Z"
   }
 ]
