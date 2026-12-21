@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01DGVKBC6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "FEDUS Cat6 Ethernet Cable, 10M High Speed 550MHZ / 10 Gigabit Speed UTP LAN Cable, Network Cable Internet Cable RJ45 Cable LAN Wire, Patc...",
+    "description": "",
+    "dealPrice": 289,
+    "mrp": 499,
+    "savings": 210,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "21,935",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81sGkqckhDL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01DGVKBC6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T12:52:25.114Z"
+  },
+  {
     "id": "cue:134236",
     "type": "cuelinks",
     "source": "Indian Gifts Portal",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71gj9aIdDdL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0000TIIVE?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T11:52:38.719Z"
-  },
-  {
-    "id": "amz:B0H4MB7J19",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "RERANT Wall Mounted Soap Holder Box with Lid and Pull-Out Drain Tray, Adhesive Wall Installation Soap Case with Hook, Bathroom Bar Soap S...",
-    "description": "",
-    "dealPrice": 169,
-    "mrp": 599,
-    "savings": 430,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "348",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51bIyLGKNEL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4MB7J19?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T10:51:49.923Z"
   }
 ]
