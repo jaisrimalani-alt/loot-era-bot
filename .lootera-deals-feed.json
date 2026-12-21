@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FPWWH55W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Mamaearth Ubtan Natural Glow Face Wash with Turmeric & Saffron for Tan Removal – 200 ml | Reduces Tan | Brightens Skin",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 549,
+    "savings": 250,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "58,977",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/514ozr0WPZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FPWWH55W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T16:52:05.242Z"
+  },
+  {
     "id": "amz:B0F7ZXG6Q2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81OZUJUO2-L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FS7N1DX1?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T14:37:03.863Z"
-  },
-  {
-    "id": "amz:B0GTRM9NQ7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "realme narzo 100 Lite 5G (Thunder Black,4GB+64GB) | 7000mAh Titan Battery | 4 Years, Zero Lag | 144 Hz Ultra Smooth Display | 6 nm Octa-c...",
-    "description": "",
-    "dealPrice": 13999,
-    "mrp": 24999,
-    "savings": 11000,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "479",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81VLfISX7NL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GTRM9NQ7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T14:22:30.726Z"
   }
 ]
