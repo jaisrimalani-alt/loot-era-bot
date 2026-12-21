@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HKN8CRKR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "HUMBLE® RGB LED Pocket Video Light for Mobile, Camera & Laptop – 3200K-6500K Bi-Color & RGB Modes, 0-100% Stepless Dimming, Clip & Camera...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 999,
+    "savings": 600,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "60",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61lOwvkZeoL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HKN8CRKR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T21:07:23.990Z"
+  },
+  {
     "id": "amz:B0FGVQBNSB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51PG0juxrEL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DR5T2DVP?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T16:52:24.391Z"
-  },
-  {
-    "id": "amz:B0HJ85P481",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Acer Aspire 3 (2026),AMD Ryzen 3 3200U, 8GB DDR4 RAM/256 SSD, 39.62 cm /15.6\" FHD IPS Display, Win 11Home, Silver, 1.7 Kg, A325-39, Thin ...",
-    "description": "",
-    "dealPrice": 36990,
-    "mrp": 79999,
-    "savings": 43009,
-    "discountPct": 54,
-    "rating": null,
-    "reviewCount": "3",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71EQK0z99+L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HJ85P481?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T16:36:52.085Z"
   }
 ]
