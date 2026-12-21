@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GPVB9MXT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Boldfit Massage Gun for Pain Relief Full Body Deep Tissue Muscle Massager with 4 Pro Heads, 6 Speed Levels & Type-C Charging with 3000mAh...",
+    "description": "",
+    "dealPrice": 799,
+    "mrp": 1499,
+    "savings": 700,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "257",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/618zrkQAVIL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GPVB9MXT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T19:07:36.783Z"
+  },
+  {
     "id": "amz:B0CFFWP1QS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lX714A8NL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HTJFGPWJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T16:22:28.503Z"
-  },
-  {
-    "id": "amz:B09W1B1M26",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Women Lightgreen Zip Top Sling Bag (66-7354)",
-    "description": "",
-    "dealPrice": 475,
-    "mrp": 990,
-    "savings": 515,
-    "discountPct": 52,
-    "rating": null,
-    "reviewCount": "533",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/716urAg+QYL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09W1B1M26?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T16:07:25.827Z"
   }
 ]
