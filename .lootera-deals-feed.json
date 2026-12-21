@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134226",
+    "type": "cuelinks",
+    "source": "Cashify",
+    "categoryName": "Brand Offer",
+    "title": "Christmas Sale at Cashify: Get Up to 70% Off on Refurbished Devices Today!",
+    "description": "Explore our collection of certified refurbished devices, offering great value and trusted performance. Buy now easily through the Cashify website or mobile site. Enjoy discounts of up to 70% on high-quality tech! This is",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.cashify.in%2Fbuy-refurbished-mobile-phones-sale",
+    "postedAt": "2026-12-21T11:07:44.681Z"
+  },
+  {
     "id": "cue:134224",
     "type": "cuelinks",
     "source": "Just Herbs",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61wP1+eh4+S._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B095YWP668?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T08:37:02.761Z"
-  },
-  {
-    "id": "amz:B0F54GKQ38",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Milton Rapid Electric Kettle 1.8L | 1500 Watts | Stainless Steel Hot Water portable Electric Kettle for Home, Office | Auto Shut-Off with...",
-    "description": "",
-    "dealPrice": 649,
-    "mrp": 1499,
-    "savings": 850,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "13,088",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51lYFOP2mUL._SL1080_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F54GKQ38?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T08:06:56.217Z"
   }
 ]
