@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DZ2YY9NC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Amazon Basics Unisex Faux Leather Watch Organizer Box with 6 Slots |Watch Organizer with Transparent Lid (Black)",
+    "description": "",
+    "dealPrice": 519,
+    "mrp": 1099,
+    "savings": 580,
+    "discountPct": 53,
+    "rating": null,
+    "reviewCount": "1,314",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/8162qBrd6ML._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DZ2YY9NC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T17:06:58.953Z"
+  },
+  {
     "id": "amz:B0FPWWH55W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71ve8iyJREL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FQ31P21Y?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T14:52:16.055Z"
-  },
-  {
-    "id": "amz:B0FS7N1DX1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "12-in-1 Tubeless Tyre Puncture Repair Kit for Cars & Bikes | Heavy-Duty T-Handle Tools & 10 High-Grip Repair Strips | with Plier, Solutio...",
-    "description": "",
-    "dealPrice": 308,
-    "mrp": 1250,
-    "savings": 942,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "2,373",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81OZUJUO2-L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FS7N1DX1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T14:37:03.863Z"
   }
 ]
