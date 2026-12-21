@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134236",
+    "type": "cuelinks",
+    "source": "Indian Gifts Portal",
+    "categoryName": "Brand Offer",
+    "title": "Treat Yourself to Irresistible Strawberry Cakes – From Rs. 395!",
+    "description": "Relish deliciously crafted strawberry cakes, perfect for any occasion. Grab your favorite cake starting at a sweet Rs. 395. Limited-time sweet deal—get yours now! Accessible to all dessert lovers!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.igp.com%2Fstrawberry-cakes",
+    "postedAt": "2026-12-21T12:37:43.047Z"
+  },
+  {
     "id": "cue:134237",
     "type": "cuelinks",
     "source": "Indian Gifts Portal",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51bIyLGKNEL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H4MB7J19?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T10:51:49.923Z"
-  },
-  {
-    "id": "amz:B01MTQ5M7B",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "ASIAN Wonder-13 Men's Running Shoe | Lightweight Sports Design, Soft Cushioning, Reliable Grip for Casual, Travel & Gym",
-    "description": "",
-    "dealPrice": 567,
-    "mrp": 999,
-    "savings": 432,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "115,013",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61utX8kBDlL._SL1100_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01MTQ5M7B?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T10:36:57.051Z"
   }
 ]
