@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CFFWP1QS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Endurance Series Analog-Digital Wrist Watches for Men CT9105",
+    "description": "",
+    "dealPrice": 998,
+    "mrp": 6999,
+    "savings": 6001,
+    "discountPct": 86,
+    "rating": null,
+    "reviewCount": "3,686",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61AmbQ9vg0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CFFWP1QS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T18:52:19.162Z"
+  },
+  {
     "id": "amz:B0GLH6M7DL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/716urAg+QYL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09W1B1M26?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T16:07:25.827Z"
-  },
-  {
-    "id": "amz:B0FN7ZQ16J",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics 2.5\" SSD/HDD Enclosure, Max. 4TB Storage, Upto 5Gbps Transfer Speed, Tool-Free Slide Design, USB to Micro B Connector, Windows,...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 1299,
-    "savings": 1000,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "2,372",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61yYxfezonL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FN7ZQ16J?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T15:51:52.653Z"
   }
 ]
