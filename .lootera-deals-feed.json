@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FSCS6592",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics Type C to HDMI Cable, 4K @ 60Hz | 1080p @ 240Hz, 18Gbps Data Transfer, 3D Compatible, 1M (3.2ft) Braided Cable, for Laptop, Mob...",
+    "description": "",
+    "dealPrice": 699,
+    "mrp": 2999,
+    "savings": 2300,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rEL7aZbhL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FSCS6592?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T06:37:20.914Z"
+  },
+  {
     "id": "amz:B0HTBXF2VW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81DQNEXI1+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H4RXHMV6?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T06:36:54.543Z"
-  },
-  {
-    "id": "amz:B0FPR25FS4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "BLACK OLIVE® Portable Cordless Heating Pad for Menstrual Cramps Relief, for Stomach, 3-Speed Temperature Adjustment and 4-Speed Massage M...",
-    "description": "",
-    "dealPrice": 549,
-    "mrp": 1999,
-    "savings": 1450,
-    "discountPct": 73,
-    "rating": null,
-    "reviewCount": "30,736",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71kc9YXQJ7L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FPR25FS4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T06:07:01.710Z"
   }
 ]
