@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GSZYK89P",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "UNBREAKcable 27W Type C to Lightning Cable (MFi Certified), PD Fast Charging Cable for iPhone 14/13/12/11/XR/XS/X (Pro Max), iPad, Extra ...",
+    "description": "",
+    "dealPrice": 349,
+    "mrp": 798,
+    "savings": 449,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "14,074",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/611ubdgY-1L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GSZYK89P?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T17:37:32.287Z"
+  },
+  {
     "id": "amz:B0DZ2YY9NC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/91dZ2Es-1zL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CXPY1X7G?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T15:06:46.521Z"
-  },
-  {
-    "id": "amz:B0FQ31P21Y",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Kids Edition 3D Face Digital Watch for Kids with Disco Lights & Music",
-    "description": "",
-    "dealPrice": 275,
-    "mrp": 1499,
-    "savings": 1224,
-    "discountPct": 82,
-    "rating": null,
-    "reviewCount": "220",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71ve8iyJREL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FQ31P21Y?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T14:52:16.055Z"
   }
 ]
