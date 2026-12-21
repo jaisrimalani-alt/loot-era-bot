@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FWR5HMJK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "RECLUSE 12 PCS Highlighter Pastel Pen Marker Pastel Assorted Colours, Aesthetic Marker Pens Highlighter Set, Perfect for Diary or Noteboo...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 499,
+    "savings": 300,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "289",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61xKh05eooL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FWR5HMJK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T07:36:53.130Z"
+  },
+  {
     "id": "amz:B0H751H8RS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61GqpD8mdgL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DH6L1DGG?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T07:21:48.891Z"
-  },
-  {
-    "id": "amz:B0CVTJ9SZR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Daisy Collection | Stone Studded Dial with Designer Stone Studded Bracelet Chain Analog Watch for Women & Girls",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 1999,
-    "savings": 1700,
-    "discountPct": 85,
-    "rating": null,
-    "reviewCount": "665",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71-AwogLPqL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CVTJ9SZR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T07:07:19.270Z"
   }
 ]
