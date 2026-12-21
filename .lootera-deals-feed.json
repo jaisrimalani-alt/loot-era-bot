@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GCN4N1RW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Amazon Basics Waterproof Top Load Fully Automatic Washing Machine Cover for 6 kg, 6.5 kg, 7kg & 7.5 kg (Grey) - 59 x 59 x 86 cms",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 599,
+    "savings": 300,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "4,103",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81xrg1J-UKL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GCN4N1RW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T18:22:29.540Z"
+  },
+  {
     "id": "amz:B0GL1VW19T",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lX714A8NL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HTJCHN1X?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T15:37:06.409Z"
-  },
-  {
-    "id": "amz:B0CCM8L54V",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Zulaxy Photo Frame Hooks for Wall Without Drilling, 10 Pack Self Adhesive Hooks for Wall Heavy Duty Strong Nail Free for Hanging Photo Fr...",
-    "description": "",
-    "dealPrice": 248,
-    "mrp": 1299,
-    "savings": 1051,
-    "discountPct": 81,
-    "rating": null,
-    "reviewCount": "11,843",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61WnmpLwAQL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CCM8L54V?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T15:21:59.262Z"
   }
 ]
