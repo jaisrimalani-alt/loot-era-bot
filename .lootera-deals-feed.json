@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FP2524H8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "OpenTech® Military-Grade Tempered Glass for iPhone 18 Pro / 17 Pro with Edge to Edge Coverage - Case Friendly, Anti-scratch and Bubble fr...",
+    "description": "",
+    "dealPrice": 298,
+    "mrp": 999,
+    "savings": 701,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "69,929",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/714rXxBjkeL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FP2524H8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T02:37:15.821Z"
+  },
+  {
     "id": "amz:B0CK2DD4RN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61KtEoqw3TL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HK2GHWF7?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T02:51:50.866Z"
-  },
-  {
-    "id": "amz:B0DTTPCZHM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "DOVE MEN+CARE EXTRA FRESH ANTI-PERSPIRANT ROLL ON 50 ML | Provides 48-hour Protection from Odour |",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 249,
-    "savings": 100,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "337",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41w0bll93vL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DTTPCZHM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T02:37:09.108Z"
   }
 ]
