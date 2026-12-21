@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GL1VW19T",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Pigeon Instamami Automatic Noodle Maker with 6 Moulds | Cordless Type-C Idiyappam & Pasta Maker | Portable Handheld Noodle Press | Cream",
+    "description": "",
+    "dealPrice": 1899,
+    "mrp": 3495,
+    "savings": 1596,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "461",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/716ZNPnJKZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GL1VW19T?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T17:51:51.281Z"
+  },
+  {
     "id": "amz:B0GSZYK89P",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61WnmpLwAQL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CCM8L54V?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T15:21:59.262Z"
-  },
-  {
-    "id": "amz:B0CXPY1X7G",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Water-Resistant Sling Bag for Men with 1 Year Warranty | Stylish Crossbody & Messenger Bag | Compact Office & Travel Side Bag | Waterproo...",
-    "description": "",
-    "dealPrice": 349,
-    "mrp": 899,
-    "savings": 550,
-    "discountPct": 61,
-    "rating": null,
-    "reviewCount": "1,349",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/91dZ2Es-1zL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CXPY1X7G?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T15:06:46.521Z"
   }
 ]
