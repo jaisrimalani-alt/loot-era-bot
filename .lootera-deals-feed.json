@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F7ZXG6Q2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "XFX Swift AMD Radeon RX 9060XT OC Gaming Edition with 8GB GDDR6 HDMI 2xDP, AMD RDNA 4 RX-96TSW8GBA",
+    "description": "",
+    "dealPrice": 20420,
+    "mrp": 38799,
+    "savings": 18379,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "105",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lgiTy76uL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F7ZXG6Q2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T16:37:30.363Z"
+  },
+  {
     "id": "amz:B0GCNF4KXH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81VLfISX7NL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GTRM9NQ7?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T14:22:30.726Z"
-  },
-  {
-    "id": "amz:B0GG9ZTCFG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "2-in-1 Penguin Slide for Kids with Basketball Hoop with Ball| Medium | Indoor & Outdoor | Safe for Boys & Girls | Age 2-4 Years | Easy As...",
-    "description": "",
-    "dealPrice": 1799,
-    "mrp": 5999,
-    "savings": 4200,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "6,065",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71nC0AIXhjL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GG9ZTCFG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T14:06:52.083Z"
   }
 ]
