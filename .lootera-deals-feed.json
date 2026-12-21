@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJW2T2Y5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "OnePlus N6x | 6GB+128GB | Burgundy Red | 7000mAh Battery | Power for Days | Smooth 120Hz Display | Largest 5300mm2 Cooling System | Milit...",
+    "description": "",
+    "dealPrice": 21997,
+    "mrp": 30999,
+    "savings": 9002,
+    "discountPct": 29,
+    "rating": null,
+    "reviewCount": "341",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61rbuaZn+AL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJW2T2Y5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T01:52:09.903Z"
+  },
+  {
     "id": "amz:B0B1QC1LGB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61zroMjd9FL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0B9LDCX89?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T02:06:48.216Z"
-  },
-  {
-    "id": "amz:B0GX52LD7V",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Visio World VW 109 cm (43 Inches) SmartChoice Spectra Series Full HD Smart QLED Android TV VW43AQ3",
-    "description": "",
-    "dealPrice": 15499,
-    "mrp": 29999,
-    "savings": 14500,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "18,134",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/817R+GUhSXL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GX52LD7V?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T01:52:39.232Z"
   }
 ]
