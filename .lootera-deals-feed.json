@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BRL22YLB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "YOHO Drizzle Soft Slippers for Women, Mild Acupressure, Lightweight, Anti Skid & Slip, Diabetic Footwear for Woman, Home Wear Bathroom Ch...",
+    "description": "",
+    "dealPrice": 559,
+    "mrp": 1499,
+    "savings": 940,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "4,342",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BRL22YLB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T14:51:58.463Z"
+  },
+  {
     "id": "amz:B0DWLXNY1Z",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71MuxW2JiwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GWPZ5TSL?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T13:13:06.594Z"
-  },
-  {
-    "id": "amz:B0BTPKF5B1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Shoe Wipes (80 + 80 Wipes) Sneaker Wipes Instant Sneaker Cleaner Shoe Cleaning Wipes Sneaker Wipes for Shoes Quick Remove Dirt Stain Shoe...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 999,
-    "savings": 700,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "1,643",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71nVS0gocwL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BTPKF5B1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T13:07:41.906Z"
   }
 ]
