@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09DPZFXMQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Premium Series Analog-Digital Wrist Watches for Men CT_IGP",
+    "description": "",
+    "dealPrice": 998,
+    "mrp": 3999,
+    "savings": 3001,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "1,507",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71RlAIwzj5L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09DPZFXMQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T04:36:50.289Z"
+  },
+  {
     "id": "amz:B0GQV895L5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71v8tUFsZgL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HHFYFL7G?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T04:07:04.571Z"
-  },
-  {
-    "id": "amz:B0GS9829TX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Mamaearth Vitamin C Daily Glow Light Moisturizing Cream with Turmeric & Vitamin C for Skin Brightening - 50 g | 24 Hrs Long-lasting Moist...",
-    "description": "",
-    "dealPrice": 129,
-    "mrp": 258,
-    "savings": 129,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "2,380",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41KktkMdDSL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GS9829TX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T03:51:51.637Z"
   }
 ]
