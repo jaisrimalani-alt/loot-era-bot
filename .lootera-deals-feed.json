@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D78XSMSM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "pTron Bassbuds Astra in-Ear TWS Earbuds w/Stereo Sound, 50Hrs Playtime, Stereo Calls, Custom EQ, Mobile App, BTv5.3 Headphones, Touch Con...",
+    "description": "",
+    "dealPrice": 699,
+    "mrp": 2899,
+    "savings": 2200,
+    "discountPct": 76,
+    "rating": null,
+    "reviewCount": "4,613",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51n+XKUSplL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D78XSMSM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T04:07:18.106Z"
+  },
+  {
     "id": "amz:B0H3HTQKF8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/7145-Bby56L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2S6FRWS?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T03:36:57.768Z"
-  },
-  {
-    "id": "amz:B0D2R2MXXJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Samsung Original 25W USB Type-C Travel Adaptor Without Cable for Google Pixel, Xiaomi, Motorola, iPhone, Samsung Galaxy Tab S/A Series, G...",
-    "description": "",
-    "dealPrice": 407,
-    "mrp": 1699,
-    "savings": 1292,
-    "discountPct": 76,
-    "rating": null,
-    "reviewCount": "26,499",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/512UVkoMMEL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D2R2MXXJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T03:22:30.587Z"
   }
 ]
