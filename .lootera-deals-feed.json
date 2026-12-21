@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HF4QPR6C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ZEBRONICS Buddy 150 Portable Party Speaker, 40W, Dual 10.16cm Drivers, RGB",
+    "description": "",
+    "dealPrice": 2699,
+    "mrp": 7999,
+    "savings": 5300,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "962",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/817I-puBX6L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HF4QPR6C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T14:21:54.876Z"
+  },
+  {
     "id": "amz:B0F43VMBD7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Zf9uUp+GL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07XCM6T4N?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T12:51:50.516Z"
-  },
-  {
-    "id": "amz:B0D78Y3KRP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "pTron Bassbuds Astra in-Ear TWS Earbuds w/Stereo Sound, 50Hrs Playtime, Stereo Calls, Custom EQ, Mobile App, BTv5.3 Headphones, Touch Con...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 2899,
-    "savings": 2300,
-    "discountPct": 79,
-    "rating": null,
-    "reviewCount": "4,611",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/511a5xoskhL._SL1200_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D78Y3KRP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T12:37:02.808Z"
   }
 ]
