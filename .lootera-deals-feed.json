@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FGVQBNSB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Portronics Bubble 3.0 Wireless Keyboard with Bluetooth + 2.4 GHz USB Receiver, Rechargeable Battery, Dual Height Adjustment, Multimedia H...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 2999,
+    "savings": 2000,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "2,797",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71z+UvKRg8L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FGVQBNSB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-21T19:22:07.443Z"
+  },
+  {
     "id": "amz:B0GPVB9MXT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71EQK0z99+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HJ85P481?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T16:36:52.085Z"
-  },
-  {
-    "id": "amz:B0HTJFGPWJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "vivo V80 FE 5G (Canyon Red, 8GB RAM, 256GB Storage) with No Cost EMI/Additional Exchange Offers",
-    "description": "",
-    "dealPrice": 59999,
-    "mrp": 104999,
-    "savings": 45000,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71lX714A8NL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HTJFGPWJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T16:22:28.503Z"
   }
 ]
