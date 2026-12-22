@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GMJMS5DG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "TEX-RO Small Dish Drying Rack with Drainer Tray | Stainless Steel Vessel Drainer Basket for Kitchen | Utensils Drying Rack with Spout | B...",
+    "description": "",
+    "dealPrice": 496,
+    "mrp": 999,
+    "savings": 503,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "4,312",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ddbx5sbTL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GMJMS5DG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T12:37:16.035Z"
+  },
+  {
     "id": "amz:B0HBKYWGL3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71kw7Pk0pAL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FB8VST2G?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T22:36:57.043Z"
-  },
-  {
-    "id": "amz:B0FL7Q3H3W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Wolvesden Unisex Woolen Winter Slippers | Fluffy Anti-Slip Indoor Slides | Size 4–8 (Multicolor)",
-    "description": "",
-    "dealPrice": 274,
-    "mrp": 999,
-    "savings": 725,
-    "discountPct": 73,
-    "rating": null,
-    "reviewCount": "201",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61H+r6XCNrL._SL1170_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FL7Q3H3W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T22:22:18.277Z"
   }
 ]
