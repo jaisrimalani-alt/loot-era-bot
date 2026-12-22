@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134260",
+    "type": "cuelinks",
+    "source": "Just Herbs",
+    "categoryName": "Brand Offer",
+    "title": "Just Herbs Clearance Sale | Discover Beauty at Rs. 9",
+    "description": "Enjoy fabulous cosmetics starting at just Rs. 9! Explore lipsticks, bronzers, face washes, and other essentials. Limited period offer. Don’t wait, shop while supplies last!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fcollections%2Flimited-time-deal",
+    "postedAt": "2026-12-22T07:07:41.912Z"
+  },
+  {
     "id": "cue:134264",
     "type": "cuelinks",
     "source": "Just Herbs",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71OPHdVDFEL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FCYQJF3G?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T19:07:05.612Z"
-  },
-  {
-    "id": "amz:B0G5PH7QLV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "NIVEA Derma Control Eventone, 0% Alcohol, Pure Hyaluron & VitC Underarm Deo SprayWomen 150ml | Fresh, Pure Underarm Care for Women, Event...",
-    "description": "",
-    "dealPrice": 128,
-    "mrp": 299,
-    "savings": 171,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "74",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61KJb+gPb4L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G5PH7QLV?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T18:52:04.354Z"
   }
 ]
