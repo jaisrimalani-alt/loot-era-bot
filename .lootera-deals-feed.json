@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DP9MGDLC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Kids Edition 3D Cartoon Analog Watch with Lights | 3D Cartoon Character On Strap | for Kids",
+    "description": "",
+    "dealPrice": 207,
+    "mrp": 1299,
+    "savings": 1092,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "1,015",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71j4XCqQHDL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DP9MGDLC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T14:06:52.024Z"
+  },
+  {
     "id": "amz:B0H624K81D",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61OgTfk05PL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0B1QC1LGB?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T00:07:26.308Z"
-  },
-  {
-    "id": "amz:B08M4QF7V9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Deep Moisture Body Lotion |For Dry Skin | Cushion Soft Skin| With Ceramides Hyaluron Moisture Fillers 400ml",
-    "description": "",
-    "dealPrice": 278,
-    "mrp": 580,
-    "savings": 302,
-    "discountPct": 52,
-    "rating": null,
-    "reviewCount": "75,240",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51ik8kWsenL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08M4QF7V9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T23:07:26.037Z"
   }
 ]
