@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H5L55GJY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Havells 1000W Hair Dryer|Blow Dry for Men & Women|2 Temperature Settings|Travel Friendly|360° Radial Inlet| ThermoProtect Feature| HD1702",
+    "description": "",
+    "dealPrice": 697,
+    "mrp": 1295,
+    "savings": 598,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "4,443",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/7113mSeiT0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H5L55GJY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T10:22:13.761Z"
+  },
+  {
     "id": "cue:134279",
     "type": "cuelinks",
     "source": "MakeMyTrip (Hotels)",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61wdrz1rzKL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2GMN6Y6?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T20:36:51.999Z"
-  },
-  {
-    "id": "amz:B0HG123859",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "HAMMER Airflow Go Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voice Assistant...",
-    "description": "",
-    "dealPrice": 649,
-    "mrp": 2499,
-    "savings": 1850,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "3,650",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51wrQ-wXCtL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HG123859?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T20:22:28.041Z"
   }
 ]
