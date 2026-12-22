@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B086K654H9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Gwen Analogue Women's Watch (Gold Dial Womens Standard Colored)-Es4879 Gold Plated, Gold Strap - Gold-Plated",
+    "description": "",
+    "dealPrice": 7797,
+    "mrp": 12995,
+    "savings": 5198,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "963",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71GyfHYIR+L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B086K654H9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T20:37:23.801Z"
+  },
+  {
     "id": "amz:B0B34WJK3X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71RlAIwzj5L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09DPZFXMQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T04:36:50.289Z"
-  },
-  {
-    "id": "amz:B0GQV895L5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute Advansed Protein Shampoo with Coconut Milk & Rosemary | Up to 96% Hair Fall Reduction & up to 23X Hair Fall Control | Protein L...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 1299,
-    "savings": 900,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "1,453",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71GokoVb0-L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GQV895L5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T04:22:24.399Z"
   }
 ]
