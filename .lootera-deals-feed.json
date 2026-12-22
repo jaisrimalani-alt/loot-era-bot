@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D8GHRGCH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Women's Watch Chelsea Square Dial",
+    "description": "",
+    "dealPrice": 2430,
+    "mrp": 5400,
+    "savings": 2970,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "608",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71QwHGSvM+L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D8GHRGCH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T15:37:35.143Z"
+  },
+  {
     "id": "amz:B0DP9MGDLC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61rbuaZn+AL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HJW2T2Y5?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T01:52:09.903Z"
-  },
-  {
-    "id": "amz:B0B1QC1LGB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Pikkme Samsung Galaxy A53 5G Back Cover Soft Matte Liquid Silicone TPU | Camera Protection | Shockproof Slim Back Case for Samsung Galaxy...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "21,392",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61OgTfk05PL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0B1QC1LGB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T00:07:26.308Z"
   }
 ]
