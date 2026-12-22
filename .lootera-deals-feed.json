@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FZC3ZJTC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Lifelong Rajdhani Trainset 53 Pcs Electric Toy Train for Kids, Track Set with Flashing RGB Lights, 2 AAA Battery Operated (Not Included),...",
+    "description": "",
+    "dealPrice": 529,
+    "mrp": 1599,
+    "savings": 1070,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "342",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lE0uIBSoL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FZC3ZJTC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T16:37:19.427Z"
+  },
+  {
     "id": "amz:B0D8GHRGCH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Mq8-H4I3L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FJMGWF5K?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T02:07:10.021Z"
-  },
-  {
-    "id": "amz:B0HJW2T2Y5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "OnePlus N6x | 6GB+128GB | Burgundy Red | 7000mAh Battery | Power for Days | Smooth 120Hz Display | Largest 5300mm2 Cooling System | Milit...",
-    "description": "",
-    "dealPrice": 21997,
-    "mrp": 30999,
-    "savings": 9002,
-    "discountPct": 29,
-    "rating": null,
-    "reviewCount": "341",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61rbuaZn+AL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HJW2T2Y5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T01:52:09.903Z"
   }
 ]
