@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CP2H9X1B",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "E-COSMOS® Ice Face Roller Silicone Facial Cube for Eyes Neck Massage Remove Dark Circle Pore Shrink Face Beauty Skin Care Ice Mould Kitch...",
+    "description": "",
+    "dealPrice": 49,
+    "mrp": 199,
+    "savings": 150,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "985",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71OFWcktniL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CP2H9X1B?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T05:07:21.921Z"
+  },
+  {
     "id": "amz:B0GVMS5LW1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Vz7+rNAxL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H3BXLJ3T?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T18:22:08.730Z"
-  },
-  {
-    "id": "amz:B0BTTNR391",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "LEDO Men's and Women's Watch Box Holder Organizer Case In 12 Slots of watches In PU Leather with Black & Gray",
-    "description": "",
-    "dealPrice": 782,
-    "mrp": 2399,
-    "savings": 1617,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "6,094",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/815s2tmyNkL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BTTNR391?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T18:06:53.625Z"
   }
 ]
