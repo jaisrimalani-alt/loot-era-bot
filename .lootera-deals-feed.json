@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HKY1SS74",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "KROYWEN Eye Washer Cups for Daily Eye Cleaning - Eye Wash Cup with Pump, Netra Shuddhi Cup, Portable Eyewash Cup for Eye Wash, Dust and D...",
+    "description": "",
+    "dealPrice": 99,
+    "mrp": 499,
+    "savings": 400,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "72",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71qbRKvVhWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HKY1SS74?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T04:07:15.361Z"
+  },
+  {
     "id": "amz:B09RWYBVYG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71RJYzbKRrL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8P895HL?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T17:51:17.980Z"
-  },
-  {
-    "id": "amz:B0HTJ51DK4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "vivo V80 FE 5G (Mist Green, 8GB RAM, 256GB Storage) with No Cost EMI/Additional Exchange Offers",
-    "description": "",
-    "dealPrice": 59999,
-    "mrp": 104999,
-    "savings": 45000,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71gsA+osMzL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HTJ51DK4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T17:37:09.293Z"
   }
 ]
