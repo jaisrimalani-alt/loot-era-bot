@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134291",
+    "type": "cuelinks",
+    "source": "Kapiva",
+    "categoryName": "Brand Offer",
+    "title": "Enjoy Up to 40% OFF Kapiva Products + Additional 10% Savings!",
+    "description": "Take advantage of massive savings of up to 70% on selected items! Get an instant 40% off on all your Kapiva favorites. Claim an extra 10% discount for even more savings. This limited-time deal is waiting for you—shop now",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "CART10",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fkapiva.in%2F",
+    "postedAt": "2026-12-22T11:07:29.419Z"
+  },
+  {
     "id": "cue:134290",
     "type": "cuelinks",
     "source": "Pepe Jeans",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/816eXKgDfIL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BNHD7MM3?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T21:06:58.989Z"
-  },
-  {
-    "id": "amz:B0DG3253XC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Cetaphil Baby Mild Cleansing Bar for Newborns & Babies 4 x 100 gm | With Shea Butter, Avocado Oil & Olive Oil | Gentle, Hypoallergenic, P...",
-    "description": "",
-    "dealPrice": 484,
-    "mrp": 850,
-    "savings": 366,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "4,078",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Lyk57F3QL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DG3253XC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T20:54:44.283Z"
   }
 ]
