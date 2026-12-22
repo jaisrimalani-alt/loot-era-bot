@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GDN67K5X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Wall Mounted Kitchen Utensil Hanger with Adhesive Hooks | Heavy Duty Metal Spoon & Ladle Holder Rack | No Drilling Kitchen Organizer for ...",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 999,
+    "savings": 770,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "413",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/611-jyPuB3L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GDN67K5X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T17:07:26.110Z"
+  },
+  {
     "id": "amz:B0FY67CG6W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/714rXxBjkeL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FP2524H8?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T02:37:15.821Z"
-  },
-  {
-    "id": "amz:B0CK2DD4RN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "THEMISTO 20 Watt Mini Hot Melt Glue Gun with 10 Glue Sticks for DIY Art and Crafts…",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 499,
-    "savings": 270,
-    "discountPct": 54,
-    "rating": null,
-    "reviewCount": "5,111",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61qlCHUcyRL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CK2DD4RN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T02:22:24.254Z"
   }
 ]
