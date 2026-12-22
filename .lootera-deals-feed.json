@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134270",
+    "type": "cuelinks",
+    "source": "Just Herbs",
+    "categoryName": "Brand Offer",
+    "title": "Just Herbs Shaadi Glow Sale : Up to 75% Off + Freebies!",
+    "description": "Save up to 75% on a range of beauty and makeup items. Receive free gifts with every purchase. Plus, take an extra 5% off when you pay via UPI. Shop now and indulge in the glow!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fcollections%2Fall-products",
+    "postedAt": "2026-12-22T07:52:55.308Z"
+  },
+  {
     "id": "cue:134271",
     "type": "cuelinks",
     "source": "Just Herbs",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51vASaeUnxL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GDTRYXYF?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T19:37:06.351Z"
-  },
-  {
-    "id": "amz:B00J420JEC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "The Original Scrub Daddy - FlexTexture Sponge, Soft in Warm Water, Firm in Cold, Deep Cleaning, Dishwasher Safe, Multi-use, Scratch Free,...",
-    "description": "",
-    "dealPrice": 219,
-    "mrp": 499,
-    "savings": 280,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "3,299",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71lWC50vu-L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00J420JEC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T19:21:58.573Z"
   }
 ]
