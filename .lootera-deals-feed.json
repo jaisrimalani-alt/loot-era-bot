@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FNRV6X18",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "CP PLUS CP-E25Q 2MP Smart Wi-Fi CCTV Security Camera | AI Human Detection | Cloud Recording | Motion Tracking | STQC Certified | Privacy ...",
+    "description": "",
+    "dealPrice": 2499,
+    "mrp": 4800,
+    "savings": 2301,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "810",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41mPcGAUBFL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FNRV6X18?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T04:37:39.381Z"
+  },
+  {
     "id": "amz:B0HKY1SS74",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/614fZ-1+aQL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2H8SGPR?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T17:52:06.503Z"
-  },
-  {
-    "id": "amz:B0H8P895HL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "ASUS Vivobook 15 (2026),Intel Core 5 120U,(i5-14th Gen),Fingerprint Sensor,8GB RAM,512GB SSD,FHD,15.6\"(39.6 cm),Win 11,M365 Basic(1Y),Off...",
-    "description": "",
-    "dealPrice": 59990,
-    "mrp": 159990,
-    "savings": 100000,
-    "discountPct": 63,
-    "rating": null,
-    "reviewCount": "28",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71RJYzbKRrL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H8P895HL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T17:51:17.980Z"
   }
 ]
