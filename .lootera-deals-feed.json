@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G4RNDJF6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "DALUCI Set of 2 Metal Bathroom Corner Shelf Rack | No Drilling Self Adhesive Wall Mounted Storage Organizer for Bathroom & Kitchen | Rust...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 699,
+    "savings": 400,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "2,858",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81VF4kpZlwL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G4RNDJF6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T23:07:19.426Z"
+  },
+  {
     "id": "amz:B00H2ZDX00",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61KjTA4pWCL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H5KCNZQH?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T05:52:20.040Z"
-  },
-  {
-    "id": "amz:B00M6P65ZQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Gala Stainless Steel Scrubber - 1 Piece for Kitchen Utensils Cleaning",
-    "description": "",
-    "dealPrice": 18,
-    "mrp": 40,
-    "savings": 22,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "3,891",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81zzun11mGL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00M6P65ZQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T05:37:41.665Z"
   }
 ]
