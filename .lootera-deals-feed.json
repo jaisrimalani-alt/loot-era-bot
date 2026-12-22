@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B00DUCIK7U",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Decker Brown Watch",
+    "description": "",
+    "dealPrice": 5397,
+    "mrp": 8995,
+    "savings": 3598,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "4,325",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81DEF+TfCTL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B00DUCIK7U?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T19:21:50.562Z"
+  },
+  {
     "id": "amz:B0HGLS1XZL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51n+XKUSplL._SL1200_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D78XSMSM?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T04:07:18.106Z"
-  },
-  {
-    "id": "amz:B0H3HTQKF8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "4 SQMM White 90M House Wiring Cable Copper Wire",
-    "description": "",
-    "dealPrice": 1631,
-    "mrp": 3899,
-    "savings": 2268,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "95",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Isjwd1GAL._SL1470_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H3HTQKF8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T03:51:55.018Z"
   }
 ]
