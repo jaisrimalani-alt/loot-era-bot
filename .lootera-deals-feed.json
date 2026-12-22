@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07N8GRWTZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Tommy Hilfiger Joshua Polyester Unisex 15 Inch Laptop Backpack - Black | 21 Ltr Capacity| Padded & Adjustable Strap | Water Resistant | 3...",
+    "description": "",
+    "dealPrice": 1699,
+    "mrp": 3199,
+    "savings": 1500,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "3,786",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51dPV+Cx7zL._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07N8GRWTZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T23:22:28.084Z"
+  },
+  {
     "id": "amz:B0G4RNDJF6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71PoGaTt13L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DFC56YM1?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T06:07:27.598Z"
-  },
-  {
-    "id": "amz:B0H5KCNZQH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Pikkme Back Cover for Motorola Moto G37 Power 5G | Camera Protection Shockproof Soft Matte Silicone Bumper Case (Blue)",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "21,394",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61KjTA4pWCL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H5KCNZQH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T05:52:20.040Z"
   }
 ]
