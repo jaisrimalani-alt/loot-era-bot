@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H624K81D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Aqueria Fresh Underarm Brightening Roll On with 5.5% AHA BHA Pack of 3 | 48H Odour Control | Flora Fragrance with 2% Niacinamide | Multi ...",
+    "description": "",
+    "dealPrice": 296,
+    "mrp": 899,
+    "savings": 603,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "1,049",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DQq6IB2sL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H624K81D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T13:52:25.416Z"
+  },
+  {
     "id": "amz:B0DDQCB71F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51ik8kWsenL._SL1000_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08M4QF7V9?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T23:07:26.037Z"
-  },
-  {
-    "id": "amz:B0F63BY6LT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Kratos K9 Selfie Stick Tripod With Light, 67 inch /170CM Reinforced Tripod for Mobile Phone, Multi-Functional Bluetooth Long Selfie Stick...",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 2699,
-    "savings": 2100,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "1,571",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/617qw0QPA8L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F63BY6LT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T22:52:20.791Z"
   }
 ]
