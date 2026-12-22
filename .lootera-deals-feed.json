@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09RWYBVYG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Watch for Woman Round Studded Dial |Analogue Quartz Movemnet Ladies Watch|Long Battery Life|Stainless Steel Adjustable Bracelet Chain Str...",
+    "description": "",
+    "dealPrice": 499,
+    "mrp": 1499,
+    "savings": 1000,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "1,111",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61qYtv3izsL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09RWYBVYG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T03:21:52.396Z"
+  },
+  {
     "id": "amz:B07VKM2HR5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71gsA+osMzL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HTJ51DK4?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T17:37:09.293Z"
-  },
-  {
-    "id": "amz:B094VL1V76",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "TP-Link VIGI NVR1016H VIGI 16 Channel Network Video Recorder | H.265+ | 24/7 Continuous Recording | Real-Time Live View | Remote Monitori...",
-    "description": "",
-    "dealPrice": 5649,
-    "mrp": 13999,
-    "savings": 8350,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "112",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61KTvgVhrAL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B094VL1V76?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T17:21:47.634Z"
   }
 ]
