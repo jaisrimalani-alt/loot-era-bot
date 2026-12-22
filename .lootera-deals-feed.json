@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134279",
+    "type": "cuelinks",
+    "source": "MakeMyTrip (Hotels)",
+    "categoryName": "Brand Offer",
+    "title": "Grab 15% Discount on International Hotels Over ₹10,000 with Axis CC!",
+    "description": "Enjoy 15% off on select international hotel bookings. Plus, a flat 10% discount on all available hotels! Benefit from up to ₹20,000 in coupon savings! Don't miss out—secure your booking today!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "MMTAXISINTFEST",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fhotels%2F",
+    "postedAt": "2026-12-22T10:07:27.408Z"
+  },
+  {
     "id": "amz:B0DSHZLRQB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51wrQ-wXCtL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HG123859?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T20:22:28.041Z"
-  },
-  {
-    "id": "amz:B0CW2ZGN38",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Quarter Socks Pack of 3",
-    "description": "",
-    "dealPrice": 359,
-    "mrp": 599,
-    "savings": 240,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "1,483",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61ANtqWpoXL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CW2ZGN38?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T20:07:09.265Z"
   }
 ]
