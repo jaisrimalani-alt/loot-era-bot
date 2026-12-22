@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134261",
+    "type": "cuelinks",
+    "source": "Just Herbs",
+    "categoryName": "Brand Offer",
+    "title": "Treat Yourself to the New Jhalak Enriched Lipstick for Rs. 349 Only!",
+    "description": "Shop the newly launched Jhalak Enriched Lipstick for only Rs. 349. Select from 4 eye-catching shades that suit your mood. Your lips deserve this nourishing treat! Shop now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fproducts%2Fjhalak-enriched-lipstick",
+    "postedAt": "2026-12-22T06:37:38.166Z"
+  },
+  {
     "id": "amz:B0CP2H9X1B",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71maWXZscfL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B097JJ2CK6?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T18:36:54.290Z"
-  },
-  {
-    "id": "amz:B0H3BXLJ3T",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Noise New Launch ColorFit Pulse Air Smartwatch with BT Calling, 1.85\" TFT Display, Lightweight 45g Design, Heart Rate & Step Tracking, Mu...",
-    "description": "",
-    "dealPrice": 1199,
-    "mrp": 4999,
-    "savings": 3800,
-    "discountPct": 76,
-    "rating": null,
-    "reviewCount": "8,716",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Vz7+rNAxL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H3BXLJ3T?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T18:22:08.730Z"
   }
 ]
