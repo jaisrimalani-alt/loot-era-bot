@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134268",
+    "type": "cuelinks",
+    "source": "Just Herbs",
+    "categoryName": "Brand Offer",
+    "title": "Get 74% Off on Nourishing Powder Blush with Beetroot & Gotukola",
+    "description": "Enjoy 74% discount on our beloved Powder Blush. Available for only Rs. 99. Smooth, silky matte finish for that perfect look. Order now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fproducts%2Fnourishing-powder-blush-with-beetroot-and-gotukola",
+    "postedAt": "2026-12-22T08:07:44.887Z"
+  },
+  {
     "id": "cue:134270",
     "type": "cuelinks",
     "source": "Just Herbs",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Q2vCxG3ML._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H6RYY9GJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T19:52:00.185Z"
-  },
-  {
-    "id": "amz:B0GDTRYXYF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "HAMMER Airflow Neo Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voice Assistan...",
-    "description": "",
-    "dealPrice": 649,
-    "mrp": 2499,
-    "savings": 1850,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "3,650",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51vASaeUnxL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GDTRYXYF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T19:37:06.351Z"
   }
 ]
