@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GVMS5LW1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Noise MagSafe Wireless 10000mAh Built-in Stand Fast Charging Power Bank: 15W Wireless & 22W Wired Type-C Output, iPhone 12 & Above, Andro...",
+    "description": "",
+    "dealPrice": 1699,
+    "mrp": 2999,
+    "savings": 1300,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "2,421",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51llSmEwCpL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GVMS5LW1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T04:52:31.691Z"
+  },
+  {
     "id": "amz:B0FNRV6X18",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/815s2tmyNkL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BTTNR391?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T18:06:53.625Z"
-  },
-  {
-    "id": "amz:B0G2H8SGPR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Gel Heel cups Silicone Heel Pad for Heel Ankle Pain, Heel Spur Shoe Support Pad for Men and Women Shock Cushion Pad for Heels",
-    "description": "",
-    "dealPrice": 169,
-    "mrp": 499,
-    "savings": 330,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "1,555",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/614fZ-1+aQL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G2H8SGPR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T17:52:06.503Z"
   }
 ]
