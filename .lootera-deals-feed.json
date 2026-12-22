@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B00H2ZDX00",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "End of Season Dean Analog Off-White Dial Men's Watch - FS4867",
+    "description": "",
+    "dealPrice": 8697,
+    "mrp": 14495,
+    "savings": 5798,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "2,178",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/716EIp28NCL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B00H2ZDX00?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T22:51:50.951Z"
+  },
+  {
     "id": "amz:B0H7PVRGDG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81zzun11mGL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00M6P65ZQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T05:37:41.665Z"
-  },
-  {
-    "id": "amz:B0GS2H9CFV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Original FlRESTICK Remote Compatible with Amzn FLRE TV Stick 3rd Generation",
-    "description": "",
-    "dealPrice": 588,
-    "mrp": 2999,
-    "savings": 2411,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "15,457",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-C-pHNieL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GS2H9CFV?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T05:07:28.500Z"
   }
 ]
