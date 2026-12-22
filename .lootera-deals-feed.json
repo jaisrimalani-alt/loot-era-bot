@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DDQCB71F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Jupitor R2 Smart Watch, 1.38” TFT Display, 240 * 240 Pixel Resolution, SingleSync BT Calling, AI Voice Assistant, 100+ Sports Modes & Sma...",
+    "description": "",
+    "dealPrice": 1679,
+    "mrp": 3999,
+    "savings": 2320,
+    "discountPct": 58,
+    "rating": null,
+    "reviewCount": "707",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81j08Yyt1AL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DDQCB71F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T12:52:19.745Z"
+  },
+  {
     "id": "amz:B0GMJMS5DG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/617qw0QPA8L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F63BY6LT?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T22:52:20.791Z"
-  },
-  {
-    "id": "amz:B0FB8VST2G",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Robustt Heavy Duty Rubber Hand gloves - 1 Pair (Free Size, Multicolor) for Dishwashing, gardening, kitchen cleaning",
-    "description": "",
-    "dealPrice": 118,
-    "mrp": 249,
-    "savings": 131,
-    "discountPct": 53,
-    "rating": null,
-    "reviewCount": "3,667",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71kw7Pk0pAL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FB8VST2G?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T22:36:57.043Z"
   }
 ]
