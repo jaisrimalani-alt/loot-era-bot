@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134271",
+    "type": "cuelinks",
+    "source": "Just Herbs",
+    "categoryName": "Brand Offer",
+    "title": "Enjoy 53% Off Just Herbs Intense Oud Vanilla Now",
+    "description": "Get 53% discount on Just Herbs Intense Oud Vanilla. Yours for only Rs. 299. Immerse yourself in its sweet, floral, and citrusy fragrance. Order right away!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fproducts%2Fintense-oud-vanilla",
+    "postedAt": "2026-12-22T07:37:44.128Z"
+  },
+  {
     "id": "cue:134260",
     "type": "cuelinks",
     "source": "Just Herbs",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lWC50vu-L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00J420JEC?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T19:21:58.573Z"
-  },
-  {
-    "id": "amz:B0FCYQJF3G",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Women’s hamper Gift Set Wallet, Watch, Perfume | gifts for woman | birthday gifts for women | gift for Girlfriend | gift for wife | Chris...",
-    "description": "",
-    "dealPrice": 999,
-    "mrp": 1999,
-    "savings": 1000,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "465",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71OPHdVDFEL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FCYQJF3G?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T19:07:05.612Z"
   }
 ]
