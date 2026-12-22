@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134288",
+    "type": "cuelinks",
+    "source": "Pepe Jeans",
+    "categoryName": "Brand Offer",
+    "title": "Up to 70% Off + Plus Get an Extra 10% Off When You Grab 2 Items!",
+    "description": "Unlock savings of up to 70% on your favorite denim picks. Add 2 or more items to enjoy an extra 10% off your total! This hot deal won’t last long—seize it! For all customers, embrace the style revolution!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "BUY2GET10OFF",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.pepejeans.in%2F",
+    "postedAt": "2026-12-22T10:44:14.812Z"
+  },
+  {
     "id": "amz:B0H5L55GJY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uS1ig0TmL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FXG5SCZC?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T20:51:54.655Z"
-  },
-  {
-    "id": "amz:B0G2GMN6Y6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "EvoFox Katana S Mini Wired Mechanical Keyboard | Hot-Swappable Silent Red Switches | 68-Key Compact Layout | Vivid Rainbow Backlighting |...",
-    "description": "",
-    "dealPrice": 1599,
-    "mrp": 2999,
-    "savings": 1400,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "760",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61wdrz1rzKL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G2GMN6Y6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T20:36:51.999Z"
   }
 ]
