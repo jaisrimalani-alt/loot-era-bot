@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134290",
+    "type": "cuelinks",
+    "source": "Pepe Jeans",
+    "categoryName": "Brand Offer",
+    "title": "Flash Sale: Save Up to 70% + Extra Rs.250 Off Your Next Order",
+    "description": "Grab incredible discounts of up to 70% throughout the site. Get an additional Rs. 250 off on orders above Rs. 2,499. Offer valid only for prepaid transactions. Shop now and take advantage of this limited-time deal!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "250OFF2499",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.pepejeans.in%2F",
+    "postedAt": "2026-12-22T10:52:56.748Z"
+  },
+  {
     "id": "cue:134288",
     "type": "cuelinks",
     "source": "Pepe Jeans",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Lyk57F3QL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DG3253XC?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T20:54:44.283Z"
-  },
-  {
-    "id": "amz:B0FXG5SCZC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "BOB CAT Yellow Sticky Trap for Whiteflies & Aphids | Insect Catcher Pads for Home, Kitchen, Office & Agriculture | Pesticide Free, Non-To...",
-    "description": "",
-    "dealPrice": 282,
-    "mrp": 499,
-    "savings": 217,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "1,187",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61uS1ig0TmL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FXG5SCZC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T20:51:54.655Z"
   }
 ]
