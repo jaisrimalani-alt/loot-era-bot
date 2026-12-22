@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0FFBD2VLT",
     "amz:B0FH5NGWNY",
     "amz:B0GV3X3XH7",
     "amz:B0FY2G5SY9",
@@ -599,9 +598,10 @@
     "amz:B0C4PVS224",
     "cue:134289",
     "amz:B0BRY4RJKL",
-    "cue:134287"
+    "cue:134287",
+    "amz:B0HBKYWGL3"
   ],
-  "categoryIndex": 6,
+  "categoryIndex": 0,
   "recentCuelinksBrands": [
     "MakeMyTrip (Hotels)",
     "Pepe Jeans",
