@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DSHZLRQB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Ant Esports Prism Mouse Pad with Anti-fray Stitching, Waterproof Surface & Non-Slip Rubber Base with Stitched Edges Gaming Mouse Mat for ...",
+    "description": "",
+    "dealPrice": 79,
+    "mrp": 499,
+    "savings": 420,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "3,160",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71EAZQiRqzL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DSHZLRQB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-22T08:22:20.253Z"
+  },
+  {
     "id": "cue:134268",
     "type": "cuelinks",
     "source": "Just Herbs",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61ANtqWpoXL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CW2ZGN38?tag=looteradea0b5-21",
     "postedAt": "2026-12-20T20:07:09.265Z"
-  },
-  {
-    "id": "amz:B0H6RYY9GJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "LUMONY® Migraine Relief Cap for Headache & Migraine Pain | Hot & Cold Therapy Cooling Gel Mask | Sinus, Stress, Tension Relief Head Wrap ...",
-    "description": "",
-    "dealPrice": 304,
-    "mrp": 799,
-    "savings": 495,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "14,221",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Q2vCxG3ML._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H6RYY9GJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-20T19:52:00.185Z"
   }
 ]
