@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F6LXSHNH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "10 Pcs Dishcloths | 12x16 Inches | Bulk Cotton Kitchen Cleaning Dish Cloths | Scrubbing Wash Cloth Sets | Multipurpose Cloth | 100% Cotto...",
+    "description": "",
+    "dealPrice": 196,
+    "mrp": 700,
+    "savings": 504,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "1,154",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71aAtoJvYyL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F6LXSHNH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T07:37:06.071Z"
+  },
+  {
     "id": "cue:134334",
     "type": "cuelinks",
     "source": "ControlZ World",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61k9LvQXjrL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F43VMBD7?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T13:07:26.748Z"
-  },
-  {
-    "id": "amz:B01DGVKBC6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "FEDUS Cat6 Ethernet Cable, 10M High Speed 550MHZ / 10 Gigabit Speed UTP LAN Cable, Network Cable Internet Cable RJ45 Cable LAN Wire, Patc...",
-    "description": "",
-    "dealPrice": 289,
-    "mrp": 499,
-    "savings": 210,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "21,935",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81sGkqckhDL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01DGVKBC6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T12:52:25.114Z"
   }
 ]
