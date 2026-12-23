@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H62G2T4X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Aqueria Jumbo 200ml Face Wash For De-Tan & Brightening Vitamin C | With Lactic Acid & Niacinamide | Deep Cleansing Face Cleanser for Tan ...",
+    "description": "",
+    "dealPrice": 139,
+    "mrp": 749,
+    "savings": 610,
+    "discountPct": 81,
+    "rating": null,
+    "reviewCount": "1,075",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61HKmSgd3IL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H62G2T4X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T18:37:06.840Z"
+  },
+  {
     "id": "amz:B0FTT242GR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71EAZQiRqzL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DSHZLRQB?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T08:22:20.253Z"
-  },
-  {
-    "id": "cue:134268",
-    "type": "cuelinks",
-    "source": "Just Herbs",
-    "categoryName": "Brand Offer",
-    "title": "Get 74% Off on Nourishing Powder Blush with Beetroot & Gotukola",
-    "description": "Enjoy 74% discount on our beloved Powder Blush. Available for only Rs. 99. Smooth, silky matte finish for that perfect look. Order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fproducts%2Fnourishing-powder-blush-with-beetroot-and-gotukola",
-    "postedAt": "2026-12-22T08:07:44.887Z"
   }
 ]
