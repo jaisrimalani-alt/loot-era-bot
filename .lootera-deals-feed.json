@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HCN8TFJC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "ETSAP Magnetic Nose Strips for Breathing | Snoring Stopper for Men And Women | Nasal Strips for Breathing | Nasal Dilators For Breathing ...",
+    "description": "",
+    "dealPrice": 194,
+    "mrp": 440,
+    "savings": 246,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "99",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51K+sfLs8WL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HCN8TFJC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T15:52:43.472Z"
+  },
+  {
     "id": "amz:B0HDQ4GDWW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2F%3Fclick_id%3D6b2a1b86812946190484c567%26utm_campaign%3Dgeneric_495_20261222cl4uaypt7nxj%26utm_medium%3DAcloud_coupon%26utm_source%3DAcloud_affiliate",
     "postedAt": "2026-12-22T06:52:38.489Z"
-  },
-  {
-    "id": "cue:134261",
-    "type": "cuelinks",
-    "source": "Just Herbs",
-    "categoryName": "Brand Offer",
-    "title": "Treat Yourself to the New Jhalak Enriched Lipstick for Rs. 349 Only!",
-    "description": "Shop the newly launched Jhalak Enriched Lipstick for only Rs. 349. Select from 4 eye-catching shades that suit your mood. Your lips deserve this nourishing treat! Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fproducts%2Fjhalak-enriched-lipstick",
-    "postedAt": "2026-12-22T06:37:38.166Z"
   }
 ]
