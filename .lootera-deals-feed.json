@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H69P5YX6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Lifelong Stainless Steel Chai Maker | 1L Capacity, Self-Stirring Tea Pot for Spill-Free Brewing|Gas & Induction Friendly Chai Fountain| T...",
+    "description": "",
+    "dealPrice": 1999,
+    "mrp": 4999,
+    "savings": 3000,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "2",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/819Q0QYy-7L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H69P5YX6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T07:06:51.073Z"
+  },
+  {
     "id": "cue:134326",
     "type": "cuelinks",
     "source": "Beyoung",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.igp.com%2Fchristmas-decor",
     "postedAt": "2026-12-21T12:22:07.913Z"
-  },
-  {
-    "id": "amz:B078XJ45KB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Elevator Increased Insoles Shoe Lifts, Height Increasing Insole for MEN WOMEN, 6cm 2.36 Inches Adjustable Breathable Insoles- 1 Pair",
-    "description": "",
-    "dealPrice": 255,
-    "mrp": 599,
-    "savings": 344,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "2,829",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61bPwd6R+-L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B078XJ45KB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T12:22:06.561Z"
   }
 ]
