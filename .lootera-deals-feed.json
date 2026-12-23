@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07WMS7TWB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Pigeon Amaze Plus Electric Kettle 1.5 L, 1300 Watt, Stainless Steel Body with Auto Shut-off Feature Used for Boiling Water - (Silver)",
+    "description": "",
+    "dealPrice": 479,
+    "mrp": 1245,
+    "savings": 766,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "182,076",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51DGcy8eBCL._SL1080_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07WMS7TWB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T08:07:11.012Z"
+  },
+  {
     "id": "cue:134341",
     "type": "cuelinks",
     "source": "Firstcry",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BRL22YLB?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T14:51:58.463Z"
-  },
-  {
-    "id": "amz:B0DWLXNY1Z",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
-    "description": "",
-    "dealPrice": 2249,
-    "mrp": 4995,
-    "savings": 2746,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "199",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71LnFIFr0CL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DWLXNY1Z?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T14:37:25.000Z"
   }
 ]
