@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GFN87SXK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "PHILIPS 5W VION White LED Desk Light | 3-in-1 Study & Table Lamp | EyeComfort Technology | Adjustable Design | Energy Efficient LED Lamp ...",
+    "description": "",
+    "dealPrice": 598,
+    "mrp": 1170,
+    "savings": 572,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "522",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51343DtSvAL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GFN87SXK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T22:07:33.574Z"
+  },
+  {
     "id": "amz:B0BG8LZNYL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51AMGrSb7lL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0C4PVS224?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T11:37:09.166Z"
-  },
-  {
-    "id": "cue:134291",
-    "type": "cuelinks",
-    "source": "Kapiva",
-    "categoryName": "Brand Offer",
-    "title": "Enjoy Up to 40% OFF Kapiva Products + Additional 10% Savings!",
-    "description": "Take advantage of massive savings of up to 70% on selected items! Get an instant 40% off on all your Kapiva favorites. Claim an extra 10% discount for even more savings. This limited-time deal is waiting for you—shop now",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "CART10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fkapiva.in%2F",
-    "postedAt": "2026-12-22T11:07:29.419Z"
   }
 ]
