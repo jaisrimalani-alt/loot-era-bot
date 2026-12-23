@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HDQ4GDWW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Aqueria French Flora Underarm Brightening Roll On with 5.5% AHA BHA Pack of 3| 48H Odour Control | Flora Fragrance with 2% Niacinamide | ...",
+    "description": "",
+    "dealPrice": 298,
+    "mrp": 899,
+    "savings": 601,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "1,052",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51BrjK8tplL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HDQ4GDWW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T15:37:23.273Z"
+  },
+  {
     "id": "amz:B0HK8MJPTQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fproducts%2Fjhalak-enriched-lipstick",
     "postedAt": "2026-12-22T06:37:38.166Z"
-  },
-  {
-    "id": "amz:B0CP2H9X1B",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "E-COSMOS® Ice Face Roller Silicone Facial Cube for Eyes Neck Massage Remove Dark Circle Pore Shrink Face Beauty Skin Care Ice Mould Kitch...",
-    "description": "",
-    "dealPrice": 49,
-    "mrp": 199,
-    "savings": 150,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "985",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71OFWcktniL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CP2H9X1B?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T05:07:21.921Z"
   }
 ]
