@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CXDM32SW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Poze Quartz Analog Pink Dial Metal & Plastic Strap Watch for Women - SP80054KD01W",
+    "description": "",
+    "dealPrice": 1274,
+    "mrp": 2275,
+    "savings": 1001,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "418",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/811twt8PaFL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CXDM32SW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T09:21:49.460Z"
+  },
+  {
     "id": "amz:B0H7NSFNT6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61CWZmo9CnL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FHWVNVVK?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T15:52:30.764Z"
-  },
-  {
-    "id": "amz:B0G9MQKMRR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "AESTHETIC Women’s Shoulder Handbag | Elegant PU Leather Tote with Chain Strap | Stylish Daily Use Purse for Office, College & Casual Outi...",
-    "description": "",
-    "dealPrice": 248,
-    "mrp": 999,
-    "savings": 751,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "767",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61HmeRumd9L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G9MQKMRR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T15:22:30.865Z"
   }
 ]
