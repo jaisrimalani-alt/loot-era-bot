@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FBFXBYHL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Careforce Ortho Slippers for Men Daily Use, Soft EVA Cushioned Flip Flops & Sliders with Arch Support, Anti-Slip, Lightweight & Stylish C...",
+    "description": "",
+    "dealPrice": 249,
+    "mrp": 799,
+    "savings": 550,
+    "discountPct": 69,
+    "rating": null,
+    "reviewCount": "662",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXBYHL?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T11:07:07.595Z"
+  },
+  {
     "id": "cue:134355",
     "type": "cuelinks",
     "source": "Kindlife",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61AmbQ9vg0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CFFWP1QS?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T18:52:19.162Z"
-  },
-  {
-    "id": "amz:B0GLH6M7DL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "AULA F75 75% Wireless PBT Keycaps Mechanical Keyboard | Hot Swappable, Pre-lubed Linear Switches | RGB Backlit, 2.4GHz/Type-C/Bluetooth G...",
-    "description": "",
-    "dealPrice": 5799,
-    "mrp": 15999,
-    "savings": 10200,
-    "discountPct": 64,
-    "rating": null,
-    "reviewCount": "167",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61xWA14lObL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GLH6M7DL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T18:37:07.308Z"
   }
 ]
