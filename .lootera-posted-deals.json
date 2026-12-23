@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0GD7VF6T4",
-    "amz:B08LHTJTBB",
     "amz:B0DZTNY6YM",
     "amz:B0G6RFXVVG",
     "amz:B073P9RLWP",
@@ -599,16 +597,18 @@
     "amz:B0FC2Z19RX",
     "amz:B0CM92T73F",
     "amz:B0BQWG6VZC",
-    "cue:134316"
+    "cue:134316",
+    "amz:B0HCLSS8ZX",
+    "cue:134317"
   ],
-  "categoryIndex": 1,
+  "categoryIndex": 3,
   "recentCuelinksBrands": [
-    "Pepe Jeans",
     "Pepe Jeans",
     "Kapiva",
     "Pepe Jeans",
     "Pepe Jeans",
-    "Libas"
+    "Libas",
+    "R for Rabbit"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
