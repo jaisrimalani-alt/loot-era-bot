@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DB5XSKLJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Astor FS1 Pro Smart Watch, 1.97\" AMOLED Display, Bluetooth Calling, 100+ Sports Modes, SpO2 & Heart Rate Monitoring, Women's Health, IP68...",
+    "description": "",
+    "dealPrice": 2220,
+    "mrp": 4999,
+    "savings": 2779,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "2,190",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71BMeCVMZOL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DB5XSKLJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T19:37:04.811Z"
+  },
+  {
     "id": "amz:B0G26J9M73",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/7113mSeiT0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H5L55GJY?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T10:22:13.761Z"
-  },
-  {
-    "id": "cue:134279",
-    "type": "cuelinks",
-    "source": "MakeMyTrip (Hotels)",
-    "categoryName": "Brand Offer",
-    "title": "Grab 15% Discount on International Hotels Over ₹10,000 with Axis CC!",
-    "description": "Enjoy 15% off on select international hotel bookings. Plus, a flat 10% discount on all available hotels! Benefit from up to ₹20,000 in coupon savings! Don't miss out—secure your booking today!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "MMTAXISINTFEST",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fhotels%2F",
-    "postedAt": "2026-12-22T10:07:27.408Z"
   }
 ]
