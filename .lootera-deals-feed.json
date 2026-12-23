@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09GP6FBZT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "OpenTech® Military-Grade Premium Tempered Glass Screen Protector for iPhone 13/13 Pro / 14 / 16e / 17e with Edge to Edge Coverage - Case ...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 999,
+    "savings": 600,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "69,986",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/712dSDt3nOL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09GP6FBZT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T02:07:15.180Z"
+  },
+  {
     "id": "amz:B00M6P68NU",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71CxgCKczdL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BW3RBC3K?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T06:52:24.579Z"
-  },
-  {
-    "id": "amz:B0FSCS6592",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics Type C to HDMI Cable, 4K @ 60Hz | 1080p @ 240Hz, 18Gbps Data Transfer, 3D Compatible, 1M (3.2ft) Braided Cable, for Laptop, Mob...",
-    "description": "",
-    "dealPrice": 699,
-    "mrp": 2999,
-    "savings": 2300,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71rEL7aZbhL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FSCS6592?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T06:37:20.914Z"
   }
 ]
