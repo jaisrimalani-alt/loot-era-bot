@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HK8MJPTQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Aqueria B1G1 FREE Exfoliating Gel Peel Shot | Instant Tan & Dead Skin Removal | Niacinamide, Rice Water & Lactic Acid | Detan & Brighteni...",
+    "description": "",
+    "dealPrice": 395,
+    "mrp": 1998,
+    "savings": 1603,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "231",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71NNb3nCPjL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HK8MJPTQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T15:22:25.746Z"
+  },
+  {
     "id": "amz:B0BMJM7CFT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71OFWcktniL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CP2H9X1B?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T05:07:21.921Z"
-  },
-  {
-    "id": "amz:B0GVMS5LW1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Noise MagSafe Wireless 10000mAh Built-in Stand Fast Charging Power Bank: 15W Wireless & 22W Wired Type-C Output, iPhone 12 & Above, Andro...",
-    "description": "",
-    "dealPrice": 1699,
-    "mrp": 2999,
-    "savings": 1300,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "2,421",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51llSmEwCpL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GVMS5LW1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T04:52:31.691Z"
   }
 ]
