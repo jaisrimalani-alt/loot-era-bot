@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134327",
+    "type": "cuelinks",
+    "source": "Beyoung",
+    "categoryName": "Brand Offer",
+    "title": "Holiday Specials: Snag 50%-70% Off + Extra 15% Off Up to Rs. 300 Only at Beyoung!",
+    "description": "Take advantage of superb deals on fashionable trends and accessories. Enjoy discounts ranging from 50% to 70%! Plus, an extra 15% off up to Rs. 300 on orders that hit Rs. 1999. Hurry, this is valid for prepaid orders onl",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "XMAS15",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
+    "postedAt": "2026-12-23T06:37:36.258Z"
+  },
+  {
     "id": "amz:B0DZTNY6YM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/7107vv60uqL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8P1NCMN?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T11:52:32.394Z"
-  },
-  {
-    "id": "cue:134225",
-    "type": "cuelinks",
-    "source": "Firstcry",
-    "categoryName": "Brand Offer",
-    "title": "Celebrate with 50% Off on Exclusive Fashion Picks for Kids!",
-    "description": "Receive 50% off on select fashion items or the best available on-site discount! Exclusions apply to certain diaper brands—see details. Maximum discount up to Rs 5500 available this festive period. Claim your savings and",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "HMR50",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2Ftopoffers%3Fmoid%3D32471%26c%3DHMR50%26ref2%3Dtid34_MerchF_ROI_MOAS_Dec2026_combo9_ncl_seq9_d__HMR50%26ban_name_r%3DMerchF_ROI_MOAS_Dec2026%26hpos_r%3D9%26tmp_name_r%3Dtid34%26ban_seg_id_r%3DNA%26param11%3Dhomepage",
-    "postedAt": "2026-12-21T11:22:26.976Z"
   }
 ]
