@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BMJM7CFT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "DesiDiya Artificial Christmas Tree Xmas Pine Tree with Solid Metal Legs Perfect for Indoor and Outdoor Christmas Decoration 2 Ft (Pack of...",
+    "description": "",
+    "dealPrice": 392,
+    "mrp": 699,
+    "savings": 307,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "13",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71PPNtlQEcL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BMJM7CFT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T14:52:13.466Z"
+  },
+  {
     "id": "amz:B0FG2QT7H2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51llSmEwCpL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GVMS5LW1?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T04:52:31.691Z"
-  },
-  {
-    "id": "amz:B0FNRV6X18",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "CP PLUS CP-E25Q 2MP Smart Wi-Fi CCTV Security Camera | AI Human Detection | Cloud Recording | Motion Tracking | STQC Certified | Privacy ...",
-    "description": "",
-    "dealPrice": 2499,
-    "mrp": 4800,
-    "savings": 2301,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "810",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41mPcGAUBFL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FNRV6X18?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T04:37:39.381Z"
   }
 ]
