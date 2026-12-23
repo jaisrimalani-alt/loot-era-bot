@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D37LQZBY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Memory Foam Shoe Insoles, Elastic Shock Absorbing Height Increasing Sports Shoe Insoles For Men And Women Cuttable Soft Breathable Honeyc...",
+    "description": "",
+    "dealPrice": 328,
+    "mrp": 599,
+    "savings": 271,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "2,541",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71DcTqD0LXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D37LQZBY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T20:22:26.605Z"
+  },
+  {
     "id": "amz:B0H1J1CWNN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.pepejeans.in%2F",
     "postedAt": "2026-12-22T10:52:56.748Z"
-  },
-  {
-    "id": "cue:134288",
-    "type": "cuelinks",
-    "source": "Pepe Jeans",
-    "categoryName": "Brand Offer",
-    "title": "Up to 70% Off + Plus Get an Extra 10% Off When You Grab 2 Items!",
-    "description": "Unlock savings of up to 70% on your favorite denim picks. Add 2 or more items to enjoy an extra 10% off your total! This hot deal won’t last long—seize it! For all customers, embrace the style revolution!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "BUY2GET10OFF",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.pepejeans.in%2F",
-    "postedAt": "2026-12-22T10:44:14.812Z"
   }
 ]
