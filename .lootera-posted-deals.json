@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0FBFXBYHL",
-    "amz:B0G1T2GZP9",
     "amz:B06VX8YR6Q",
     "amz:B0DJBV4BCP",
     "amz:B0DZ2XKDCB",
@@ -599,15 +597,17 @@
     "amz:B0CXDN7V9N",
     "cue:134359",
     "amz:B0G5XYNDGL",
-    "cue:134356"
+    "cue:134356",
+    "amz:B0CJY4RL6Y",
+    "cue:134355"
   ],
-  "categoryIndex": 0,
+  "categoryIndex": 4,
   "recentCuelinksBrands": [
-    "Beyoung",
     "Beyoung",
     "ControlZ World",
     "Firstcry",
     "Kingdom Of White",
+    "Kindlife",
     "Kindlife"
   ],
   "postedSocialIds": [],
