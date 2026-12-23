@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FLXPZ77B",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics FHD USB Webcam, 30FPS, 2P2G Lens, 2.0MP CMOS Sensor, Auto-White Balance, Auto-Exposure, Privacy Shutter, Built-in Mic, for Team...",
+    "description": "",
+    "dealPrice": 1299,
+    "mrp": 2499,
+    "savings": 1200,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "667",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61q7GuSnqDL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FLXPZ77B?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T17:07:39.382Z"
+  },
+  {
     "id": "amz:B0G1T2GZP9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fproducts%2Fintense-oud-vanilla",
     "postedAt": "2026-12-22T07:37:44.128Z"
-  },
-  {
-    "id": "cue:134260",
-    "type": "cuelinks",
-    "source": "Just Herbs",
-    "categoryName": "Brand Offer",
-    "title": "Just Herbs Clearance Sale | Discover Beauty at Rs. 9",
-    "description": "Enjoy fabulous cosmetics starting at just Rs. 9! Explore lipsticks, bronzers, face washes, and other essentials. Limited period offer. Don’t wait, shop while supplies last!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fcollections%2Flimited-time-deal",
-    "postedAt": "2026-12-22T07:07:41.912Z"
   }
 ]
