@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0CSDNFGFB",
-    "amz:B0CXDN7V9N",
     "amz:B07WMS7TWB",
     "amz:B079H9VFRR",
     "amz:B09D8CXJ2Q",
@@ -599,15 +597,17 @@
     "cue:134317",
     "cue:134315",
     "amz:B0DZTNY6YM",
-    "cue:134327"
+    "cue:134327",
+    "amz:B08LHTJTBB",
+    "cue:134326"
   ],
-  "categoryIndex": 7,
+  "categoryIndex": 2,
   "recentCuelinksBrands": [
-    "Pepe Jeans",
     "Pepe Jeans",
     "Libas",
     "R for Rabbit",
     "Libas",
+    "Beyoung",
     "Beyoung"
   ],
   "postedSocialIds": [],
