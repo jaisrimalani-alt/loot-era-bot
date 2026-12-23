@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CXDN7V9N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "STRIFF World Map Extended Gaming Mouse Pad | Desk Mat - 800 x 300 x 2 mm",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 1299,
+    "savings": 1070,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "4,378",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61s6d6BxW4L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CXDN7V9N?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T09:52:13.747Z"
+  },
+  {
     "id": "amz:B0G2BZQNYY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/514ozr0WPZL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FPWWH55W?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T16:52:05.242Z"
-  },
-  {
-    "id": "amz:B0F7ZXG6Q2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "XFX Swift AMD Radeon RX 9060XT OC Gaming Edition with 8GB GDDR6 HDMI 2xDP, AMD RDNA 4 RX-96TSW8GBA",
-    "description": "",
-    "dealPrice": 20420,
-    "mrp": 38799,
-    "savings": 18379,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "105",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71lgiTy76uL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F7ZXG6Q2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T16:37:30.363Z"
   }
 ]
