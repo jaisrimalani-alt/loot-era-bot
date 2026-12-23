@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DB86NTG3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Reginald Men Apollo Face Wash for Men, 100g - Hydrating Face & Beard Wash with 8 Actives, Deep Cleansing, Acne & Tan Control, for Oily, C...",
+    "description": "",
+    "dealPrice": 399,
+    "mrp": 699,
+    "savings": 300,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "577",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41qf-3UG4JL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DB86NTG3?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T02:21:59.763Z"
+  },
+  {
     "id": "amz:B09GP6FBZT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61ls1uivH3L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HJM2NBWC?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T07:07:06.543Z"
-  },
-  {
-    "id": "amz:B0BW3RBC3K",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Digital Sports Stylish Multifunctional Electronic LED Black Dial Wrist Watch for Men Boys -WCH78",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 1999,
-    "savings": 1500,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "1,933",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71CxgCKczdL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BW3RBC3K?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T06:52:24.579Z"
   }
 ]
