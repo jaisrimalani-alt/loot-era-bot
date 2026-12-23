@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G1T2GZP9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Lunar Discovery Neo, 1.39\" (3.5 cm) Round HD Display, Premium Metallic Finish, Animated Watchfaces, 100+ Sports Mode, Bluetooth Call...",
+    "description": "",
+    "dealPrice": 1299,
+    "mrp": 6999,
+    "savings": 5700,
+    "discountPct": 81,
+    "rating": null,
+    "reviewCount": "22,358",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61frMaBqWgL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G1T2GZP9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T16:07:07.486Z"
+  },
+  {
     "id": "amz:B0HCN8TFJC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2Fcollections%2Flimited-time-deal",
     "postedAt": "2026-12-22T07:07:41.912Z"
-  },
-  {
-    "id": "cue:134264",
-    "type": "cuelinks",
-    "source": "Just Herbs",
-    "categoryName": "Brand Offer",
-    "title": "Flat 10% on Your Purchase at Just Herbs",
-    "description": "Get flat 10% off your order when you spend Rs. 499 or more. Select from beauty and makeup essentials. Join the journey to healthier skin. Order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "GET10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.justherbs.in%2F%3Fclick_id%3D6b2a1b86812946190484c567%26utm_campaign%3Dgeneric_495_20261222cl4uaypt7nxj%26utm_medium%3DAcloud_coupon%26utm_source%3DAcloud_affiliate",
-    "postedAt": "2026-12-22T06:52:38.489Z"
   }
 ]
