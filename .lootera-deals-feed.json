@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DGQNLJX7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "ZOUK Women's Office Essential Bag | Jute | Vegan Leather Handcrafted Tote Bag With Double Handle Shoulder Strap",
+    "description": "",
+    "dealPrice": 1585,
+    "mrp": 5465,
+    "savings": 3880,
+    "discountPct": 71,
+    "rating": null,
+    "reviewCount": "2,097",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-+y-5fJAL._SL1315_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DGQNLJX7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T09:36:57.652Z"
+  },
+  {
     "id": "amz:B0CXDM32SW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71B9Kz-L-NL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GCNF4KXH?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T16:07:27.292Z"
-  },
-  {
-    "id": "amz:B0FHWVNVVK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "HIKVISION Extreme 128GB microSDXC Memory Card Class 10, V30 | 92MB/s Read, 50MB/s Write Speed | Compitable with Smartphones, Camera, CCTV...",
-    "description": "",
-    "dealPrice": 1789,
-    "mrp": 4999,
-    "savings": 3210,
-    "discountPct": 64,
-    "rating": null,
-    "reviewCount": "1,344",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61CWZmo9CnL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FHWVNVVK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T15:52:30.764Z"
   }
 ]
