@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134359",
+    "type": "cuelinks",
+    "source": "Kingdom Of White",
+    "categoryName": "Brand Offer",
+    "title": "Unwrap Big Savings this Christmas: Buy 3 Shirts, Get 40% Off!",
+    "description": "Shop our festive lineup of men's shirts at unbeatable prices! Enjoy 40% off when you buy 3 or 20% off when you buy 2. No minimum spend required—every purchase counts! Don’t miss this chance to refresh your wardrobe. Act",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "WHITECHRISTMAS",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fkingdomofwhite.com%2Fcollections%2Fwhite-christmas-sale",
+    "postedAt": "2026-12-23T10:22:31.825Z"
+  },
+  {
     "id": "amz:B0CXDN7V9N",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/8162qBrd6ML._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DZ2YY9NC?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T17:06:58.953Z"
-  },
-  {
-    "id": "amz:B0FPWWH55W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Mamaearth Ubtan Natural Glow Face Wash with Turmeric & Saffron for Tan Removal – 200 ml | Reduces Tan | Brightens Skin",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 549,
-    "savings": 250,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "58,977",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/514ozr0WPZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FPWWH55W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T16:52:05.242Z"
   }
 ]
