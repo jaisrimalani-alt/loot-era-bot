@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134316",
+    "type": "cuelinks",
+    "source": "Libas",
+    "categoryName": "Brand Offer",
+    "title": "Get Up to 43% Off Libas Perfumes for Women",
+    "description": "Get up to 43% on women’s fragrances. Starting at only Rs. 849! Explore long-lasting, luxurious scents. Order now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Faccessories%3Ffilter.v.availability%3D1%26filter.p.m.custom.category%3DPerfume",
+    "postedAt": "2026-12-23T05:22:31.868Z"
+  },
+  {
     "id": "amz:B0BQWG6VZC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61FYt44494L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CT62NLBW?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T09:52:21.831Z"
-  },
-  {
-    "id": "amz:B0GMX2S1L1",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "BSB HOME Ultrasonic Quilted AC Comforter 220 GSM|Premium Microfiber Reversible All Season Blanket for Double Bed | Ultra Soft Lightweight...",
-    "description": "",
-    "dealPrice": 708,
-    "mrp": 1999,
-    "savings": 1291,
-    "discountPct": 65,
-    "rating": null,
-    "reviewCount": "1,183",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/816JktCJX1L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GMX2S1L1?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T07:51:51.595Z"
   }
 ]
