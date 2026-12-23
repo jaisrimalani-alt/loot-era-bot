@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H8PRXFLY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Nothing Phone (4b) 5G (White, 8GB RAM, 128GB Storage) | Snapdragon 6 Gen 4 Octa-Core Processor | 50MP + 8MP Dual Rear Camera | 16MP Front...",
+    "description": "",
+    "dealPrice": 32577,
+    "mrp": 54999,
+    "savings": 22422,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "223",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51gtdr2AaoL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H8PRXFLY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T11:37:08.081Z"
+  },
+  {
     "id": "amz:B0FBFXBYHL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/618zrkQAVIL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GPVB9MXT?tag=looteradea0b5-21",
     "postedAt": "2026-12-21T19:07:36.783Z"
-  },
-  {
-    "id": "amz:B0CFFWP1QS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Endurance Series Analog-Digital Wrist Watches for Men CT9105",
-    "description": "",
-    "dealPrice": 998,
-    "mrp": 6999,
-    "savings": 6001,
-    "discountPct": 86,
-    "rating": null,
-    "reviewCount": "3,686",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61AmbQ9vg0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CFFWP1QS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-21T18:52:19.162Z"
   }
 ]
