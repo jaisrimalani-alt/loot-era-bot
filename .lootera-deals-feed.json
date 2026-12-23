@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DZ2XKDCB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Amazon Basics Unisex Faux Leather Watch Organiser Box with 12 Slots |Watch Organizer with Transparent Lid (Black)",
+    "description": "",
+    "dealPrice": 744,
+    "mrp": 1899,
+    "savings": 1155,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "1,316",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81fNtaFkn+L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DZ2XKDCB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-23T13:37:13.538Z"
+  },
+  {
     "id": "cue:134375",
     "type": "cuelinks",
     "source": "World of Asaya",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71qbRKvVhWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HKY1SS74?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T04:07:15.361Z"
-  },
-  {
-    "id": "amz:B09RWYBVYG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Watch for Woman Round Studded Dial |Analogue Quartz Movemnet Ladies Watch|Long Battery Life|Stainless Steel Adjustable Bracelet Chain Str...",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 1499,
-    "savings": 1000,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "1,111",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61qYtv3izsL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09RWYBVYG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T03:21:52.396Z"
   }
 ]
