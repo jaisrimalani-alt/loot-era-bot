@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HSTYKRKQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Red Tape Declan Walking Slip-On Shoes for Men in Grey",
+    "description": "",
+    "dealPrice": 1262,
+    "mrp": 7899,
+    "savings": 6637,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "17",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71TigqTbnUL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HSTYKRKQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T02:07:00.146Z"
+  },
+  {
     "id": "amz:B0H1CPBCQ5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81t7nzSKQ0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HBKYWGL3?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T12:22:05.479Z"
-  },
-  {
-    "id": "cue:134287",
-    "type": "cuelinks",
-    "source": "Pepe Jeans",
-    "categoryName": "Brand Offer",
-    "title": "Up to 70% Off + Extra 10% Off on Winterwear Over Rs.2999!",
-    "description": "Save up to 70% on trendy winterwear styles. Score an additional 10% off for purchases above Rs. 2,999. This limited-time promo is too good to pass up! Every customer is welcome. Shop your favorites!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "WINTER10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.pepejeans.in%2F",
-    "postedAt": "2026-12-22T11:52:36.335Z"
   }
 ]
