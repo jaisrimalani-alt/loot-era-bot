@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HBBGL6C2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Lenovo Idea Tab ( Smartchoice) with Tab Pen | WiFi+5G |11\" 2.5K IPS Display |6GB RAM + 128GB ROM (Expandable Upto 2TB)| MediaTek Dimensit...",
+    "description": "",
+    "dealPrice": 27999,
+    "mrp": 53000,
+    "savings": 25001,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "158",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81r-RPv-HxL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HBBGL6C2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T17:22:05.089Z"
+  },
+  {
     "id": "amz:B0HJ2GLH56",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2F",
     "postedAt": "2026-12-23T05:37:14.190Z"
-  },
-  {
-    "id": "amz:B0HCLSS8ZX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "30 Feet 8mm Big Size LED Pixel String Lights | Super Bright High-Intensity Plug-in String Lights for Home & Outdoor Decor | Warm White Co...",
-    "description": "",
-    "dealPrice": 99,
-    "mrp": 349,
-    "savings": 250,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "161",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61m3oMRAMtL._SL1125_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HCLSS8ZX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T05:37:12.831Z"
   }
 ]
