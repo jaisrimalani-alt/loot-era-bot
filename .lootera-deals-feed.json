@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HB9TH7J1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Complete Suede & Nubuck Shoe Cleaning Kit - Brush, Eraser & Spray",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 1499,
+    "savings": 600,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "70",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61QPXh64zML._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HB9TH7J1?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T16:39:09.838Z"
+  },
+  {
     "id": "cue:134413",
     "type": "cuelinks",
     "source": "My Designation",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Faccessories%3Ffilter.v.availability%3D1%26filter.p.m.custom.category%3DPerfume",
     "postedAt": "2026-12-23T05:22:31.868Z"
-  },
-  {
-    "id": "amz:B0BQWG6VZC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Flap Sling Bag | Crossbody Bags for Women | Women's Handbags | Stylish | Vegan Leather Evening Bag | Travel & Office Use | Purse and Wall...",
-    "description": "",
-    "dealPrice": 749,
-    "mrp": 3298,
-    "savings": 2549,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "400",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71xyC4IwL9L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BQWG6VZC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T04:36:47.986Z"
   }
 ]
