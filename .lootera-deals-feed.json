@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CN3B5GQJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "AKANSHA Keshajyoti Natural Ayurvedic Deep Nourishing Liquid Shampoo, 1 Count",
+    "description": "",
+    "dealPrice": 191,
+    "mrp": 330,
+    "savings": 139,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "594",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61UQTwbpnsL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CN3B5GQJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T02:52:07.402Z"
+  },
+  {
     "id": "amz:B0CN3GFGWJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61DQq6IB2sL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H624K81D?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T13:52:25.416Z"
-  },
-  {
-    "id": "amz:B0DDQCB71F",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Jupitor R2 Smart Watch, 1.38” TFT Display, 240 * 240 Pixel Resolution, SingleSync BT Calling, AI Voice Assistant, 100+ Sports Modes & Sma...",
-    "description": "",
-    "dealPrice": 1679,
-    "mrp": 3999,
-    "savings": 2320,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "707",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81j08Yyt1AL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DDQCB71F?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T12:52:19.745Z"
   }
 ]
