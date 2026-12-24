@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GDTSH5BW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics Wireless Mouse, Dual Mode 2.4GHz + BT, Up to 1600 DPI, USB Nano Receiver, Lightweight Design, Multicolor LED Lights, Rechargeab...",
+    "description": "",
+    "dealPrice": 411,
+    "mrp": 799,
+    "savings": 388,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "10,835",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51ItzIBMg6L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GDTSH5BW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T07:21:52.066Z"
+  },
+  {
     "id": "amz:B07WYJVMY6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/716EIp28NCL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00H2ZDX00?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T22:51:50.951Z"
-  },
-  {
-    "id": "amz:B0H7PVRGDG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "ETSAP 10-in-1 Manicure Kit – Stainless Steel Nail Clipper Set for Men & Women (10 in 1)",
-    "description": "",
-    "dealPrice": 167,
-    "mrp": 440,
-    "savings": 273,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "226",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51hc+1BYEfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H7PVRGDG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T22:37:27.318Z"
   }
 ]
