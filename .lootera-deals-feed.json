@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134403",
+    "type": "cuelinks",
+    "source": "Sugar Cosmetics",
+    "categoryName": "Brand Offer",
+    "title": "Sugar Cosmetics Christmas Sale | Save Up to 50% + FREE Gift!",
+    "description": "Save up to 50% on your beauty favorites. Get free gifts for orders above Rs. 549. Check out our fabulous makeup range. Order now before it’s gone!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2F%3Futm_source%3Daffiliate%26utm_campaign%3DADG%26utm_medium%3D20261224clieql4rywrs",
+    "postedAt": "2026-12-24T10:07:32.118Z"
+  },
+  {
     "id": "amz:B083C6XMKQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51FhFiGfZVL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00DUCIUDY?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T23:37:22.969Z"
-  },
-  {
-    "id": "amz:B07N8GRWTZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Tommy Hilfiger Joshua Polyester Unisex 15 Inch Laptop Backpack - Black | 21 Ltr Capacity| Padded & Adjustable Strap | Water Resistant | 3...",
-    "description": "",
-    "dealPrice": 1699,
-    "mrp": 3199,
-    "savings": 1500,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "3,786",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51dPV+Cx7zL._SL1200_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07N8GRWTZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T23:22:28.084Z"
   }
 ]
