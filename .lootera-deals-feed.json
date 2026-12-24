@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJ2GLH56",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Bombay Shaving Company Power Play NXT Trimmer for Men | Beard Trimmer for Man | Hair Trimmer for Man | Type C, 90 Min, 4 Combs, Self-Shar...",
+    "description": "",
+    "dealPrice": 569,
+    "mrp": 1000,
+    "savings": 431,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "2,474",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ULIfBnMHL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJ2GLH56?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T17:06:48.238Z"
+  },
+  {
     "id": "amz:B0HB9TH7J1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61m3oMRAMtL._SL1125_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HCLSS8ZX?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T05:37:12.831Z"
-  },
-  {
-    "id": "cue:134316",
-    "type": "cuelinks",
-    "source": "Libas",
-    "categoryName": "Brand Offer",
-    "title": "Get Up to 43% Off Libas Perfumes for Women",
-    "description": "Get up to 43% on women’s fragrances. Starting at only Rs. 849! Explore long-lasting, luxurious scents. Order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Faccessories%3Ffilter.v.availability%3D1%26filter.p.m.custom.category%3DPerfume",
-    "postedAt": "2026-12-23T05:22:31.868Z"
   }
 ]
