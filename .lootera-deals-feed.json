@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134387",
+    "type": "cuelinks",
+    "source": "R for Rabbit",
+    "categoryName": "Brand Offer",
+    "title": "Super Savings Alert: Get Up to 35% Off When You Buy 2!",
+    "description": "Choose from our range of baby products like strollers and wipes. No minimum purchase needed; buy 2 to enjoy discounts. Use coupon code for up to 35% off your order. Limited time only, so grab this offer before it’s gone!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "DUODEAL",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2F",
+    "postedAt": "2026-12-24T05:52:39.723Z"
+  },
+  {
     "id": "cue:134388",
     "type": "cuelinks",
     "source": "R for Rabbit",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71GyfHYIR+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B086K654H9?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T20:37:23.801Z"
-  },
-  {
-    "id": "amz:B0B34WJK3X",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "FUR JADEN 40L Weekender Travel Laptop Backpack with Anti Theft Pocket, Organizer, 15.6 Inch Padded Laptop Sleeve and Dual Handles",
-    "description": "",
-    "dealPrice": 989,
-    "mrp": 2000,
-    "savings": 1011,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "3,867",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81CPBnZDjaL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0B34WJK3X?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T20:22:17.264Z"
   }
 ]
