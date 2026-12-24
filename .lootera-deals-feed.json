@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GX9JK9SN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Storm Call 4 India's first Smartwatch with Type-C Charging,1.96”(4.97 cm) HD Display, Functional Crown, BT Calling, Sports Modes, He...",
+    "description": "",
+    "dealPrice": 1499,
+    "mrp": 6499,
+    "savings": 5000,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "883",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61uQG0ADGIL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GX9JK9SN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T12:52:24.570Z"
+  },
+  {
     "id": "amz:B0FD2C5LLX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61SoMfH-4vL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FC2Z19RX?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T03:37:18.207Z"
-  },
-  {
-    "id": "amz:B0DB86NTG3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Reginald Men Apollo Face Wash for Men, 100g - Hydrating Face & Beard Wash with 8 Actives, Deep Cleansing, Acne & Tan Control, for Oily, C...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 699,
-    "savings": 300,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "577",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41qf-3UG4JL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DB86NTG3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T02:21:59.763Z"
   }
 ]
