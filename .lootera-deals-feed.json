@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CKM2SSK3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Rasasi Hawas Ice Eau De Parfum for Men - 100ml | Long Lasting Perfume | Luxury Scent | Alluring Fragrance for Him",
+    "description": "",
+    "dealPrice": 3219,
+    "mrp": 8999,
+    "savings": 5780,
+    "discountPct": 64,
+    "rating": null,
+    "reviewCount": "7,012",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71DfESbdC8L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CKM2SSK3?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T06:06:54.621Z"
+  },
+  {
     "id": "cue:134387",
     "type": "cuelinks",
     "source": "R for Rabbit",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71EvrmMJRKL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07H3K85H5?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T21:52:30.087Z"
-  },
-  {
-    "id": "amz:B086K654H9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Gwen Analogue Women's Watch (Gold Dial Womens Standard Colored)-Es4879 Gold Plated, Gold Strap - Gold-Plated",
-    "description": "",
-    "dealPrice": 7797,
-    "mrp": 12995,
-    "savings": 5198,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "963",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71GyfHYIR+L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B086K654H9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T20:37:23.801Z"
   }
 ]
