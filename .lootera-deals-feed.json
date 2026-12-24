@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B083C6XMKQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "ATOM A 121 (SF400) Digital Kitchen Weighing Scale |10Kg | High Precision",
+    "description": "",
+    "dealPrice": 269,
+    "mrp": 599,
+    "savings": 330,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "29,608",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51C6yp8HitL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B083C6XMKQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T08:52:34.873Z"
+  },
+  {
     "id": "cue:134395",
     "type": "cuelinks",
     "source": "GharSoaps",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51dPV+Cx7zL._SL1200_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07N8GRWTZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T23:22:28.084Z"
-  },
-  {
-    "id": "amz:B0G4RNDJF6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "DALUCI Set of 2 Metal Bathroom Corner Shelf Rack | No Drilling Self Adhesive Wall Mounted Storage Organizer for Bathroom & Kitchen | Rust...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 699,
-    "savings": 400,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "2,858",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81VF4kpZlwL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G4RNDJF6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T23:07:19.426Z"
   }
 ]
