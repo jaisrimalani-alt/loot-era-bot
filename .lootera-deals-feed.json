@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134395",
+    "type": "cuelinks",
+    "source": "GharSoaps",
+    "categoryName": "Brand Offer",
+    "title": "Year-End Extravaganza at Ghar Soaps: Up to 70% Off + Extra Treats Await!",
+    "description": "Enjoy discounts of up to 70% on your favorite Ghar Soaps! Claim an additional 10% off plus special freebies in your cart. Explore our amazing offers: Buy 2 Get 1, Buy 3 Get 2, or Buy 4 Get 3 Free. This limited offer is o",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "SAVE10",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.gharsoaps.shop%2F",
+    "postedAt": "2026-12-24T08:22:51.582Z"
+  },
+  {
     "id": "amz:B0GDTSH5BW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81VF4kpZlwL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G4RNDJF6?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T23:07:19.426Z"
-  },
-  {
-    "id": "amz:B00H2ZDX00",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "End of Season Dean Analog Off-White Dial Men's Watch - FS4867",
-    "description": "",
-    "dealPrice": 8697,
-    "mrp": 14495,
-    "savings": 5798,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "2,178",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/716EIp28NCL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00H2ZDX00?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T22:51:50.951Z"
   }
 ]
