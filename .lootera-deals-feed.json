@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CN3GFGWJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "AKANSHA Liquid Nabakuntal Men and Women Nourishing Stengthening Hair Tonic Spa Treatment",
+    "description": "",
+    "dealPrice": 241,
+    "mrp": 465,
+    "savings": 224,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "700",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Ne5PWxakL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CN3GFGWJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T02:37:04.334Z"
+  },
+  {
     "id": "amz:B0H3KL7JJZ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81j08Yyt1AL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DDQCB71F?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T12:52:19.745Z"
-  },
-  {
-    "id": "amz:B0GMJMS5DG",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "TEX-RO Small Dish Drying Rack with Drainer Tray | Stainless Steel Vessel Drainer Basket for Kitchen | Utensils Drying Rack with Spout | B...",
-    "description": "",
-    "dealPrice": 496,
-    "mrp": 999,
-    "savings": 503,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "4,312",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71ddbx5sbTL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GMJMS5DG?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T12:37:16.035Z"
   }
 ]
