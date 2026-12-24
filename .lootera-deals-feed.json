@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CD49ZRT9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Zapcase Back Case Cover for iPhone 15 | Compatible for iPhone 15 Back Cover | Liquid Silicon Magic Case with Camera Protection | Black",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 899,
+    "savings": 600,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "39,890",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71DzOfEIl3L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CD49ZRT9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T04:37:34.697Z"
+  },
+  {
     "id": "amz:B0GKGL6MM6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/611-jyPuB3L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GDN67K5X?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T17:07:26.110Z"
-  },
-  {
-    "id": "amz:B0FY67CG6W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute Advansed Jasmine Gold Non-Sticky Coconut Hair Oil with Vitamin E For Super Shiny Hair, 600ml",
-    "description": "",
-    "dealPrice": 246,
-    "mrp": 490,
-    "savings": 244,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "5,541",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/5109ClSswXL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FY67CG6W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T16:51:48.841Z"
   }
 ]
