@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GKGL6MM6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Regent Collection Analog Quartz Watch for Men with Round Dial and Stainless Steel Strap, Metal Case, Date Display, Luminous Hands & Hour ...",
+    "description": "",
+    "dealPrice": 1593,
+    "mrp": 2950,
+    "savings": 1357,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "744",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71y5c3X1UiL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GKGL6MM6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T03:52:19.943Z"
+  },
+  {
     "id": "amz:B0HNS64H7M",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/5109ClSswXL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FY67CG6W?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T16:51:48.841Z"
-  },
-  {
-    "id": "amz:B0FZC3ZJTC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Lifelong Rajdhani Trainset 53 Pcs Electric Toy Train for Kids, Track Set with Flashing RGB Lights, 2 AAA Battery Operated (Not Included),...",
-    "description": "",
-    "dealPrice": 529,
-    "mrp": 1599,
-    "savings": 1070,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "342",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71lE0uIBSoL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FZC3ZJTC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T16:37:19.427Z"
   }
 ]
