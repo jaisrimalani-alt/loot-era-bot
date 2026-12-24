@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H1CPBCQ5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Matrix Kids Edition 3D Face Digital Watch for Kids with Disco Lights & Music",
+    "description": "",
+    "dealPrice": 275,
+    "mrp": 1499,
+    "savings": 1224,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "226",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61vJQcS-bHL._SL1077_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H1CPBCQ5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T01:52:04.265Z"
+  },
+  {
     "id": "amz:B0DTTR9SVC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.pepejeans.in%2F",
     "postedAt": "2026-12-22T11:52:36.335Z"
-  },
-  {
-    "id": "amz:B0BRY4RJKL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "12-Slot Watch Box Organizer",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 2099,
-    "savings": 1500,
-    "discountPct": 71,
-    "rating": null,
-    "reviewCount": "1,042",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/818RoK4QKfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BRY4RJKL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T11:52:23.975Z"
   }
 ]
