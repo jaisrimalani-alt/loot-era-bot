@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FD2C5LLX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Spigen Rugged Armor MagFit Case for iPhone 17, Matte Black",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 2299,
+    "savings": 1300,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "11,757",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71a+eT-Aw0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FD2C5LLX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T11:37:07.528Z"
+  },
+  {
     "id": "amz:B0H8TCFL8X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41qf-3UG4JL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DB86NTG3?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T02:21:59.763Z"
-  },
-  {
-    "id": "amz:B09GP6FBZT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "OpenTech® Military-Grade Premium Tempered Glass Screen Protector for iPhone 13/13 Pro / 14 / 16e / 17e with Edge to Edge Coverage - Case ...",
-    "description": "",
-    "dealPrice": 399,
-    "mrp": 999,
-    "savings": 600,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "69,986",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/712dSDt3nOL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09GP6FBZT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T02:07:15.180Z"
   }
 ]
