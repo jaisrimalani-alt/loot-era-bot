@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G2GN8LYS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "ETSAP Soft Silicone Back Scrubber Long Handle Bath Brush + Body Scrubber Bath Brush + Scalp Massager for Hair + Face Scrubber Brush, Comb...",
+    "description": "",
+    "dealPrice": 235,
+    "mrp": 440,
+    "savings": 205,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "2,462",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61uyORrSsXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G2GN8LYS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T22:52:16.494Z"
+  },
+  {
     "id": "amz:B0C7CD6S9F",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fcontrolz.world%2F",
     "postedAt": "2026-12-23T07:22:09.670Z"
-  },
-  {
-    "id": "amz:B073P9RLWP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch for Women with Round Dial & Water Resistant Women's Wrist Watches",
-    "description": "",
-    "dealPrice": 2961,
-    "mrp": 4995,
-    "savings": 2034,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "2,459",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Vvqb1kyNL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B073P9RLWP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T07:22:08.266Z"
   }
 ]
