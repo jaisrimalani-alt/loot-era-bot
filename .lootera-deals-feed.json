@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B078Y2PJL4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Stainless Steel Women Karli Rose Gold Dial Analog Watch Bq3181, Rose Gold Band",
+    "description": "",
+    "dealPrice": 7197,
+    "mrp": 11995,
+    "savings": 4798,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "3,582",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/611I0f+I+MS._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B078Y2PJL4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T18:52:21.715Z"
+  },
+  {
     "id": "amz:B0GRSJNR56",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
     "postedAt": "2026-12-23T06:37:36.258Z"
-  },
-  {
-    "id": "amz:B0DZTNY6YM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Paris Rivoli Collection Modern Analog Watch for Men with Octagon Dial and Silicon Band-DHM1003",
-    "description": "",
-    "dealPrice": 2277,
-    "mrp": 4950,
-    "savings": 2673,
-    "discountPct": 54,
-    "rating": null,
-    "reviewCount": "1,185",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71wdsiWHGeL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DZTNY6YM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T06:06:48.990Z"
   }
 ]
