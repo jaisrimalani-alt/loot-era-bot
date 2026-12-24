@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H8TCFL8X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "GOBOULT WiredX 500 Earphones with Type-C Input, 13mm Bass Drivers, Inline Controls, IPX5, Earphones Wired Headphones with mic",
+    "description": "",
+    "dealPrice": 279,
+    "mrp": 991,
+    "savings": 712,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "26,101",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61d7Jwpyt2L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H8TCFL8X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T11:22:31.621Z"
+  },
+  {
     "id": "cue:134411",
     "type": "cuelinks",
     "source": "Acer",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/712dSDt3nOL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09GP6FBZT?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T02:07:15.180Z"
-  },
-  {
-    "id": "amz:B00M6P68NU",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Gala Sponge Wipe for Kitchen Cleaning, Biodegradable Cellulose Cleaning Sponge for Home & Utensils (5 Pcs Pack)",
-    "description": "",
-    "dealPrice": 148,
-    "mrp": 280,
-    "savings": 132,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "9,974",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/814N+x9jHpL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00M6P68NU?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T23:52:11.096Z"
   }
 ]
