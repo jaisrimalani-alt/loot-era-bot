@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HNS64H7M",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Asus Expertbook P1 Intel Core 3 100U - (8 GB/512 GB SSD/Windows 11 Home) P1503CVAYB-S73384WS Thin and Light Laptop (15.6 inch, Misty Grey...",
+    "description": "",
+    "dealPrice": 53480,
+    "mrp": 98990,
+    "savings": 45510,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "4",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51gEEu7splL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HNS64H7M?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T03:37:27.171Z"
+  },
+  {
     "id": "amz:B08WQ4M4W4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lE0uIBSoL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FZC3ZJTC?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T16:37:19.427Z"
-  },
-  {
-    "id": "amz:B0D8GHRGCH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Women's Watch Chelsea Square Dial",
-    "description": "",
-    "dealPrice": 2430,
-    "mrp": 5400,
-    "savings": 2970,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "608",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71QwHGSvM+L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D8GHRGCH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T15:37:35.143Z"
   }
 ]
