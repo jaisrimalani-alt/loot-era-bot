@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07WYJVMY6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "iQOO Z11 Lite 44W 5G (Midnight Blue, 4GB RAM, 64GB Storage)",
+    "description": "",
+    "dealPrice": 17499,
+    "mrp": 30999,
+    "savings": 13500,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "405",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51XJr6CKc8L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07WYJVMY6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T07:07:12.404Z"
+  },
+  {
     "id": "amz:B0CKM2SSK3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51hc+1BYEfL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7PVRGDG?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T22:37:27.318Z"
-  },
-  {
-    "id": "amz:B07H3K85H5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Classics Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
-    "description": "",
-    "dealPrice": 1079,
-    "mrp": 1895,
-    "savings": 816,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "25,446",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71EvrmMJRKL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07H3K85H5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T21:52:30.087Z"
   }
 ]
