@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134413",
+    "type": "cuelinks",
+    "source": "My Designation",
+    "categoryName": "Brand Offer",
+    "title": "Shop the Harry Potter Collection at My Designation for Only Rs. 799!",
+    "description": "Start your wizarding wardrobe with our Harry Potter Collection from Rs. 799! Explore an array of shirts, joggers, t-shirts, and more. Claim yours before they vanish! Perfect gifts for every Potterhead!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.mydesignation.com%2Fcollections%2Fharry-potter",
+    "postedAt": "2026-12-24T14:22:29.821Z"
+  },
+  {
     "id": "amz:B0FMRKSLJY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71xyC4IwL9L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BQWG6VZC?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T04:36:47.986Z"
-  },
-  {
-    "id": "amz:B0CM92T73F",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "SOFTSPUN Microfiber Cloth-Edgeless with Ultrasonic Cut 4 Pc 40x40 cm Multicolour 500 GSM! Multipurpose Cloths - Automotive Microfibre Tow...",
-    "description": "",
-    "dealPrice": 467,
-    "mrp": 999,
-    "savings": 532,
-    "discountPct": 53,
-    "rating": null,
-    "reviewCount": "33,237",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81SjZiqlRzL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CM92T73F?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T03:52:00.962Z"
   }
 ]
