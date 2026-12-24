@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3KL7JJZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Flip Cover for Motorola Moto G37 Power 5G Leather Finish | Inside TPU with Card Pockets | Wallet Stand and Shock Proof | Complete ...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "60,043",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71yVhup7r8L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3KL7JJZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T02:28:33.314Z"
+  },
+  {
     "id": "amz:B0HSTYKRKQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71ddbx5sbTL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GMJMS5DG?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T12:37:16.035Z"
-  },
-  {
-    "id": "amz:B0HBKYWGL3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "LUMONY® Makeup Pouch Bag Leather Large Capacity Travel Toiletries Organizer Cosmetic Bag with Handle and Divider Multifunctional Makeup B...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 599,
-    "savings": 400,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "3,949",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81t7nzSKQ0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HBKYWGL3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T12:22:05.479Z"
   }
 ]
