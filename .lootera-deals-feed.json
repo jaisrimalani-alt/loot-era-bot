@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08WQ4M4W4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Campus Men First Running Shoes",
+    "description": "",
+    "dealPrice": 1079,
+    "mrp": 1899,
+    "savings": 820,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "19,282",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71RiFU3KvLL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08WQ4M4W4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T03:22:05.602Z"
+  },
+  {
     "id": "amz:B0CLRCTC58",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71QwHGSvM+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D8GHRGCH?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T15:37:35.143Z"
-  },
-  {
-    "id": "amz:B0DP9MGDLC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Kids Edition 3D Cartoon Analog Watch with Lights | 3D Cartoon Character On Strap | for Kids",
-    "description": "",
-    "dealPrice": 207,
-    "mrp": 1299,
-    "savings": 1092,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "1,015",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71j4XCqQHDL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DP9MGDLC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T14:06:52.024Z"
   }
 ]
