@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GRSJNR56",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Motivational Floral A5 Notebook Diary | 192 pages Softbound",
+    "description": "",
+    "dealPrice": 136,
+    "mrp": 599,
+    "savings": 463,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "104",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71HtPDV8vxL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GRSJNR56?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T18:37:23.653Z"
+  },
+  {
     "id": "amz:B0H26N88Z6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71wdsiWHGeL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DZTNY6YM?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T06:06:48.990Z"
-  },
-  {
-    "id": "cue:134315",
-    "type": "cuelinks",
-    "source": "Libas",
-    "categoryName": "Brand Offer",
-    "title": "Don’t Miss 40% Off on Vibrant Multicolour Velvet Round Bindi!",
-    "description": "Get 40% off on gorgeous Multicolour Velvet Round Bindi. Only Rs. 149 for a limited time! Enhance your accessories collection. Shop now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fproducts%2Fassorted-multicolour-velvet-round-bindi-bin08",
-    "postedAt": "2026-12-23T05:52:47.800Z"
   }
 ]
