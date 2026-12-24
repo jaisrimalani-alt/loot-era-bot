@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09RV5JVMM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Dual Gel Heavy Duty Trimmable Insoles | For Loose Shoes or Replacing Existing Insoles | Thick Shoe Inserts | Extra Comfort and Support | ...",
+    "description": "",
+    "dealPrice": 689,
+    "mrp": 1499,
+    "savings": 810,
+    "discountPct": 54,
+    "rating": null,
+    "reviewCount": "8,800",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/716Mf4sDXsL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09RV5JVMM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T05:07:31.995Z"
+  },
+  {
     "id": "amz:B0CD49ZRT9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81ARWrKClyL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B01568SIG8?tag=looteradea0b5-21",
     "postedAt": "2026-12-22T18:37:20.406Z"
-  },
-  {
-    "id": "amz:B0GDN67K5X",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Wall Mounted Kitchen Utensil Hanger with Adhesive Hooks | Heavy Duty Metal Spoon & Ladle Holder Rack | No Drilling Kitchen Organizer for ...",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 999,
-    "savings": 770,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "413",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/611-jyPuB3L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GDN67K5X?tag=looteradea0b5-21",
-    "postedAt": "2026-12-22T17:07:26.110Z"
   }
 ]
