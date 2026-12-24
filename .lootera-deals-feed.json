@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01HJI0FS2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Dell MS116 USB Optical Mouse (Black)",
+    "description": "",
+    "dealPrice": 304,
+    "mrp": 999,
+    "savings": 695,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "61,825",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51a1LryFTZS._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01HJI0FS2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T20:07:05.568Z"
+  },
+  {
     "id": "amz:B0G48KWP3C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
     "postedAt": "2026-12-23T06:52:35.874Z"
-  },
-  {
-    "id": "amz:B08LHTJTBB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Dyazo 6 Angles Adjustable Aluminum Ergonomic Foldable Portable Tabletop Laptop/Desktop Riser Stand Holder Compatible for MacBook, HP, Del...",
-    "description": "",
-    "dealPrice": 359,
-    "mrp": 1999,
-    "savings": 1640,
-    "discountPct": 82,
-    "rating": null,
-    "reviewCount": "21,746",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61kBmC8NfGL._SL1080_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08LHTJTBB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T06:52:22.051Z"
   }
 ]
