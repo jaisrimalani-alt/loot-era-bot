@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HK3FT8T2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Smart Revoltt R1 Smartwatch with 1.38 Inch Display, Bluetooth Calling, AI Voice Assistant and SpO2 Monitor",
+    "description": "",
+    "dealPrice": 1499,
+    "mrp": 2499,
+    "savings": 1000,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "108",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61dZfQ-LrWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HK3FT8T2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T20:22:31.062Z"
+  },
+  {
     "id": "amz:B01HJI0FS2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/819Q0QYy-7L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H69P5YX6?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T07:06:51.073Z"
-  },
-  {
-    "id": "cue:134326",
-    "type": "cuelinks",
-    "source": "Beyoung",
-    "categoryName": "Brand Offer",
-    "title": "Celebrate with Style: Extra 10% Off Up to Rs. 100 on Prepaid Shopping",
-    "description": "This coupon is available for all users! Explore our fresh collection and enjoy an extra 10% off! Only valid on prepaid orders. There’s no minimum shopping value requirement—save now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "XMAS10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
-    "postedAt": "2026-12-23T06:52:35.874Z"
   }
 ]
