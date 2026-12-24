@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C7CD6S9F",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Vim Bar - 200gm X 4 | New Superfast Vim Dishwash Bar - Removes burnt & stickiest grease with the power of 100 lemons",
+    "description": "",
+    "dealPrice": 82,
+    "mrp": 140,
+    "savings": 58,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "34,153",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51xOUSQmPGL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C7CD6S9F?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T20:52:18.505Z"
+  },
+  {
     "id": "amz:B0HK3FT8T2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Vvqb1kyNL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B073P9RLWP?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T07:22:08.266Z"
-  },
-  {
-    "id": "amz:B0H69P5YX6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Lifelong Stainless Steel Chai Maker | 1L Capacity, Self-Stirring Tea Pot for Spill-Free Brewing|Gas & Induction Friendly Chai Fountain| T...",
-    "description": "",
-    "dealPrice": 1999,
-    "mrp": 4999,
-    "savings": 3000,
-    "discountPct": 60,
-    "rating": null,
-    "reviewCount": "2",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/819Q0QYy-7L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H69P5YX6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T07:06:51.073Z"
   }
 ]
