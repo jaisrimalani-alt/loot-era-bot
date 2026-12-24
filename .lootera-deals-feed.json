@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H26N88Z6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "LUMONY® Lice Comb For Women And Kids Stainless Steel Lice Terminator Fine Egg Nit Lice Egg Removal Comb For Women and Men",
+    "description": "",
+    "dealPrice": 162,
+    "mrp": 599,
+    "savings": 437,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "2,215",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81qrqvi4c5L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H26N88Z6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T17:37:02.716Z"
+  },
+  {
     "id": "amz:B0HBBGL6C2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fproducts%2Fassorted-multicolour-velvet-round-bindi-bin08",
     "postedAt": "2026-12-23T05:52:47.800Z"
-  },
-  {
-    "id": "cue:134317",
-    "type": "cuelinks",
-    "source": "R for Rabbit",
-    "categoryName": "Brand Offer",
-    "title": "Bundle Up for Winter - Snag Up To 30% Off All Baby Products!",
-    "description": "Shop our winter care essentials at great pricesEnjoy discounts of up to 30% on everythingHurry, this offer is available for a limited time onlyDon’t wait—get what your baby needs now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "WARMCARE",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2F",
-    "postedAt": "2026-12-23T05:37:14.190Z"
   }
 ]
