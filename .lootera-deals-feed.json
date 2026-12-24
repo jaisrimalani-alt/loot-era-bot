@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G48KWP3C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt BassHeads 210 Wired Earphones with 10mm Drivers, Signature Sound, in-Line Microphone, 3.5mm Jack, Voice Assistant & 120cm Cable (Act...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 599,
+    "savings": 300,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "123,676",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61hbAbUHDxL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G48KWP3C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-24T19:51:59.054Z"
+  },
+  {
     "id": "amz:B078Y2PJL4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61kBmC8NfGL._SL1080_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08LHTJTBB?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T06:52:22.051Z"
-  },
-  {
-    "id": "cue:134327",
-    "type": "cuelinks",
-    "source": "Beyoung",
-    "categoryName": "Brand Offer",
-    "title": "Holiday Specials: Snag 50%-70% Off + Extra 15% Off Up to Rs. 300 Only at Beyoung!",
-    "description": "Take advantage of superb deals on fashionable trends and accessories. Enjoy discounts ranging from 50% to 70%! Plus, an extra 15% off up to Rs. 300 on orders that hit Rs. 1999. Hurry, this is valid for prepaid orders onl",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "XMAS15",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.beyoung.in%2F",
-    "postedAt": "2026-12-23T06:37:36.258Z"
   }
 ]
