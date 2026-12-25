@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FPBGQ125",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Men's Silver, Watch with Stainless Steel Band | Water-Resistant Analog Dress & Casual Wristwatch",
+    "description": "",
+    "dealPrice": 276,
+    "mrp": 2599,
+    "savings": 2323,
+    "discountPct": 89,
+    "rating": null,
+    "reviewCount": "1,075",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71IVibsCYYL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FPBGQ125?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T02:22:21.599Z"
+  },
+  {
     "id": "amz:B08MC677FJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51DGcy8eBCL._SL1080_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07WMS7TWB?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T08:07:11.012Z"
-  },
-  {
-    "id": "cue:134341",
-    "type": "cuelinks",
-    "source": "Firstcry",
-    "categoryName": "Brand Offer",
-    "title": "Unwrap Joy this Christmas: Save 45% for Club Users, 40% for Everyone!",
-    "description": "Enjoy a fabulous Christmas discount: 45% for Club Members, 40% for everyone else! Shop with confidence without any minimum purchase needed. Coupon code applies to your purchase for maximum savings. Use the promo code tod",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "XMSFC",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2Ftopoffers%3Fmoid%3D36801%26c%3DXMSFC%26ban_name_r%3DX_mas_Fashion_Flat_45_40%26hpos_r%3D1%26tmp_name_r%3Dtid34%26ban_seg_id_r%3DNA%26param11%3Dhomepage%26ref2%3Dtid34_X_mas_Fashion_Flat_45_40_combo0_ncl_seq1_d__XMSFC",
-    "postedAt": "2026-12-23T07:52:22.202Z"
   }
 ]
