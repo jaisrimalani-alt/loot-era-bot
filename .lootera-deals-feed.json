@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08MC677FJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ZEBRONICS ZEB-LPC12A Printer Cartridge for HP LJ 1010/1012/1015/1018/1020/1022/1022N/1022NW/3015/3020/3030/3050/3052/3055/M1005/M1005 / M...",
+    "description": "",
+    "dealPrice": 349,
+    "mrp": 1199,
+    "savings": 850,
+    "discountPct": 71,
+    "rating": null,
+    "reviewCount": "2,648",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Esd+4yVDL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08MC677FJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T01:56:48.774Z"
+  },
+  {
     "id": "amz:B0H7S8V4WC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2Ftopoffers%3Fmoid%3D36801%26c%3DXMSFC%26ban_name_r%3DX_mas_Fashion_Flat_45_40%26hpos_r%3D1%26tmp_name_r%3Dtid34%26ban_seg_id_r%3DNA%26param11%3Dhomepage%26ref2%3Dtid34_X_mas_Fashion_Flat_45_40_combo0_ncl_seq1_d__XMSFC",
     "postedAt": "2026-12-23T07:52:22.202Z"
-  },
-  {
-    "id": "amz:B0GHYBDYW5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics Wireless Mouse, 2.4GHz, 3200 DPI, 3 Buttons, Comfortable & Ergonomic, USB Nano Receiver, On/Off Switch, Power-Saving Mode, Work...",
-    "description": "",
-    "dealPrice": 249,
-    "mrp": 699,
-    "savings": 450,
-    "discountPct": 64,
-    "rating": null,
-    "reviewCount": "4,652",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51FzsqYo06L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GHYBDYW5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T07:52:20.934Z"
   }
 ]
