@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FKSXB3MH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Halo Shampoo & Conditioner with Natural Egg Protein for Soft and Silky Hair - 875ml",
+    "description": "",
+    "dealPrice": 215,
+    "mrp": 399,
+    "savings": 184,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "607",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61FgZoF1hyL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FKSXB3MH?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T21:21:51.450Z"
+  },
+  {
     "id": "amz:B0H7WZQ1TJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71PPNtlQEcL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BMJM7CFT?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T14:52:13.466Z"
-  },
-  {
-    "id": "amz:B0FG2QT7H2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Rockerz 512 ANC,(~40dB) Hybrid ANC, 80H Battery, 40mm Drivers, 40ms Low Latency, ENx Tech, App Support, Bluetooth Headphones, Wirele...",
-    "description": "",
-    "dealPrice": 3099,
-    "mrp": 7990,
-    "savings": 4891,
-    "discountPct": 61,
-    "rating": null,
-    "reviewCount": "32,370",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61YaEO8qY6L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FG2QT7H2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T14:37:08.363Z"
   }
 ]
