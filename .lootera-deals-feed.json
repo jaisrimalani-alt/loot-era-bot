@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HL3Y2J5Y",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Bloom With Grace Printed Cotton Canvas Tote Bag With Zipper Pouch For Women, Reusable Shoulder Bag For Shopping, College, Office, Travel ...",
+    "description": "",
+    "dealPrice": 99,
+    "mrp": 999,
+    "savings": 900,
+    "discountPct": 90,
+    "rating": null,
+    "reviewCount": "228",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61UhEmm0F9L._SL1335_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HL3Y2J5Y?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T07:37:15.560Z"
+  },
+  {
     "id": "amz:B0FJF3WJ1H",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51gtdr2AaoL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8PRXFLY?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T11:37:08.081Z"
-  },
-  {
-    "id": "amz:B0FBFXBYHL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Careforce Ortho Slippers for Men Daily Use, Soft EVA Cushioned Flip Flops & Sliders with Arch Support, Anti-Slip, Lightweight & Stylish C...",
-    "description": "",
-    "dealPrice": 249,
-    "mrp": 799,
-    "savings": 550,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "662",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXBYHL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T11:07:07.595Z"
   }
 ]
