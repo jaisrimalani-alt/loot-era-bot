@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FT3X5ZH5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "AGARO Delite Electric Water Dispenser Pump for 20 Litre Water Bottle, USB Charging, Portable Automatic Drinking Water Pump for Home, Offi...",
+    "description": "",
+    "dealPrice": 359,
+    "mrp": 699,
+    "savings": 340,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "411",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61UTOD5B8BL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FT3X5ZH5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T04:21:53.939Z"
+  },
+  {
     "id": "amz:B0HSTY6TMC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41YY8ISLeUL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2BZQNYY?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T09:50:22.058Z"
-  },
-  {
-    "id": "amz:B0DGQNLJX7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "ZOUK Women's Office Essential Bag | Jute | Vegan Leather Handcrafted Tote Bag With Double Handle Shoulder Strap",
-    "description": "",
-    "dealPrice": 1585,
-    "mrp": 5465,
-    "savings": 3880,
-    "discountPct": 71,
-    "rating": null,
-    "reviewCount": "2,097",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-+y-5fJAL._SL1315_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DGQNLJX7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T09:36:57.652Z"
   }
 ]
