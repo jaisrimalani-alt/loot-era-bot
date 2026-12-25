@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H2JFDXXY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "LEAWALL Modern White Flower Pot with Stand | Large Indoor Outdoor Planter for Home Garden Balcony Living Room | Italian Ribbed Design Tal...",
+    "description": "",
+    "dealPrice": 588,
+    "mrp": 1499,
+    "savings": 911,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "258",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71jPxGvibcL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H2JFDXXY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T14:07:36.625Z"
+  },
+  {
     "id": "amz:B0DWLXFQ97",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81rRMwFG0+L._SL1315_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09BFV96TS?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T13:07:12.732Z"
-  },
-  {
-    "id": "cue:134373",
-    "type": "cuelinks",
-    "source": "Muscletech",
-    "categoryName": "Brand Offer",
-    "title": "Muscletech Christmas Offer | Enjoy Up to 55% Off",
-    "description": "This Christmas, save up to 55% on all Muscletech products! Explore a fantastic selection of proteins, isolates, and vitamins. Limited period offer. Buy now and fuel your fitness journey!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscletech.in%2F%3Futm_source%3Dicubeswire_10674_20261223cl8ua2eopndd%26utm_medium%3Daffiliate%26utm_campaign%3DBanner",
-    "postedAt": "2026-12-23T12:52:08.310Z"
   }
 ]
