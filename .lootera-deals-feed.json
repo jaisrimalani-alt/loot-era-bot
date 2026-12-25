@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F7Y54PJX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt Rockerz 113, 40 Hours Battery, Dual Pair, Fast Charge, ENx Technology, App Support, Magnetic Buds, Bluetooth Neckband, Wireless in E...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 2490,
+    "savings": 1491,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "16,743",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61B5hIAmvdL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F7Y54PJX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T08:07:21.917Z"
+  },
+  {
     "id": "amz:B0HL3Y2J5Y",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/516AusEtUUL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08K91FCTT?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T12:52:06.499Z"
-  },
-  {
-    "id": "amz:B0H8PRXFLY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Nothing Phone (4b) 5G (White, 8GB RAM, 128GB Storage) | Snapdragon 6 Gen 4 Octa-Core Processor | 50MP + 8MP Dual Rear Camera | 16MP Front...",
-    "description": "",
-    "dealPrice": 32577,
-    "mrp": 54999,
-    "savings": 22422,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "223",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51gtdr2AaoL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H8PRXFLY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T11:37:08.081Z"
   }
 ]
