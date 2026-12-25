@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DWLXFQ97",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
+    "description": "",
+    "dealPrice": 2529,
+    "mrp": 4995,
+    "savings": 2466,
+    "discountPct": 49,
+    "rating": null,
+    "reviewCount": "210",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71xXHpWCVFL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DWLXFQ97?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T10:07:24.093Z"
+  },
+  {
     "id": "amz:B0F7Y54PJX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscletech.in%2F%3Futm_source%3Dicubeswire_10674_20261223cl8ua2eopndd%26utm_medium%3Daffiliate%26utm_campaign%3DBanner",
     "postedAt": "2026-12-23T12:52:08.310Z"
-  },
-  {
-    "id": "amz:B08K91FCTT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "FREEMANS Box Section Aluminum Spirit Level with Magnet 100cm",
-    "description": "",
-    "dealPrice": 588,
-    "mrp": 1013,
-    "savings": 425,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "118",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/516AusEtUUL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08K91FCTT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T12:52:06.499Z"
   }
 ]
