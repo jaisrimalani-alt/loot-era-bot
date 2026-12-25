@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GRGY8GTV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "TheGiftKart Clear Back Cover Case for Motorola Moto Edge 70 Fusion 5G | Shockproof 360 Degree Protection | Hybrid Hard Transparent Back C...",
+    "description": "",
+    "dealPrice": 284,
+    "mrp": 999,
+    "savings": 715,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "21,537",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61zr9ZhmWRL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GRGY8GTV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T19:22:20.359Z"
+  },
+  {
     "id": "amz:B00EEENJCO",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81fNtaFkn+L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DZ2XKDCB?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T13:37:13.538Z"
-  },
-  {
-    "id": "cue:134375",
-    "type": "cuelinks",
-    "source": "World of Asaya",
-    "categoryName": "Brand Offer",
-    "title": "Asaya Christmas Sale | Get 2 for Rs. 699, 3 for Rs. 999 + Free Gifts",
-    "description": "Purchase 2 luxurious products for Rs. 699 or 3 for just Rs. 999. Enjoy free gifts that total Rs. 598 with your order. Don't miss out, this offer is only available for a short time!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2F%3Fclick_id%3D6b2bc3edaecd32b606f8ed6e%26utm_campaign%3Dtrackier_992%26utm_medium%3Daffiliate%26utm_source%3Dcashkaro%26utm_term%3D6b2bc3edaecd32b606f8ed6e",
-    "postedAt": "2026-12-23T13:22:27.283Z"
   }
 ]
