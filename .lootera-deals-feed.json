@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B00EEENJCO",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Metamucil Smooth Texture Sugar Free Orange, 72 each",
+    "description": "",
+    "dealPrice": 2879,
+    "mrp": 5000,
+    "savings": 2121,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "81",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61PQS7trKuL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B00EEENJCO?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T17:07:38.723Z"
+  },
+  {
     "id": "amz:B0GM7K5NBV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fworldofasaya.com%2F%3Fclick_id%3D6b2bc3edaecd32b606f8ed6e%26utm_campaign%3Dtrackier_992%26utm_medium%3Daffiliate%26utm_source%3Dcashkaro%26utm_term%3D6b2bc3edaecd32b606f8ed6e",
     "postedAt": "2026-12-23T13:22:27.283Z"
-  },
-  {
-    "id": "cue:134376",
-    "type": "cuelinks",
-    "source": "Oyela",
-    "categoryName": "Brand Offer",
-    "title": "Oyela Christmas Sale | Up to 80% Off + Buy 2, Get 1 Free",
-    "description": "Avail up to 80% on the latest women's trends. Combine styles with our Buy 2, Get 1 Free offer. Limited period offer. Shop now to transform your style!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "B2G1",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Foyela.in%2F%3Futm_source%3Doptimisemedia%26utm_medium%3Dcps_2353888_20261223cl9w5h184s42%26utm_campaign%3Doptimisemedia_cps%26sskey%3De4a0d0bb74b84c73b0f5a8c38fac3eda",
-    "postedAt": "2026-12-23T13:07:14.169Z"
   }
 ]
