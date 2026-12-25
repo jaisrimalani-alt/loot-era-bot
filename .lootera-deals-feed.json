@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H4RBY9JN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt (2026 Launch) Energyshroom PB401 20000 mAh 22.5W Fast Charging Power Bank (4X Output Ports, Supports Android, iPhone, Tablets, Earbu...",
+    "description": "",
+    "dealPrice": 1499,
+    "mrp": 4499,
+    "savings": 3000,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "934",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61HBDsMag+L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H4RBY9JN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T05:37:06.300Z"
+  },
+  {
     "id": "amz:B0G6124JLC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/415YKnGt7HL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CJY4RL6Y?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T10:52:27.883Z"
-  },
-  {
-    "id": "cue:134356",
-    "type": "cuelinks",
-    "source": "Kindlife",
-    "categoryName": "Brand Offer",
-    "title": "Limited-Time Kindlife Beauty & Personal Care for Under Rs. 999!",
-    "description": "Take advantage of exclusive deals on Kindlife personal care. Find everything at an incredible price of under Rs. 999! Open to new visitors and returning users alike. Shop today and step up your beauty routine!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.kindlife.in%2Fproducts-at-999%2F",
-    "postedAt": "2026-12-23T10:37:25.977Z"
   }
 ]
