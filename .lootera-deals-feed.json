@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7WZQ1TJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Kidsmate Zoom Trike Cycle for Kids 2-5 Years | Tricycle for Kids | Tricycle for Boys & Girls | Baby Cycle with Anti-Skid EVA Wheels, Bell...",
+    "description": "",
+    "dealPrice": 1199,
+    "mrp": 4999,
+    "savings": 3800,
+    "discountPct": 76,
+    "rating": null,
+    "reviewCount": "429",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81YqKtrTQ5L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7WZQ1TJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T21:07:28.760Z"
+  },
+  {
     "id": "amz:B0GRGY8GTV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61YaEO8qY6L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FG2QT7H2?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T14:37:08.363Z"
-  },
-  {
-    "id": "amz:B0DZ2XKDCB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Amazon Basics Unisex Faux Leather Watch Organiser Box with 12 Slots |Watch Organizer with Transparent Lid (Black)",
-    "description": "",
-    "dealPrice": 744,
-    "mrp": 1899,
-    "savings": 1155,
-    "discountPct": 61,
-    "rating": null,
-    "reviewCount": "1,316",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81fNtaFkn+L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DZ2XKDCB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T13:37:13.538Z"
   }
 ]
