@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BTD4S4XF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "American Tourister Valex | 28L Backpack | 17&#34; Laptop Bag | 2 Compartments | College & Office Backpack for Men and Women | Black | 1 Y...",
+    "description": "",
+    "dealPrice": 1299,
+    "mrp": 2500,
+    "savings": 1201,
+    "discountPct": 48,
+    "rating": null,
+    "reviewCount": "13,453",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51yfw2JIxwL._SL1080_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BTD4S4XF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T00:07:23.934Z"
+  },
+  {
     "id": "amz:B0G2GN8LYS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71aAtoJvYyL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F6LXSHNH?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T07:37:06.071Z"
-  },
-  {
-    "id": "cue:134334",
-    "type": "cuelinks",
-    "source": "ControlZ World",
-    "categoryName": "Brand Offer",
-    "title": "Get Up to 75% Off + Extra Rs.1000 on Orders Above Rs.15,000!",
-    "description": "Up to 75% off on selected items! Get an additional Rs. 1,000 discount on purchases over Rs. 15,000. This exciting offer won’t last long! Claim your savings now and renew your devices the smart way!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "DDAD500C",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fcontrolz.world%2F",
-    "postedAt": "2026-12-23T07:22:09.670Z"
   }
 ]
