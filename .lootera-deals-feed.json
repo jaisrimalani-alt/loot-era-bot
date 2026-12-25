@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CP2K2XN8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "SaleOn 8.3X5 Inch Portable Storage Organizer for USB Cable, Earphone, Power Bank,Charger, Hard Disk & Digital Gadgets, with Mesh Pockets ...",
+    "description": "",
+    "dealPrice": 298,
+    "mrp": 899,
+    "savings": 601,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "4,330",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/814GTqb4fEL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CP2K2XN8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T04:51:57.711Z"
+  },
+  {
     "id": "amz:B0GS5TSQ46",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fkingdomofwhite.com%2Fcollections%2Fwhite-christmas-sale",
     "postedAt": "2026-12-23T10:22:31.825Z"
-  },
-  {
-    "id": "amz:B0CXDN7V9N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "STRIFF World Map Extended Gaming Mouse Pad | Desk Mat - 800 x 300 x 2 mm",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 1299,
-    "savings": 1070,
-    "discountPct": 82,
-    "rating": null,
-    "reviewCount": "4,378",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61s6d6BxW4L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CXDN7V9N?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T09:52:13.747Z"
   }
 ]
