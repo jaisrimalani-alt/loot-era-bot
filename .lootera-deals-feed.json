@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7S8V4WC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "OnePlus N6x | 4GB+64GB | Ice Blue | 7000mAh Battery | Power for Days | 36-Months Smoothness | Smooth 120Hz Display | Largest 5300mm2 Cool...",
+    "description": "",
+    "dealPrice": 17997,
+    "mrp": 26999,
+    "savings": 9002,
+    "discountPct": 33,
+    "rating": null,
+    "reviewCount": "302",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61PRoytn3wL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7S8V4WC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T01:51:57.314Z"
+  },
+  {
     "id": "amz:B0BTD4S4XF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51FzsqYo06L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GHYBDYW5?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T07:52:20.934Z"
-  },
-  {
-    "id": "amz:B0F6LXSHNH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "10 Pcs Dishcloths | 12x16 Inches | Bulk Cotton Kitchen Cleaning Dish Cloths | Scrubbing Wash Cloth Sets | Multipurpose Cloth | 100% Cotto...",
-    "description": "",
-    "dealPrice": 196,
-    "mrp": 700,
-    "savings": 504,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "1,154",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71aAtoJvYyL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F6LXSHNH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T07:37:06.071Z"
   }
 ]
