@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FJF3WJ1H",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Spigen AlignMaster S Tempered Glass Screen Protector Guard for iPhone 17 [3 Pack]",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 1999,
+    "savings": 1000,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "43,160",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71+f4ZGosdL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FJF3WJ1H?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T06:37:26.575Z"
+  },
+  {
     "id": "amz:B0GQSRL7QY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FBFXBYHL?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T11:07:07.595Z"
-  },
-  {
-    "id": "cue:134355",
-    "type": "cuelinks",
-    "source": "Kindlife",
-    "categoryName": "Brand Offer",
-    "title": "Kindlife's Mega Holiday Sale: Up to 70% Off on Your Skincare Favorites!",
-    "description": "Dive into fantastic discounts on Korean beauty essentials. Perfect for everyone—newbies and loyal fans alike! Prices begin at Rs. 195. Act fast to secure your deals!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.kindlife.in%2Fclearance-holiday-sale%2F",
-    "postedAt": "2026-12-23T10:52:39.430Z"
   }
 ]
