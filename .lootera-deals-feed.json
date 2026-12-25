@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7C25FR7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "ALTERNATE SCENTS BLACK OPUS Eau De Parfum for Women | 40ml | 30% Perfume Oil | Long Lasting Sweet Gourmand Vanilla Fragrance | French-Ins...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "167",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61DvHcVGTRL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7C25FR7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T03:37:07.419Z"
+  },
+  {
     "id": "amz:B0FL6ZSKFR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/811twt8PaFL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CXDM32SW?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T09:21:49.460Z"
-  },
-  {
-    "id": "amz:B0H7NSFNT6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "SAKIT MFi Certified 27W Type C to Lightning Super Fast Charging Cable, High-Speed Data Sync, Durable Type C to iPhone Charger Cord,1M (3....",
-    "description": "",
-    "dealPrice": 300,
-    "mrp": 1900,
-    "savings": 1600,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "31,540",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/617KjRh+YwL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H7NSFNT6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T08:37:25.774Z"
   }
 ]
