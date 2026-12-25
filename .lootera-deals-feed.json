@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FL6ZSKFR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt 55W Car Charger with Dual Port USB-A and USB-C; Supports QC, PD & PPS Advanced Charging Protocols | 12-Layer Smart IC Protection | C...",
+    "description": "",
+    "dealPrice": 449,
+    "mrp": 1499,
+    "savings": 1050,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "966",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61XZhYXEGGL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FL6ZSKFR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-25T03:21:51.676Z"
+  },
+  {
     "id": "amz:B0FC2Y3XGV",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/617KjRh+YwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7NSFNT6?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T08:37:25.774Z"
-  },
-  {
-    "id": "amz:B0G3P9D4QK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Ingco 20V Cordless Impact Wrench 405NM, Variable Speed 2400RPM, With 1Pcs Work Lamp, 2Pcs 2.0Ah Battery And Charger, 10Pcs Socket, 10pcs ...",
-    "description": "",
-    "dealPrice": 7499,
-    "mrp": 12609,
-    "savings": 5110,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "491",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81AJjS9NluL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G3P9D4QK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T08:22:32.311Z"
   }
 ]
