@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FP4S4JX2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Kleenest Magic Eraser Cleaning Sponge – Pack of 4, Chemical-Free",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 399,
+    "savings": 170,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "5,579",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ykzpOaFKL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FP4S4JX2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T08:37:16.891Z"
+  },
+  {
     "id": "amz:B0HJZ7V1PL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71DcTqD0LXL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0D37LQZBY?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T20:22:26.605Z"
-  },
-  {
-    "id": "amz:B0H1J1CWNN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt New Launch Ultima Vogue 2, India's First AMOLED Type-C Smartwatch, 1.96\" Display, 1000 nits Brightness, Metal Body w/Premium Straps,...",
-    "description": "",
-    "dealPrice": 2699,
-    "mrp": 8499,
-    "savings": 5800,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "329",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71OazVBMDSL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H1J1CWNN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T20:07:24.938Z"
   }
 ]
