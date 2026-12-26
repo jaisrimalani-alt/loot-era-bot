@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FY2G5SY9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Boldfit Skipping Rope for Man - Lightweight Adjustable Skipping Rope Women & Kids with Comfortable Handles, Speed Jumping Rope for Fitnes...",
+    "description": "",
+    "dealPrice": 150,
+    "mrp": 349,
+    "savings": 199,
+    "discountPct": 57,
+    "rating": null,
+    "reviewCount": "16,280",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61im8fKw6rL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FY2G5SY9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T14:07:32.640Z"
+  },
+  {
     "id": "amz:B0F5BC2161",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Ne5PWxakL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CN3GFGWJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T02:37:04.334Z"
-  },
-  {
-    "id": "amz:B0H3KL7JJZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Pikkme Flip Cover for Motorola Moto G37 Power 5G Leather Finish | Inside TPU with Card Pockets | Wallet Stand and Shock Proof | Complete ...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "60,043",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71yVhup7r8L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H3KL7JJZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T02:28:33.314Z"
   }
 ]
