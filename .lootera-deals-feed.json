@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G4MG6SZ9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Type C to Lighting Cable for 27W Fast Charging | 480 Mbps Data Transfer | 1.2 m (3.9 ft) Perfect Cable Length | Premium Nylon Braidi...",
+    "description": "",
+    "dealPrice": 229,
+    "mrp": 999,
+    "savings": 770,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "15,117",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51llyiz422L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G4MG6SZ9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T17:22:32.582Z"
+  },
+  {
     "id": "amz:B0H4WM1SJ4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51gEEu7splL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HNS64H7M?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T03:37:27.171Z"
-  },
-  {
-    "id": "amz:B08WQ4M4W4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Campus Men First Running Shoes",
-    "description": "",
-    "dealPrice": 1079,
-    "mrp": 1899,
-    "savings": 820,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "19,282",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71RiFU3KvLL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08WQ4M4W4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T03:22:05.602Z"
   }
 ]
