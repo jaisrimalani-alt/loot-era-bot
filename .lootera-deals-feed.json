@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H7RPRGK4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Mosquito Net Repair Tape 2 In x 79 In (5CM x 200CM), Self Adhesive Window Screen Mesh Roll, Peel and Stick Patch for Torn Holes, Durable ...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "325",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lBkEtHr0L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H7RPRGK4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T11:22:21.445Z"
+  },
+  {
     "id": "amz:B0DKBLDBZX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41ndUkI-B9L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DTTR9SVC?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T22:37:21.594Z"
-  },
-  {
-    "id": "amz:B00DUCIMCI",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Chronograph Black Dial Men's Watch-CH2891",
-    "description": "",
-    "dealPrice": 7797,
-    "mrp": 12495,
-    "savings": 4698,
-    "discountPct": 38,
-    "rating": null,
-    "reviewCount": "11,649",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71VWBUEea+L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B00DUCIMCI?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T22:22:16.997Z"
   }
 ]
