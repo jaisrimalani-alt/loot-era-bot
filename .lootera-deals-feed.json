@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H74D986X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR HEALTH SUPER SOFT Women’s Orthopedic Soft Platform Slippers | Ultra-Cushioned Shock Absorbing Footbed | Lightweight Anti-Skid Ever...",
+    "description": "",
+    "dealPrice": 594,
+    "mrp": 2499,
+    "savings": 1905,
+    "discountPct": 76,
+    "rating": null,
+    "reviewCount": "2,276",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71HJPMhPOTL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H74D986X?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T02:22:15.178Z"
+  },
+  {
     "id": "amz:B07W44MH3W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51K+sfLs8WL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HCN8TFJC?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T15:52:43.472Z"
-  },
-  {
-    "id": "amz:B0HDQ4GDWW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Aqueria French Flora Underarm Brightening Roll On with 5.5% AHA BHA Pack of 3| 48H Odour Control | Flora Fragrance with 2% Niacinamide | ...",
-    "description": "",
-    "dealPrice": 298,
-    "mrp": 899,
-    "savings": 601,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "1,052",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51BrjK8tplL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HDQ4GDWW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T15:37:23.273Z"
   }
 ]
