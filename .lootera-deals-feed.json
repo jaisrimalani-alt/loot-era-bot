@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HPPLP7BM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "100W Fast Charging Cable for OnePlus, USB-A to Type-C Warp Charge, Dash & Car charging cable Compatible for OnePlus 15/13/12/11/10/9/8 Se...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 999,
+    "savings": 700,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "30,540",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/518VqIk4DTL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HPPLP7BM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T01:52:11.700Z"
+  },
+  {
     "id": "amz:B0FKSXB3MH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71NNb3nCPjL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HK8MJPTQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T15:22:25.746Z"
-  },
-  {
-    "id": "amz:B0BMJM7CFT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "DesiDiya Artificial Christmas Tree Xmas Pine Tree with Solid Metal Legs Perfect for Indoor and Outdoor Christmas Decoration 2 Ft (Pack of...",
-    "description": "",
-    "dealPrice": 392,
-    "mrp": 699,
-    "savings": 307,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "13",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71PPNtlQEcL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BMJM7CFT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T14:52:13.466Z"
   }
 ]
