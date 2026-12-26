@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BJF1GF29",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Analog, Day Date Functioning, Strap Watch for Men",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 1499,
+    "savings": 1200,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "3,775",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71CVv+-eVWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BJF1GF29?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T03:07:19.593Z"
+  },
+  {
     "id": "amz:B09QGZFBPM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71F-nCZhz0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G59KX7XM?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T17:52:30.779Z"
-  },
-  {
-    "id": "amz:B0FLXPZ77B",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Zebronics FHD USB Webcam, 30FPS, 2P2G Lens, 2.0MP CMOS Sensor, Auto-White Balance, Auto-Exposure, Privacy Shutter, Built-in Mic, for Team...",
-    "description": "",
-    "dealPrice": 1299,
-    "mrp": 2499,
-    "savings": 1200,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "667",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61q7GuSnqDL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FLXPZ77B?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T17:07:39.382Z"
   }
 ]
