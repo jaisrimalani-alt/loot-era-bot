@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08HN3N28W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Lip Care | Rosy Lips Tinted Lip Balm Stick | Up to 48Hr Moisturization | with Almond Oil & Rose Extract | Made in South Korea | ...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 299,
+    "savings": 150,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "701",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/419VNrtrp8L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08HN3N28W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T15:21:52.867Z"
+  },
+  {
     "id": "amz:B0HR8L18QH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/719RiDAGXtL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CLRCTC58?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T03:06:48.173Z"
-  },
-  {
-    "id": "amz:B0CN3B5GQJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "AKANSHA Keshajyoti Natural Ayurvedic Deep Nourishing Liquid Shampoo, 1 Count",
-    "description": "",
-    "dealPrice": 191,
-    "mrp": 330,
-    "savings": 139,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "594",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61UQTwbpnsL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CN3B5GQJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T02:52:07.402Z"
   }
 ]
