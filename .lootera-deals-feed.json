@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FLF5KFQ8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports Modes, IP68, HR, Sp...",
+    "description": "",
+    "dealPrice": 1099,
+    "mrp": 6999,
+    "savings": 5900,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "28,083",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71HwtfJ3c6L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FLF5KFQ8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T10:52:07.393Z"
+  },
+  {
     "id": "amz:B0CSDNFGFB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51343DtSvAL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GFN87SXK?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T22:07:33.574Z"
-  },
-  {
-    "id": "amz:B0BG8LZNYL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Portronics Toad One Bluetooth Mouse with 2.4 GHz & BT 5.3 Dual Wireless, 6 Buttons, Rechargeable, RGB Lights, Connect 3 Devices, Ergonomi...",
-    "description": "",
-    "dealPrice": 459,
-    "mrp": 1499,
-    "savings": 1040,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "11,074",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51hZtBRUFBL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BG8LZNYL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T20:52:29.696Z"
   }
 ]
