@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FH24SJMQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "GLUN® Heatless Hair Curler 3 Counts Brown, Non-Damaging Overnight Curler with Hook, No Heat Curls Curling Strips for All Types, Easy Styl...",
+    "description": "",
+    "dealPrice": 197,
+    "mrp": 499,
+    "savings": 302,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "143",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/716f1drq2ZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FH24SJMQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T07:07:14.862Z"
+  },
+  {
     "id": "amz:B09D8BQM7C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61CruKU-WgL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G26J9M73?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T19:22:36.866Z"
-  },
-  {
-    "id": "amz:B0H62G2T4X",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Aqueria Jumbo 200ml Face Wash For De-Tan & Brightening Vitamin C | With Lactic Acid & Niacinamide | Deep Cleansing Face Cleanser for Tan ...",
-    "description": "",
-    "dealPrice": 139,
-    "mrp": 749,
-    "savings": 610,
-    "discountPct": 81,
-    "rating": null,
-    "reviewCount": "1,075",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61HKmSgd3IL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H62G2T4X?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T18:37:06.840Z"
   }
 ]
