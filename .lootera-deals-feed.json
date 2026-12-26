@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07W44MH3W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Cocoa Glow Serum In Lotion, 400 ml | 100% Pure Cocoa & Shea Butter for Glowing & Soft Skin",
+    "description": "",
+    "dealPrice": 290,
+    "mrp": 640,
+    "savings": 350,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "54,508",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51P9Iru19qL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07W44MH3W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T02:07:17.707Z"
+  },
+  {
     "id": "amz:B0HPPLP7BM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51BrjK8tplL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HDQ4GDWW?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T15:37:23.273Z"
-  },
-  {
-    "id": "amz:B0HK8MJPTQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Aqueria B1G1 FREE Exfoliating Gel Peel Shot | Instant Tan & Dead Skin Removal | Niacinamide, Rice Water & Lactic Acid | Detan & Brighteni...",
-    "description": "",
-    "dealPrice": 395,
-    "mrp": 1998,
-    "savings": 1603,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "231",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71NNb3nCPjL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HK8MJPTQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T15:22:25.746Z"
   }
 ]
