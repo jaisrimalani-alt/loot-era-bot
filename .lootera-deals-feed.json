@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CSDNFGFB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "URBANMONK 2&#34; H x 39&#34; L Silicon Door Gap Filler Bottom Seal Gap up to 1 Inch | Door Stopper for Home Rubber | Door Bottom Sealing ...",
+    "description": "",
+    "dealPrice": 289,
+    "mrp": 599,
+    "savings": 310,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "4,688",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61AUBW2AubL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CSDNFGFB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T10:22:20.299Z"
+  },
+  {
     "id": "amz:B0FP4S4JX2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51hZtBRUFBL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BG8LZNYL?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T20:52:29.696Z"
-  },
-  {
-    "id": "amz:B0D37LQZBY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Memory Foam Shoe Insoles, Elastic Shock Absorbing Height Increasing Sports Shoe Insoles For Men And Women Cuttable Soft Breathable Honeyc...",
-    "description": "",
-    "dealPrice": 328,
-    "mrp": 599,
-    "savings": 271,
-    "discountPct": 45,
-    "rating": null,
-    "reviewCount": "2,541",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71DcTqD0LXL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D37LQZBY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T20:22:26.605Z"
   }
 ]
