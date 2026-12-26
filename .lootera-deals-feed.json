@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DKBLDBZX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Younick Garlic Oil (Lahsun Oil) | Perfume/Attar",
+    "description": "",
+    "dealPrice": 120,
+    "mrp": 349,
+    "savings": 229,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "221",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51tWqORLwwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DKBLDBZX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T11:07:06.273Z"
+  },
+  {
     "id": "amz:B0FLF5KFQ8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71VWBUEea+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00DUCIMCI?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T22:22:16.997Z"
-  },
-  {
-    "id": "amz:B0GFN87SXK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "PHILIPS 5W VION White LED Desk Light | 3-in-1 Study & Table Lamp | EyeComfort Technology | Adjustable Design | Energy Efficient LED Lamp ...",
-    "description": "",
-    "dealPrice": 598,
-    "mrp": 1170,
-    "savings": 572,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "522",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51343DtSvAL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GFN87SXK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T22:07:33.574Z"
   }
 ]
