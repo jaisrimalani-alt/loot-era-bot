@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09D8BQM7C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR EXTRA SOFT Care Diabetic Orthopedic Pregnancy Flat Super Comfort Dr Flipflops and House Slippers For Women's and Girl's",
+    "description": "",
+    "dealPrice": 451,
+    "mrp": 999,
+    "savings": 548,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "61,334",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09D8BQM7C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T06:22:03.429Z"
+  },
+  {
     "id": "amz:B0DWLXFLRF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61HKmSgd3IL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H62G2T4X?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T18:37:06.840Z"
-  },
-  {
-    "id": "amz:B0FTT242GR",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Sounce Headphone Carry Case Compatible with Sony WH-CH720N, Hard EVA Protective Travel Storage Case, Shock-Resistant Shell for Protection...",
-    "description": "",
-    "dealPrice": 209,
-    "mrp": 999,
-    "savings": 790,
-    "discountPct": 79,
-    "rating": null,
-    "reviewCount": "1,901",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Pf+xsDgJL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FTT242GR?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T18:21:52.454Z"
   }
 ]
