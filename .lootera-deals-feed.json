@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJZ7V1PL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt 2026 Launch Nirvana Ion TWS Earbuds (Lunar Black)",
+    "description": "",
+    "dealPrice": 1999,
+    "mrp": 7990,
+    "savings": 5991,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "22,337",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51B6B6RgyXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJZ7V1PL?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T07:51:42.534Z"
+  },
+  {
     "id": "amz:B0FS1VB862",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71OazVBMDSL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H1J1CWNN?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T20:07:24.938Z"
-  },
-  {
-    "id": "amz:B0DB5XSKLJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Astor FS1 Pro Smart Watch, 1.97\" AMOLED Display, Bluetooth Calling, 100+ Sports Modes, SpO2 & Heart Rate Monitoring, Women's Health, IP68...",
-    "description": "",
-    "dealPrice": 2220,
-    "mrp": 4999,
-    "savings": 2779,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "2,190",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71BMeCVMZOL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DB5XSKLJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T19:37:04.811Z"
   }
 ]
