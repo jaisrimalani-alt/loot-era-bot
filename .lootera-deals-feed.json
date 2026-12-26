@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GS5LP4BC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "LUMONY® Soft Silicone Bath Brush Set | Long Handle Back Scrubber + Body Scrubber + Scalp Massager + Face Massager | Super Exfoliating & L...",
+    "description": "",
+    "dealPrice": 179,
+    "mrp": 999,
+    "savings": 820,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "661",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71aQY8YRhtL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GS5LP4BC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T11:52:04.631Z"
+  },
+  {
     "id": "amz:B0HDCNBKW1",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71TigqTbnUL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HSTYKRKQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T02:07:00.146Z"
-  },
-  {
-    "id": "amz:B0H1CPBCQ5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Matrix Kids Edition 3D Face Digital Watch for Kids with Disco Lights & Music",
-    "description": "",
-    "dealPrice": 275,
-    "mrp": 1499,
-    "savings": 1224,
-    "discountPct": 82,
-    "rating": null,
-    "reviewCount": "226",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61vJQcS-bHL._SL1077_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H1CPBCQ5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T01:52:04.265Z"
   }
 ]
