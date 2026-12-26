@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F5BC2161",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Aavante 2.0 150, 2.0 CH, 16W Signature Sound, RGB LEDs, Dual Full-Range Drivers, Upto 5H Battery, TWS, Multi Ports, Bluetooth Sound ...",
+    "description": "",
+    "dealPrice": 1299,
+    "mrp": 3990,
+    "savings": 2691,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "884",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81t+HbL-ESL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F5BC2161?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T12:37:17.212Z"
+  },
+  {
     "id": "amz:B0GS5LP4BC",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71yVhup7r8L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H3KL7JJZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T02:28:33.314Z"
-  },
-  {
-    "id": "amz:B0HSTYKRKQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Red Tape Declan Walking Slip-On Shoes for Men in Grey",
-    "description": "",
-    "dealPrice": 1262,
-    "mrp": 7899,
-    "savings": 6637,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "17",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71TigqTbnUL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HSTYKRKQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T02:07:00.146Z"
   }
 ]
