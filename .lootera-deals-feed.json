@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H4WM1SJ4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Parachute Advansed Rosemary enriched Coconut Hair Oil For Promoting Hair Growth, 100ml| Up to 2x Thicker Hair| Nourishes & Strengthens Ha...",
+    "description": "",
+    "dealPrice": 69,
+    "mrp": 119,
+    "savings": 50,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "5,273",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71-38+96n0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H4WM1SJ4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T16:37:26.984Z"
+  },
+  {
     "id": "amz:B08HN3N28W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71RiFU3KvLL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08WQ4M4W4?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T03:22:05.602Z"
-  },
-  {
-    "id": "amz:B0CLRCTC58",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Crest 1.43” AMOLED Smart Watch with BT Calling, AI Morning Briefs, Functional Crown, Health Tracking, Aluminium Body, 100+ Sports Modes, ...",
-    "description": "",
-    "dealPrice": 4999,
-    "mrp": 11995,
-    "savings": 6996,
-    "discountPct": 58,
-    "rating": null,
-    "reviewCount": "756",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/719RiDAGXtL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CLRCTC58?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T03:06:48.173Z"
   }
 ]
