@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09QGZFBPM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Wayona Type C to Type C 6FT/2M 65W Long Fast Charging Cable Compatible with iPhone 18, 17 Pro, Promax, Duo,Air,iPhone 16,15 Macbook Samsu...",
+    "description": "",
+    "dealPrice": 359,
+    "mrp": 1099,
+    "savings": 740,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "11,968",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61K3e5X2vDL._SL1100_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09QGZFBPM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-26T02:51:57.838Z"
+  },
+  {
     "id": "amz:B0H37X8YBW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61q7GuSnqDL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FLXPZ77B?tag=looteradea0b5-21",
     "postedAt": "2026-12-23T17:07:39.382Z"
-  },
-  {
-    "id": "amz:B0G1T2GZP9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Lunar Discovery Neo, 1.39\" (3.5 cm) Round HD Display, Premium Metallic Finish, Animated Watchfaces, 100+ Sports Mode, Bluetooth Call...",
-    "description": "",
-    "dealPrice": 1299,
-    "mrp": 6999,
-    "savings": 5700,
-    "discountPct": 81,
-    "rating": null,
-    "reviewCount": "22,358",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61frMaBqWgL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G1T2GZP9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-23T16:07:07.486Z"
   }
 ]
