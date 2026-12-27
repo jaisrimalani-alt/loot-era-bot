@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GMDNKHP5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "HAMMER Drop X1 5W Bluetooth Speaker with Twin Pairing, Bluetooth v6.0, 32 Hours Playtime, 52mm Drivers (Green)",
+    "description": "",
+    "dealPrice": 599,
+    "mrp": 3499,
+    "savings": 2900,
+    "discountPct": 83,
+    "rating": null,
+    "reviewCount": "1,626",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61qDdOAh47L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GMDNKHP5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T08:37:28.045Z"
+  },
+  {
     "id": "amz:B006QHB88O",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61JSDyQcnaL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FMRKSLJY?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T13:52:31.125Z"
-  },
-  {
-    "id": "amz:B0GX9JK9SN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Storm Call 4 India's first Smartwatch with Type-C Charging,1.96”(4.97 cm) HD Display, Functional Crown, BT Calling, Sports Modes, He...",
-    "description": "",
-    "dealPrice": 1499,
-    "mrp": 6499,
-    "savings": 5000,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "883",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61uQG0ADGIL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GX9JK9SN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T12:52:24.570Z"
   }
 ]
