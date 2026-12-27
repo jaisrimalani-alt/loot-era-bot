@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GYPTK3D9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Foot Alignment Socks women 5 Finger Toe Separator for Men & Women (Free Size | Black) Plantar Fasciitis Leg Foot Pain Relief Bunion Corre...",
+    "description": "",
+    "dealPrice": 301,
+    "mrp": 499,
+    "savings": 198,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "850",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51--0vhVZWL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GYPTK3D9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T19:07:26.812Z"
+  },
+  {
     "id": "amz:B0CND1Q7T2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uyORrSsXL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G2GN8LYS?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T22:52:16.494Z"
-  },
-  {
-    "id": "amz:B0C7CD6S9F",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Vim Bar - 200gm X 4 | New Superfast Vim Dishwash Bar - Removes burnt & stickiest grease with the power of 100 lemons",
-    "description": "",
-    "dealPrice": 82,
-    "mrp": 140,
-    "savings": 58,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "34,153",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51xOUSQmPGL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0C7CD6S9F?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T20:52:18.505Z"
   }
 ]
