@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DTYJ9Q8P",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Biotique Morning Nectar Flawless Skin moisturizer for All Skin Types, 380ml (190ml x 2)",
+    "description": "",
+    "dealPrice": 323,
+    "mrp": 850,
+    "savings": 527,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "52,919",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/5151BEJxlsL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DTYJ9Q8P?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T14:37:27.039Z"
+  },
+  {
     "id": "amz:B0GR6MSFTY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61dZfQ-LrWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HK3FT8T2?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T20:22:31.062Z"
-  },
-  {
-    "id": "amz:B01HJI0FS2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Dell MS116 USB Optical Mouse (Black)",
-    "description": "",
-    "dealPrice": 304,
-    "mrp": 999,
-    "savings": 695,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "61,825",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51a1LryFTZS._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B01HJI0FS2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T20:07:05.568Z"
   }
 ]
