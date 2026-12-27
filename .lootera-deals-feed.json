@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DL92QM79",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Anua Niacinamide 10 + TXA 4 Serum, Dark Spot Care, Hyaluronic Acid, Tranexamic Acid, Lightweight & Hydrating All-in-One Daily Facial Seru...",
+    "description": "",
+    "dealPrice": 1299,
+    "mrp": 3999,
+    "savings": 2700,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "4,696",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61odQWUlZiL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DL92QM79?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T22:07:22.965Z"
+  },
+  {
     "id": "amz:B0H4H12WZG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61PRoytn3wL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7S8V4WC?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T01:51:57.314Z"
-  },
-  {
-    "id": "amz:B0BTD4S4XF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "American Tourister Valex | 28L Backpack | 17&#34; Laptop Bag | 2 Compartments | College & Office Backpack for Men and Women | Black | 1 Y...",
-    "description": "",
-    "dealPrice": 1299,
-    "mrp": 2500,
-    "savings": 1201,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "13,453",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51yfw2JIxwL._SL1080_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BTD4S4XF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T00:07:23.934Z"
   }
 ]
