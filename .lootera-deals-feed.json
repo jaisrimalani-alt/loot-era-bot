@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HBX7G8HP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Mini Stainless Steel Wooden Handle Pocket Kitchen Knife Multi-Purpose Box Cutter for Short Fish,Vegetables,Fruits Keychain Pocket Knives ...",
+    "description": "",
+    "dealPrice": 59,
+    "mrp": 299,
+    "savings": 240,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "133",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/6105bdJFW3L._SL1254_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HBX7G8HP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T03:52:19.282Z"
+  },
+  {
     "id": "amz:B0GDG2JFDK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51ItzIBMg6L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GDTSH5BW?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T07:21:52.066Z"
-  },
-  {
-    "id": "amz:B07WYJVMY6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "iQOO Z11 Lite 44W 5G (Midnight Blue, 4GB RAM, 64GB Storage)",
-    "description": "",
-    "dealPrice": 17499,
-    "mrp": 30999,
-    "savings": 13500,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "405",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51XJr6CKc8L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07WYJVMY6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T07:07:12.404Z"
   }
 ]
