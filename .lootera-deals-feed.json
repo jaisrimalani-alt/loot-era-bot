@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DSFTRX77",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable), Black",
+    "description": "",
+    "dealPrice": 580,
+    "mrp": 3499,
+    "savings": 2919,
+    "discountPct": 83,
+    "rating": null,
+    "reviewCount": "4,263",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61bB+v8qJqL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DSFTRX77?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T07:07:22.317Z"
+  },
+  {
     "id": "amz:B0CP2FPPM5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61d7Jwpyt2L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8TCFL8X?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T11:22:31.621Z"
-  },
-  {
-    "id": "cue:134411",
-    "type": "cuelinks",
-    "source": "Acer",
-    "categoryName": "Brand Offer",
-    "title": "Acer Christmas Offer | Rs.10000 Cashback & Effortless Easy EMI!",
-    "description": "Enjoy Easy and No Cost EMI options on your purchase. Enjoy up to Rs.10000 Cashback when you shop! Free accessories and warranty come standard. Browse through diverse selection of desktops, laptops, and monitors.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fstore.acer.com%2Fen-in%2F%3Futm_campaign%3Daffiliatecampaign-301233_20261224clu9bztasu6j-%2528%2529-2021-in%26utm_source%3Dadmitad%26utm_medium%3Daffiliate%26utm_term%3Dimage-%2528%2529-%2528%2529%26tagtag_uid%3Dc6ee5f97f409d5da580a7da51962afb0",
-    "postedAt": "2026-12-24T10:37:31.717Z"
   }
 ]
