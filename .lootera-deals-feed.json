@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B006QHB88O",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "L'Oréal Paris Permanent Hair Colour, Radiant At-Home Hair Colour with up to 100% Grey Coverage, Pro-Keratin, Up to 8 Weeks of Colour, Exc...",
+    "description": "",
+    "dealPrice": 461,
+    "mrp": 769,
+    "savings": 308,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "28,655",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rJ+Or2grL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B006QHB88O?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T07:51:57.681Z"
+  },
+  {
     "id": "amz:B0HJ7W9F8M",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uQG0ADGIL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GX9JK9SN?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T12:52:24.570Z"
-  },
-  {
-    "id": "amz:B0FD2C5LLX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Spigen Rugged Armor MagFit Case for iPhone 17, Matte Black",
-    "description": "",
-    "dealPrice": 999,
-    "mrp": 2299,
-    "savings": 1300,
-    "discountPct": 57,
-    "rating": null,
-    "reviewCount": "11,757",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71a+eT-Aw0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FD2C5LLX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T11:37:07.528Z"
   }
 ]
