@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CP2FPPM5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Ant Esports AEKS100 Kitchen Weighing Machine/Food Scale for Health, Fitness, Shop,Home Baking & Cooking with Large LCD Display,Tare Funct...",
+    "description": "",
+    "dealPrice": 189,
+    "mrp": 1199,
+    "savings": 1010,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "1,419",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81L0o2W3BwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CP2FPPM5?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T06:52:22.977Z"
+  },
+  {
     "id": "amz:B0DH8BZ7V9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fstore.acer.com%2Fen-in%2F%3Futm_campaign%3Daffiliatecampaign-301233_20261224clu9bztasu6j-%2528%2529-2021-in%26utm_source%3Dadmitad%26utm_medium%3Daffiliate%26utm_term%3Dimage-%2528%2529-%2528%2529%26tagtag_uid%3Dc6ee5f97f409d5da580a7da51962afb0",
     "postedAt": "2026-12-24T10:37:31.717Z"
-  },
-  {
-    "id": "cue:134403",
-    "type": "cuelinks",
-    "source": "Sugar Cosmetics",
-    "categoryName": "Brand Offer",
-    "title": "Sugar Cosmetics Christmas Sale | Save Up to 50% + FREE Gift!",
-    "description": "Save up to 50% on your beauty favorites. Get free gifts for orders above Rs. 549. Check out our fabulous makeup range. Order now before it’s gone!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2F%3Futm_source%3Daffiliate%26utm_campaign%3DADG%26utm_medium%3D20261224clieql4rywrs",
-    "postedAt": "2026-12-24T10:07:32.118Z"
   }
 ]
