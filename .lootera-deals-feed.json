@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DH8BZ7V9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Portronics Bridge X USB 3.0 Type C Female to USB Male OTG Adapter, 5Gbps High Speed Data Transfer, Fast Charging, Compatible with Laptops...",
+    "description": "",
+    "dealPrice": 59,
+    "mrp": 499,
+    "savings": 440,
+    "discountPct": 88,
+    "rating": null,
+    "reviewCount": "4,422",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61dSJPpx5JL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DH8BZ7V9?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T05:37:15.104Z"
+  },
+  {
     "id": "amz:B0HQ554GLH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2F%3Futm_source%3Daffiliate%26utm_campaign%3DADG%26utm_medium%3D20261224clieql4rywrs",
     "postedAt": "2026-12-24T10:07:32.118Z"
-  },
-  {
-    "id": "amz:B083C6XMKQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "ATOM A 121 (SF400) Digital Kitchen Weighing Scale |10Kg | High Precision",
-    "description": "",
-    "dealPrice": 269,
-    "mrp": 599,
-    "savings": 330,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "29,608",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51C6yp8HitL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B083C6XMKQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T08:52:34.873Z"
   }
 ]
