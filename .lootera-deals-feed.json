@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FMKPBPLB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "The Derma Co 10% Niacinamide Face Serum with 2% Zinc PCA | Visibly Reduces Acne Marks in 14 Days | Deep Penetration Formula™ | Controls O...",
+    "description": "",
+    "dealPrice": 265,
+    "mrp": 449,
+    "savings": 184,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "17,407",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61He-eQwOkL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FMKPBPLB?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T02:00:36.503Z"
+  },
+  {
     "id": "amz:B0765B3TH7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2F",
     "postedAt": "2026-12-24T05:52:39.723Z"
-  },
-  {
-    "id": "cue:134388",
-    "type": "cuelinks",
-    "source": "R for Rabbit",
-    "categoryName": "Brand Offer",
-    "title": "Amazing Savings: Buy 3 & Score Up to 45% Off Your Purchase!",
-    "description": "No minimum shopping requirement! Buy 3 and reap up to 45% savings. Coupon applies to Clothing, Diapers & BioMimic range. Open to every customer!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "TRIDEAL",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2F",
-    "postedAt": "2026-12-24T05:37:40.253Z"
   }
 ]
