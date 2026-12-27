@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HJ7W9F8M",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Scotch-Brite Sponge Wipes Reusable Kitchen & House Cleaning Wipes, Easy to Use, Cleans Mess in a Swipe, Multicolor, Biodegradable, Pack of 4",
+    "description": "",
+    "dealPrice": 179,
+    "mrp": 320,
+    "savings": 141,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "197",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71bt-vLU5wL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HJ7W9F8M?tag=looteradea0b5-21",
+    "postedAt": "2026-12-27T07:36:49.383Z"
+  },
+  {
     "id": "amz:B0DSFTRX77",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71a+eT-Aw0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FD2C5LLX?tag=looteradea0b5-21",
     "postedAt": "2026-12-24T11:37:07.528Z"
-  },
-  {
-    "id": "amz:B0H8TCFL8X",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "GOBOULT WiredX 500 Earphones with Type-C Input, 13mm Bass Drivers, Inline Controls, IPX5, Earphones Wired Headphones with mic",
-    "description": "",
-    "dealPrice": 279,
-    "mrp": 991,
-    "savings": 712,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "26,101",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61d7Jwpyt2L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H8TCFL8X?tag=looteradea0b5-21",
-    "postedAt": "2026-12-24T11:22:31.621Z"
   }
 ]
