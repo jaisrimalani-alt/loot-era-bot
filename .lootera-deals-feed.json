@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G52Y6JCZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Pilgrim Vitamin C Face Moisturizer with 3% Niacinamide & Glutathione - 50g",
+    "description": "",
+    "dealPrice": 203,
+    "mrp": 345,
+    "savings": 142,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "644",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61n5ZL2ZM3L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G52Y6JCZ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T03:52:06.878Z"
+  },
+  {
     "id": "amz:B0HNDHF2WQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71TigqTbnUL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HSTY6TMC?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T03:52:20.458Z"
-  },
-  {
-    "id": "amz:B0H7C25FR7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "ALTERNATE SCENTS BLACK OPUS Eau De Parfum for Women | 40ml | 30% Perfume Oil | Long Lasting Sweet Gourmand Vanilla Fragrance | French-Ins...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 999,
-    "savings": 700,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "167",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61DvHcVGTRL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H7C25FR7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T03:37:07.419Z"
   }
 ]
