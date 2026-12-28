@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HSTXJRQV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Red Tape Declan Walking Slip-On Shoes for Men in Grey",
+    "description": "",
+    "dealPrice": 1262,
+    "mrp": 7899,
+    "savings": 6637,
+    "discountPct": 84,
+    "rating": null,
+    "reviewCount": "30",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Al+miiqqL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HSTXJRQV?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T02:06:55.589Z"
+  },
+  {
     "id": "amz:B0HKDDPFX7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71IVibsCYYL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FPBGQ125?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T02:22:21.599Z"
-  },
-  {
-    "id": "amz:B08MC677FJ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "ZEBRONICS ZEB-LPC12A Printer Cartridge for HP LJ 1010/1012/1015/1018/1020/1022/1022N/1022NW/3015/3020/3030/3050/3052/3055/M1005/M1005 / M...",
-    "description": "",
-    "dealPrice": 349,
-    "mrp": 1199,
-    "savings": 850,
-    "discountPct": 71,
-    "rating": null,
-    "reviewCount": "2,648",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Esd+4yVDL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08MC677FJ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T01:56:48.774Z"
   }
 ]
