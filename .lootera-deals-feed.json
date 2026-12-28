@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134439",
+    "type": "cuelinks",
+    "source": "Mymuse",
+    "categoryName": "Brand Offer",
+    "title": "Celebrate with MyMuse: Up to 70% Off + Flat 15% Off Across the Site!",
+    "description": "Shop without any minimum transaction! Discover the range of MyMuse intimate wellness items. Apply the promo code for an extra 15% Off. Don’t wait, grab this deal now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "NY15",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fmymuse.in%2F",
+    "postedAt": "2026-12-28T05:22:27.135Z"
+  },
+  {
     "id": "cue:134438",
     "type": "cuelinks",
     "source": "Firstcry",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41kS-y5ZlNL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G82RGV6W?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T05:07:23.950Z"
-  },
-  {
-    "id": "amz:B0CP2K2XN8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "SaleOn 8.3X5 Inch Portable Storage Organizer for USB Cable, Earphone, Power Bank,Charger, Hard Disk & Digital Gadgets, with Mesh Pockets ...",
-    "description": "",
-    "dealPrice": 298,
-    "mrp": 899,
-    "savings": 601,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "4,330",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/814GTqb4fEL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CP2K2XN8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T04:51:57.711Z"
   }
 ]
