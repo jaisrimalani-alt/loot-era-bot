@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HK8RFPVD",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Pure Epsom Salt 1KG - Magnesium Sulphate for Muscle Pain Relief, Bath Soak & Plants | Plastic-Free, Made in India, No License Required",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 499,
+    "savings": 350,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "100",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/611DwsjYaZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HK8RFPVD?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T19:52:32.418Z"
+  },
+  {
     "id": "amz:B0HPZZYFX6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71HJPMhPOTL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H74D986X?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T02:22:15.178Z"
-  },
-  {
-    "id": "amz:B07W44MH3W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Cocoa Glow Serum In Lotion, 400 ml | 100% Pure Cocoa & Shea Butter for Glowing & Soft Skin",
-    "description": "",
-    "dealPrice": 290,
-    "mrp": 640,
-    "savings": 350,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "54,508",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51P9Iru19qL._SL1000_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07W44MH3W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T02:07:17.707Z"
   }
 ]
