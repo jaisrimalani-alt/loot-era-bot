@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0GZWNTWXB",
     "amz:B0HNDGCSMN",
     "amz:B09SD448ZV",
     "amz:B0G7ZK6GJ8",
@@ -599,15 +598,16 @@
     "amz:B0BL6S8KHM",
     "amz:B0CVN4DNWY",
     "amz:B0FNMZS3KB",
-    "cue:134474"
+    "cue:134474",
+    "cue:134472"
   ],
-  "categoryIndex": 4,
+  "categoryIndex": 5,
   "recentCuelinksBrands": [
-    "Sugar Cosmetics",
     "Acer",
     "My Designation",
     "Firstcry",
     "Mymuse",
+    "Sugar Cosmetics",
     "Sugar Cosmetics"
   ],
   "postedSocialIds": [],
