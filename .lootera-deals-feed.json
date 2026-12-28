@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BL6S8KHM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "ProElite Smart Case for iPad (A16) 11th/10th Generation (2025/2022) [Auto Sleep/Wake Cover] [Pencil Holder] [Soft Flexible Case] Recoil S...",
+    "description": "",
+    "dealPrice": 549,
+    "mrp": 1999,
+    "savings": 1450,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "6,224",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/618tNqgXWBL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BL6S8KHM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T06:05:07.277Z"
+  },
+  {
     "id": "amz:B0DDHM6D3L",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61HBDsMag+L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H4RBY9JN?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T05:37:06.300Z"
-  },
-  {
-    "id": "amz:B0G6124JLC",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Modern White Flower Pot with Legs | Big Planter | Indoor Outdoor Planter for Home,Garden, Balcony Decor | Tall, Durable & Lightweight Pla...",
-    "description": "",
-    "dealPrice": 598,
-    "mrp": 999,
-    "savings": 401,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "671",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71aqPsHSEiL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G6124JLC?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T05:21:52.725Z"
   }
 ]
