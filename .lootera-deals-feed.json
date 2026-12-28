@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CSK7TFFM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Portronics Konnect X 3A Unbreakable Nylon Braided USB to Type C Fast Charging Cable 2M Long, Supports All Type C Smartphones and Devices(...",
+    "description": "",
+    "dealPrice": 206,
+    "mrp": 899,
+    "savings": 693,
+    "discountPct": 77,
+    "rating": null,
+    "reviewCount": "11,485",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71lJnttqcML._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CSK7TFFM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T02:51:56.559Z"
+  },
+  {
     "id": "amz:B0FPG86ZS9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61XZhYXEGGL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FL6ZSKFR?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T03:21:51.676Z"
-  },
-  {
-    "id": "amz:B0FC2Y3XGV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt Airdopes 219, 4Mics ENx, 40H Battery, Best in Segment for Calling, App Support, Bluetooth Earbuds, TWS Ear Buds Wireless Earphones w...",
-    "description": "",
-    "dealPrice": 999,
-    "mrp": 3990,
-    "savings": 2991,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "10,090",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71FOccCOQmL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FC2Y3XGV?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T03:07:22.929Z"
   }
 ]
