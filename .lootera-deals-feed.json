@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134438",
+    "type": "cuelinks",
+    "source": "Firstcry",
+    "categoryName": "Brand Offer",
+    "title": "New Year Blowout: 45% Off for Club Members, 40% Off for All Shoppers!",
+    "description": "Join us for a fabulous New Year sale! Enjoy an exclusive 45% discount for club members! All shoppers can take advantage of 40% OFF! Hurry, shop now to unlock your savings!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "NEWDL",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2F",
+    "postedAt": "2026-12-28T05:07:24.868Z"
+  },
+  {
     "id": "amz:B0CV42PXQN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/814GTqb4fEL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CP2K2XN8?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T04:51:57.711Z"
-  },
-  {
-    "id": "amz:B0GS5TSQ46",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt Ultra-Slim (8.7mm) Magnacharge Air Magsafe 4800mAh Power Bank, 22W Wired & 15W Wireless Magnetic Fast Charging; Type-C Ports; Suitab...",
-    "description": "",
-    "dealPrice": 1599,
-    "mrp": 4999,
-    "savings": 3400,
-    "discountPct": 68,
-    "rating": null,
-    "reviewCount": "4,446",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71PAi9ZwQUL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GS5TSQ46?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T04:37:08.656Z"
   }
 ]
