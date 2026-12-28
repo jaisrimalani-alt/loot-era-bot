@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G14KL2HS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Gulabari White Rose Soap - 450g (150g x 3) | Moisturizing Bathing Soap for Soft, Glowing Skin for Skin & Body | Goodness of Almond Milk, ...",
+    "description": "",
+    "dealPrice": 109,
+    "mrp": 198,
+    "savings": 89,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "4,775",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Loaak0U0L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G14KL2HS?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T12:37:08.472Z"
+  },
+  {
     "id": "amz:B0H5VWCNWN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61PQS7trKuL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B00EEENJCO?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T17:07:38.723Z"
-  },
-  {
-    "id": "amz:B0GM7K5NBV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Amazon Basics Self Adhesive Towel Rod for Bathroom No Drill Rust Resistant Aluminum Towel Holder, Strong Adhesive Wall Mounted Towel Hang...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 599,
-    "savings": 300,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "1,994",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/91WPOFQ2W7L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GM7K5NBV?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T15:52:12.234Z"
   }
 ]
