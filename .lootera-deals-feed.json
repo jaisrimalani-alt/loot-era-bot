@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FM115WFC",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Dr. Sheth's Kesar & Kojic Acid Oil-Free Moisturizer |For Pigmentation-Free & Glowing Skin|Kesar Extract, 1% Kojic Acid, Alpha Arbutin|Lig...",
+    "description": "",
+    "dealPrice": 299,
+    "mrp": 599,
+    "savings": 300,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "2,133",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61l8A2h1OAL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FM115WFC?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T14:52:30.838Z"
+  },
+  {
     "id": "amz:B0FJLQL4TW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/518VqIk4DTL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HPPLP7BM?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T01:52:11.700Z"
-  },
-  {
-    "id": "amz:B0FKSXB3MH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Halo Shampoo & Conditioner with Natural Egg Protein for Soft and Silky Hair - 875ml",
-    "description": "",
-    "dealPrice": 215,
-    "mrp": 399,
-    "savings": 184,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "607",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61FgZoF1hyL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FKSXB3MH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T21:21:51.450Z"
   }
 ]
