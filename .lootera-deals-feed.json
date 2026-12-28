@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DDHM6D3L",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Portronics Conch Theta C in Ear Type C Wired Earphones with in Line HD Mic, Powerful Audio, 14.2mm Driver, Unique Earbuds Design, TPE Ant...",
+    "description": "",
+    "dealPrice": 349,
+    "mrp": 799,
+    "savings": 450,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "16,886",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51GGwjwSr0L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DDHM6D3L?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T05:52:18.222Z"
+  },
+  {
     "id": "cue:134439",
     "type": "cuelinks",
     "source": "Mymuse",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71aqPsHSEiL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G6124JLC?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T05:21:52.725Z"
-  },
-  {
-    "id": "amz:B0G82RGV6W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "2024 New Artistic National Style Oxford Small Capacity Antitheft Women's Bag Generation Backpack (CreamBlack)",
-    "description": "",
-    "dealPrice": 473,
-    "mrp": 1299,
-    "savings": 826,
-    "discountPct": 64,
-    "rating": null,
-    "reviewCount": "368",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41kS-y5ZlNL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G82RGV6W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T05:07:23.950Z"
   }
 ]
