@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CVN4DNWY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Portronics iKonnect C Pro Type C to 3.5 mm Audio Jack Connector with DAC Headphone Converter Adapter Compatible with iPhone 15 Pro Max/15...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 499,
+    "savings": 350,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "15,435",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Lfhj2LdxL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CVN4DNWY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T07:22:28.710Z"
+  },
+  {
     "id": "amz:B0BL6S8KHM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/614lbFMxzyL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GQSRL7QY?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T06:22:18.817Z"
-  },
-  {
-    "id": "amz:B0H4RBY9JN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "boAt (2026 Launch) Energyshroom PB401 20000 mAh 22.5W Fast Charging Power Bank (4X Output Ports, Supports Android, iPhone, Tablets, Earbu...",
-    "description": "",
-    "dealPrice": 1499,
-    "mrp": 4499,
-    "savings": 3000,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "934",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61HBDsMag+L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4RBY9JN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T05:37:06.300Z"
   }
 ]
