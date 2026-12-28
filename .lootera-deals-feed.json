@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GL8DYJYF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "OnePlus Half in-Ear Wired Digital Earphones Lite Type-C MH136 White in",
+    "description": "",
+    "dealPrice": 599,
+    "mrp": 999,
+    "savings": 400,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "569",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51QSQ6W5yHL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GL8DYJYF?tag=looteradea0b5-21",
+    "postedAt": "2026-12-28T12:06:47.330Z"
+  },
+  {
     "id": "amz:B0GZWNTWXB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71jPxGvibcL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H2JFDXXY?tag=looteradea0b5-21",
     "postedAt": "2026-12-25T14:07:36.625Z"
-  },
-  {
-    "id": "amz:B0DWLXFQ97",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Analog Watch for Men with Round Dial & Water Resistant Man's Wrist Watches",
-    "description": "",
-    "dealPrice": 2529,
-    "mrp": 4995,
-    "savings": 2466,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "210",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71xXHpWCVFL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DWLXFQ97?tag=looteradea0b5-21",
-    "postedAt": "2026-12-25T10:07:24.093Z"
   }
 ]
