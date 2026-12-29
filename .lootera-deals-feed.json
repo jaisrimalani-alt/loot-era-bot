@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134522",
+    "type": "cuelinks",
+    "source": "Beardo",
+    "categoryName": "Brand Offer",
+    "title": "Get Up to 62% Off Beardo Luxe Fragrances!",
+    "description": "Enjoy savings of up to 62% on Luxe Fragrances. Grab your favorites starting at just Rs. 375. Explore diverse collection of premium scents. Don’t wait, order your signature scent now!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbeardo.in%2Fcollections%2Fluxe-fragrance-collection",
+    "postedAt": "2026-12-29T09:22:45.915Z"
+  },
+  {
     "id": "cue:134512",
     "type": "cuelinks",
     "source": "Crocs",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61uM1LCQgiL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HDCNBKW1?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T11:37:25.202Z"
-  },
-  {
-    "id": "amz:B0H7RPRGK4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Mosquito Net Repair Tape 2 In x 79 In (5CM x 200CM), Self Adhesive Window Screen Mesh Roll, Peel and Stick Patch for Torn Holes, Durable ...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "325",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71lBkEtHr0L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H7RPRGK4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T11:22:21.445Z"
   }
 ]
