@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0FPQSN47V",
-    "amz:B0D14VMBFD",
     "amz:B0BRKSQ7Z2",
     "amz:B0H748T1W8",
     "amz:B07WYMJPVS",
@@ -599,15 +597,17 @@
     "amz:B0CQ4J4YFL",
     "amz:B0FBG3W8BJ",
     "amz:B0D96JNKFN",
-    "cue:134504"
+    "cue:134504",
+    "amz:B0GFF42LML",
+    "cue:134502"
   ],
-  "categoryIndex": 5,
+  "categoryIndex": 7,
   "recentCuelinksBrands": [
-    "Firstcry",
     "Mymuse",
     "Sugar Cosmetics",
     "Sugar Cosmetics",
     "Timex",
+    "Beardo",
     "Beardo"
   ],
   "postedSocialIds": [],
