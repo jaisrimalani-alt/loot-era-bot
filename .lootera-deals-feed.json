@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GC7BJKF6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "amazon basics Unisex Faux Leather Watch Organizer Box with 12 Slots |Watch Organizer with Transparent Lid |20.5D X 33.5W X 8H cm | Brown",
+    "description": "",
+    "dealPrice": 690,
+    "mrp": 3099,
+    "savings": 2409,
+    "discountPct": 78,
+    "rating": null,
+    "reviewCount": "1,348",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/717yiOqRF+L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GC7BJKF6?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T02:37:19.310Z"
+  },
+  {
     "id": "amz:B0BD1QGY4W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71CVv+-eVWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BJF1GF29?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T03:07:19.593Z"
-  },
-  {
-    "id": "amz:B09QGZFBPM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Wayona Type C to Type C 6FT/2M 65W Long Fast Charging Cable Compatible with iPhone 18, 17 Pro, Promax, Duo,Air,iPhone 16,15 Macbook Samsu...",
-    "description": "",
-    "dealPrice": 359,
-    "mrp": 1099,
-    "savings": 740,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "11,968",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61K3e5X2vDL._SL1100_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09QGZFBPM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T02:51:57.838Z"
   }
 ]
