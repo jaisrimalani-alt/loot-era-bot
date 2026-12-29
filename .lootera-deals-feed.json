@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FM37T5JX",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "boAt Rockerz 301 ANC, (~30dB) ANC, 13mm Drivers,ENx, 40ms Low Latency, Hall Switch, App Support, Bluetooth Neckband, Wireless with Mic Ea...",
+    "description": "",
+    "dealPrice": 1399,
+    "mrp": 3490,
+    "savings": 2091,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "47,861",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61rXeQIF0XL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FM37T5JX?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T16:21:49.841Z"
+  },
+  {
     "id": "amz:B0FNMP4BC4",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51gkejY0bwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GSZ8DDJX?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T18:07:26.274Z"
-  },
-  {
-    "id": "amz:B0FMYRVQ8Q",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Portronics Juicemate Go Universal Travel Adapter with 6A AC Socket Output,Universal AC Socket, All in One International Travel Fast Charg...",
-    "description": "",
-    "dealPrice": 260,
-    "mrp": 499,
-    "savings": 239,
-    "discountPct": 48,
-    "rating": null,
-    "reviewCount": "978",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61qvvNGRzuL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FMYRVQ8Q?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T17:52:21.620Z"
   }
 ]
