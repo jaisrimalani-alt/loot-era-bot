@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134570",
+    "type": "cuelinks",
+    "source": "Muscleblaze",
+    "categoryName": "Brand Offer",
+    "title": "Year-End Fitness Fiesta: Unlock Up to 50% Discounts + Additional 10% Off!",
+    "description": "Explore a vast selection of proteins and health supplements on saleTake advantage of up to 50% Off across the storeGet an extra 10% Off using coupon, up to Rs. 600Minimum transaction value? Not a thing!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "BLAZEX",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2F",
+    "postedAt": "2026-12-29T13:52:29.583Z"
+  },
+  {
     "id": "amz:B0DTTXL1W2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51+kQrPoi3L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FY6C3GXS?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T17:37:02.218Z"
-  },
-  {
-    "id": "amz:B0G4MG6SZ9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Type C to Lighting Cable for 27W Fast Charging | 480 Mbps Data Transfer | 1.2 m (3.9 ft) Perfect Cable Length | Premium Nylon Braidi...",
-    "description": "",
-    "dealPrice": 229,
-    "mrp": 999,
-    "savings": 770,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "15,117",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51llyiz422L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G4MG6SZ9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T17:22:32.582Z"
   }
 ]
