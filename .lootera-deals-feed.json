@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FBG3W8BJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Careforce Ortho Slippers for Men Daily Use, Soft EVA Cushioned Flip Flops & Sliders with Arch Support, Anti-Slip, Lightweight & Stylish C...",
+    "description": "",
+    "dealPrice": 249,
+    "mrp": 799,
+    "savings": 550,
+    "discountPct": 69,
+    "rating": null,
+    "reviewCount": "671",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FBG3W8BJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T05:22:25.911Z"
+  },
+  {
     "id": "amz:B0CQ4J4YFL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81zwlei7RyL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FS1VB862?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T07:22:08.738Z"
-  },
-  {
-    "id": "amz:B0FH24SJMQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "GLUN® Heatless Hair Curler 3 Counts Brown, Non-Damaging Overnight Curler with Hook, No Heat Curls Curling Strips for All Types, Easy Styl...",
-    "description": "",
-    "dealPrice": 197,
-    "mrp": 499,
-    "savings": 302,
-    "discountPct": 61,
-    "rating": null,
-    "reviewCount": "143",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/716f1drq2ZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FH24SJMQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T07:07:14.862Z"
   }
 ]
