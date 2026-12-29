@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134512",
+    "type": "cuelinks",
+    "source": "Crocs",
+    "categoryName": "Brand Offer",
+    "title": "Step into Savings: Up to 50% Off Your Favorite Crocs!",
+    "description": "Take advantage of up to 50% off your go-to Crocs collection! Explore trendy and comfortable footwear for every moment. Limited-time holiday deals — be sure to get yours! Accessible to all shoppers seeking comfort and sty",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "DEAL-ACTIVATED",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.crocs.in%2Fholiday-joy%3Fpage%3D1%26promotion_id%3D28-12-26-20%26promotion_name%3Dholidayjoy-hero",
+    "postedAt": "2026-12-29T07:52:28.720Z"
+  },
+  {
     "id": "amz:B0H3W2N8MP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lBkEtHr0L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H7RPRGK4?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T11:22:21.445Z"
-  },
-  {
-    "id": "amz:B0DKBLDBZX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Younick Garlic Oil (Lahsun Oil) | Perfume/Attar",
-    "description": "",
-    "dealPrice": 120,
-    "mrp": 349,
-    "savings": 229,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "221",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51tWqORLwwL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DKBLDBZX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T11:07:06.273Z"
   }
 ]
