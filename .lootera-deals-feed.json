@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D96JNKFN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Amazon Basics 20000 mAh Power Bank | 22.5W Fast Charging | Dual Output & Input | Charge 3 Devices Simultaneously | for Smartphones, TWS E...",
+    "description": "",
+    "dealPrice": 1096,
+    "mrp": 3999,
+    "savings": 2903,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "1,947",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61D2km21WCL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D96JNKFN?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T05:52:19.955Z"
+  },
+  {
     "id": "amz:B0FBG3W8BJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51B6B6RgyXL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HJZ7V1PL?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T07:51:42.534Z"
-  },
-  {
-    "id": "amz:B0FS1VB862",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "ShineXPro Microfiber Cleaning Cloth Roll, 20Pcs, 4000 Times Washable - 10X Cheaper Than Paper Kitchen Towel Roll - Ultra Absorbent Lint F...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 500,
-    "savings": 201,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "3,592",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81zwlei7RyL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FS1VB862?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T07:22:08.738Z"
   }
 ]
