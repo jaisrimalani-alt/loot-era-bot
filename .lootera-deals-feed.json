@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CQ4J4YFL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Noise Twist Go Round dial Smartwatch with BT Calling, 1.39&#34; Display, Metal Build, 100+ Watch Faces, IP68, Sleep Tracking, 100+ Sports...",
+    "description": "",
+    "dealPrice": 1999,
+    "mrp": 5999,
+    "savings": 4000,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "59,626",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61q0ZgCYoJL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CQ4J4YFL?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T04:52:35.515Z"
+  },
+  {
     "id": "amz:B0H8Y83TPD",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/716f1drq2ZL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FH24SJMQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T07:07:14.862Z"
-  },
-  {
-    "id": "amz:B09D8BQM7C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "DOCTOR EXTRA SOFT Care Diabetic Orthopedic Pregnancy Flat Super Comfort Dr Flipflops and House Slippers For Women's and Girl's",
-    "description": "",
-    "dealPrice": 451,
-    "mrp": 999,
-    "savings": 548,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "61,334",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09D8BQM7C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T06:22:03.429Z"
   }
 ]
