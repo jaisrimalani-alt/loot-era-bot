@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FBFXPY1N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Careforce Ortho Slippers for Women Daily Use, EVA Cushioned Anti-Slip Sliders & Flip Flops | Arch Support Chappal for Daily Comfort & All...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 799,
+    "savings": 600,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "375",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/510sE7C5XYL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXPY1N?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T10:06:50.459Z"
+  },
+  {
     "id": "cue:134523",
     "type": "cuelinks",
     "source": "Beardo",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/419VNrtrp8L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B08HN3N28W?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T15:21:52.867Z"
-  },
-  {
-    "id": "amz:B0HR8L18QH",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Glitter Star Tree Topper Gold",
-    "description": "",
-    "dealPrice": 192,
-    "mrp": 399,
-    "savings": 207,
-    "discountPct": 52,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71KAqEZTQPL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HR8L18QH?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T15:07:28.539Z"
   }
 ]
