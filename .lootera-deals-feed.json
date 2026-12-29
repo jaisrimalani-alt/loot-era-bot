@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134534",
+    "type": "cuelinks",
+    "source": "Boat",
+    "categoryName": "Brand Offer",
+    "title": "Boat Head Days: Catch Up to 80% Off + Extra 5% On Your Favorite Gear!",
+    "description": "Discover stylish boAt audio products, like headphones and chargers, at remarkable prices. This offer is open to everyone! Use the coupon code for an additional 5% discount. Shop quickly – transform your sound experience",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "BOATHEAD",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fpages%2Fboathead-days",
+    "postedAt": "2026-12-29T10:22:34.417Z"
+  },
+  {
     "id": "amz:B0FBFXPY1N",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71-38+96n0L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H4WM1SJ4?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T16:37:26.984Z"
-  },
-  {
-    "id": "amz:B08HN3N28W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Vaseline Lip Care | Rosy Lips Tinted Lip Balm Stick | Up to 48Hr Moisturization | with Almond Oil & Rose Extract | Made in South Korea | ...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 299,
-    "savings": 150,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "701",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/419VNrtrp8L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B08HN3N28W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T15:21:52.867Z"
   }
 ]
