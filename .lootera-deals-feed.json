@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DTTXL1W2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Vyb Aura Quartz Analog Silver & Pink Dial Watch for Women",
+    "description": "",
+    "dealPrice": 1185,
+    "mrp": 2420,
+    "savings": 1235,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "466",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/719dLloXJCL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DTTXL1W2?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T11:51:51.447Z"
+  },
+  {
     "id": "cue:134534",
     "type": "cuelinks",
     "source": "Boat",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51llyiz422L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G4MG6SZ9?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T17:22:32.582Z"
-  },
-  {
-    "id": "amz:B0H4WM1SJ4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Parachute Advansed Rosemary enriched Coconut Hair Oil For Promoting Hair Growth, 100ml| Up to 2x Thicker Hair| Nourishes & Strengthens Ha...",
-    "description": "",
-    "dealPrice": 69,
-    "mrp": 119,
-    "savings": 50,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "5,273",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71-38+96n0L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H4WM1SJ4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T16:37:26.984Z"
   }
 ]
