@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3W2N8MP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "PHILIPS TAH4050 Wireless Bluetooth Headphones with Mic, 40mm Dynamic Drivers, Bluetooth 6.0, Up to 30H Playtime, Dual Device Pairing, USB...",
+    "description": "",
+    "dealPrice": 1199,
+    "mrp": 3999,
+    "savings": 2800,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "369",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ZpvkUgwfL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3W2N8MP?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T07:45:23.277Z"
+  },
+  {
     "id": "cue:134502",
     "type": "cuelinks",
     "source": "Beardo",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51tWqORLwwL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DKBLDBZX?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T11:07:06.273Z"
-  },
-  {
-    "id": "amz:B0FLF5KFQ8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Wave Call 3 Smartwatch 1.83” HD Display with Animated Watch Faces; BT Calling, Functional Crown, Multiple Sports Modes, IP68, HR, Sp...",
-    "description": "",
-    "dealPrice": 1099,
-    "mrp": 6999,
-    "savings": 5900,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "28,083",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71HwtfJ3c6L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FLF5KFQ8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T10:52:07.393Z"
   }
 ]
