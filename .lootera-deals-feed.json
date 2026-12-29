@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BD1QGY4W",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Oneplus Nord 2 5G Back Cover Soft Matte Liquid Silicone TPU | Camera Protection | Shockproof Slim Back Case for Oneplus Nord 2 5G ...",
+    "description": "",
+    "dealPrice": 170,
+    "mrp": 999,
+    "savings": 829,
+    "discountPct": 83,
+    "rating": null,
+    "reviewCount": "21,628",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51mbdR5+VGL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BD1QGY4W?tag=looteradea0b5-21",
+    "postedAt": "2026-12-29T01:52:21.488Z"
+  },
+  {
     "id": "amz:B0H25YRKN5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61K3e5X2vDL._SL1100_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09QGZFBPM?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T02:51:57.838Z"
-  },
-  {
-    "id": "amz:B0H37X8YBW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "HAMMER Airflow Neo Bubblegum Earbuds with 80H Playtime, 13mm Titanium Driver, 40ms Gaming Mode, Fast Charging Buds, Type-C Charging, Voic...",
-    "description": "",
-    "dealPrice": 649,
-    "mrp": 2499,
-    "savings": 1850,
-    "discountPct": 74,
-    "rating": null,
-    "reviewCount": "3,894",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61x5hlZ-yGL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H37X8YBW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T02:37:27.755Z"
   }
 ]
