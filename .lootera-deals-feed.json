@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134612",
+    "type": "cuelinks",
+    "source": "Libas",
+    "categoryName": "Brand Offer",
+    "title": "Get Up to 75% Discount on Short Kurtis",
+    "description": "Get 75% off on your favorite Short Kurtis. Starting at just Rs. 399. Available in various materials like cotton and silk. Order now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Fshort-kurtis%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
+    "postedAt": "2026-12-30T09:52:45.223Z"
+  },
+  {
     "id": "cue:134613",
     "type": "cuelinks",
     "source": "Libas",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61lBJIu0AVL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CHZ2NZXT?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T12:07:24.819Z"
-  },
-  {
-    "id": "amz:B0DG1DQ2S7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum with Cica Soothes & Calms Acne-Prone Skin | Korean Skincare Products",
-    "description": "",
-    "dealPrice": 1299,
-    "mrp": 3400,
-    "savings": 2101,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "8,779",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61sSYnrc1zL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DG1DQ2S7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T11:22:13.926Z"
   }
 ]
