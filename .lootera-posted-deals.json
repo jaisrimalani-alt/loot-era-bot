@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0G2H4R5YB",
     "cue:133667",
     "cue:133674",
     "amz:B0FSRNBCMT",
@@ -599,14 +598,15 @@
     "cue:134617",
     "cue:134608",
     "cue:134620",
-    "cue:134621"
+    "cue:134621",
+    "cue:134619"
   ],
-  "categoryIndex": 5,
+  "categoryIndex": 6,
   "recentCuelinksBrands": [
-    "Sirona",
     "Libas",
     "MakeMyTrip (Hotels)",
     "Libas",
+    "MakeMyTrip (Hotels)",
     "MakeMyTrip (Hotels)",
     "MakeMyTrip (Hotels)"
   ],
