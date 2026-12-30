@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134620",
+    "type": "cuelinks",
+    "source": "MakeMyTrip (Hotels)",
+    "categoryName": "Brand Offer",
+    "title": "Enjoy a Stunning 15% Discount on Your Next International Hotel Reservation with Amex!",
+    "description": "Get an immediate 15% off when you book select international hotels. Receive up to ₹20,000 off on transactions totaling ₹20,000 or more. Don’t forget the EMI option available for American Express Credit Card payments. Thi",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "AMEXINTEMI",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fhotels%2F",
+    "postedAt": "2026-12-30T10:52:46.497Z"
+  },
+  {
     "id": "cue:134608",
     "type": "cuelinks",
     "source": "Libas",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51--0vhVZWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GYPTK3D9?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T19:07:26.812Z"
-  },
-  {
-    "id": "amz:B0CND1Q7T2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "AKANSHA Keshprapti Ayurvedic Non Sticky Anti Dandruff Hair Fall Control Hair Oil (100ML)",
-    "description": "",
-    "dealPrice": 111,
-    "mrp": 185,
-    "savings": 74,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "357",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61VxCGBiz9L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CND1Q7T2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T17:37:27.473Z"
   }
 ]
