@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134615",
+    "type": "cuelinks",
+    "source": "Sirona",
+    "categoryName": "Brand Offer",
+    "title": "Buy Sirona Period Stain Remover Wipes Today for Just Rs. 197",
+    "description": "Don't miss out on Period Stain Remover Wipes for only Rs. 197No need for water. Available in a convenient set of 10. Get yours now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fthesirona.com%2Fproducts%2Fsirona-period-stain-remover-wipes-pack-of-10",
+    "postedAt": "2026-12-30T10:00:06.918Z"
+  },
+  {
     "id": "cue:134612",
     "type": "cuelinks",
     "source": "Libas",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/8159yPq365L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09RV5MGQ2?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T12:37:22.693Z"
-  },
-  {
-    "id": "amz:B0CHZ2NZXT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Pikkme OnePlus 10R 5G / 10R Prime 5G Back Cover Soft Matte Liquid Silicone TPU | Camera Protection | Shockproof Slim Back Case for OnePlu...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "21,581",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61lBJIu0AVL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CHZ2NZXT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T12:07:24.819Z"
   }
 ]
