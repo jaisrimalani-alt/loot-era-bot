@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B09VTDMRY7",
     "amz:B0FN4GMKG4",
     "amz:B0FN4KHG5C",
     "amz:B0FMR7XH7W",
@@ -599,9 +598,10 @@
     "amz:B0BD7YHZWT",
     "cue:134574",
     "amz:B0HGDRCVNK",
-    "cue:134576"
+    "cue:134576",
+    "amz:B0GW69R46K"
   ],
-  "categoryIndex": 0,
+  "categoryIndex": 1,
   "recentCuelinksBrands": [
     "Bla Bli Blu",
     "Beardo",

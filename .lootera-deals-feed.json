@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GW69R46K",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Tecno POP X 5G (Ripple Green, 6GB+128GB) | 6500mAh+45W Fast Charger | IP64 Pro | MIL-STD 810H Protection | Upto 18GB* RAM | Fastest 8X Ne...",
+    "description": "",
+    "dealPrice": 16999,
+    "mrp": 31999,
+    "savings": 15000,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "357",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61atDI4JmDL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GW69R46K?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T05:21:51.546Z"
+  },
+  {
     "id": "cue:134576",
     "type": "cuelinks",
     "source": "Tata Cliq",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61bB+v8qJqL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DSFTRX77?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T07:07:22.317Z"
-  },
-  {
-    "id": "amz:B0CP2FPPM5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Ant Esports AEKS100 Kitchen Weighing Machine/Food Scale for Health, Fitness, Shop,Home Baking & Cooking with Large LCD Display,Tare Funct...",
-    "description": "",
-    "dealPrice": 189,
-    "mrp": 1199,
-    "savings": 1010,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "1,419",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81L0o2W3BwL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CP2FPPM5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T06:52:22.977Z"
   }
 ]
