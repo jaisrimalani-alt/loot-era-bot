@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134630",
+    "type": "cuelinks",
+    "source": "Strch",
+    "categoryName": "Brand Offer",
+    "title": "Strch Festive Sale: Buy 2 at Rs. 1799, 3 at Rs. 1999 – Shop Now!",
+    "description": "Check out our latest activewear collection, perfect for all your fitness needs. Limited time offer: Buy 2 at just Rs. 1799 or 3 for Rs. 1999! Receive 10% off your first order with our special coupon code. Take advantage",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "NEW10",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fstrch.com%2F",
+    "postedAt": "2026-12-30T13:37:29.974Z"
+  },
+  {
     "id": "amz:B0G2H4R5YB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61n5ZL2ZM3L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G52Y6JCZ?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T03:52:06.878Z"
-  },
-  {
-    "id": "amz:B0HNDHF2WQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "DOCTOR HEALTH SUPER SOFT Men's Chunky Sole Clogs | Perforated Breathable Upper | Textured Cushioned Footbed | Lightweight Slip-On for Hom...",
-    "description": "",
-    "dealPrice": 694,
-    "mrp": 2499,
-    "savings": 1805,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "165",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71R4Uf8zZuL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HNDHF2WQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T03:37:22.891Z"
   }
 ]
