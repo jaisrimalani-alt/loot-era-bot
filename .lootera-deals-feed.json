@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FN4GMKG4",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Modern Analog Watch, Silver and Black Two-Tone Stainless Steel Band, Octagonal Case, White Dial for Men",
+    "description": "",
+    "dealPrice": 395,
+    "mrp": 1199,
+    "savings": 804,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "740",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51BGiIthBAL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FN4GMKG4?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T06:52:32.232Z"
+  },
+  {
     "id": "amz:B0DF2WPJ1G",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/511fPrnY+bL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0B6Y3FNV7?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T08:42:21.248Z"
-  },
-  {
-    "id": "amz:B0GMDNKHP5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "HAMMER Drop X1 5W Bluetooth Speaker with Twin Pairing, Bluetooth v6.0, 32 Hours Playtime, 52mm Drivers (Green)",
-    "description": "",
-    "dealPrice": 599,
-    "mrp": 3499,
-    "savings": 2900,
-    "discountPct": 83,
-    "rating": null,
-    "reviewCount": "1,626",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61qDdOAh47L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GMDNKHP5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T08:37:28.045Z"
   }
 ]
