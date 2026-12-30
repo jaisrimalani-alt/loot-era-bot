@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HLGC4NMD",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Aootek 180W Led Solar Street Light Outdoor,10000LM IP65 Waterproof Solar Security Flood Lights Outdoor Motion Sensor, Wired Security Sola...",
+    "description": "",
+    "dealPrice": 649,
+    "mrp": 1199,
+    "savings": 550,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "48,507",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71POHbOJNFL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HLGC4NMD?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T12:22:34.013Z"
+  },
+  {
     "id": "amz:B0GXPD559W",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51FJGnIz9wL._SL1264_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FPG86ZS9?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T02:37:17.326Z"
-  },
-  {
-    "id": "amz:B0HSTXJRQV",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Red Tape Declan Walking Slip-On Shoes for Men in Grey",
-    "description": "",
-    "dealPrice": 1262,
-    "mrp": 7899,
-    "savings": 6637,
-    "discountPct": 84,
-    "rating": null,
-    "reviewCount": "30",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Al+miiqqL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HSTXJRQV?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T02:06:55.589Z"
   }
 ]
