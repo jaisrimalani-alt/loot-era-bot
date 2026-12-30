@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134617",
+    "type": "cuelinks",
+    "source": "MakeMyTrip (Hotels)",
+    "categoryName": "Brand Offer",
+    "title": "Weekend Getaway Bonanza: Up to 30% Off Hotels + Extra SBI Card Rewards",
+    "description": "Take advantage of up to 30% off on your next hotel reservation. Extra rewards await with our SBI Debit Card exclusive offer. Craft your perfect escape at fantastic prices. Limited-time opportunity—seize the moment and bo",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "MMTESCAPE",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fpromos%2Fescape-recharge-long-weekend-sale-161226.html%3F_uCurrency%3DINR",
+    "postedAt": "2026-12-30T10:22:45.017Z"
+  },
+  {
     "id": "cue:134611",
     "type": "cuelinks",
     "source": "Libas",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/5151BEJxlsL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DTYJ9Q8P?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T14:37:27.039Z"
-  },
-  {
-    "id": "amz:B0GR6MSFTY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Desk Calendar 2027, Motivational Table Planner with Notes",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 599,
-    "savings": 420,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "75",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71WisbVZZZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GR6MSFTY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T12:52:28.295Z"
   }
 ]
