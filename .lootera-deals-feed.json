@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09VTDMRY7",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "FUR JADEN Anti Theft Number Lock Backpack Bag with 15.6 Inch Laptop Compartment, USB Charging Port & Organizer Pocket for Men Women Boys ...",
+    "description": "",
+    "dealPrice": 679,
+    "mrp": 2000,
+    "savings": 1321,
+    "discountPct": 66,
+    "rating": null,
+    "reviewCount": "18,103",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61egMfcDWlL._SL1385_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09VTDMRY7?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T05:36:58.819Z"
+  },
+  {
     "id": "amz:B0GW69R46K",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71bt-vLU5wL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HJ7W9F8M?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T07:36:49.383Z"
-  },
-  {
-    "id": "amz:B0DSFTRX77",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Samsung Galaxy 45W Travel Adaptor (Without Cable), Black",
-    "description": "",
-    "dealPrice": 580,
-    "mrp": 3499,
-    "savings": 2919,
-    "discountPct": 83,
-    "rating": null,
-    "reviewCount": "4,263",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61bB+v8qJqL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DSFTRX77?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T07:07:22.317Z"
   }
 ]
