@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134610",
+    "type": "cuelinks",
+    "source": "MakeMyTrip (Hotels)",
+    "categoryName": "Brand Offer",
+    "title": "Grab Your 10% Off on Homestay Bookings Today!",
+    "description": "Score a flat 10% off when booking your homestay. Plan that getaway without breaking the bank. This exciting offer is available for a limited time only. Everyone can take advantage—what are you waiting for?",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "HOMESTAYS",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fpromos%2Faa-stays-offers-111226.html%3F_uCurrency%3DINR",
+    "postedAt": "2026-12-30T09:22:32.618Z"
+  },
+  {
     "id": "amz:B0H2Z21457",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Zp3KE1XzL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CV48C7S3?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T11:07:33.179Z"
-  },
-  {
-    "id": "amz:B0GPDRBRBX",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt Wave Sigma 3 Curv Smartwatch with 2.01” (5.33 cm) Immersive Curved Display, Metallic Finish, Functional Crown, BT Calling, Sleep, St...",
-    "description": "",
-    "dealPrice": 1499,
-    "mrp": 6499,
-    "savings": 5000,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "620",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71jku1voAaL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GPDRBRBX?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T09:36:50.517Z"
   }
 ]

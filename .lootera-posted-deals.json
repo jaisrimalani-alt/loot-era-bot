@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0987SS1G2",
     "amz:B09GVHKCBD",
     "amz:B0DZBYCFP6",
     "amz:B08TV2P1N8",
@@ -599,16 +598,17 @@
     "amz:B0FN4GMKG4",
     "cue:134602",
     "amz:B0DTJR1Z2D",
-    "amz:B0H2Z21457"
+    "amz:B0H2Z21457",
+    "cue:134610"
   ],
-  "categoryIndex": 4,
+  "categoryIndex": 5,
   "recentCuelinksBrands": [
-    "Beardo",
     "Boat",
     "Muscleblaze",
     "Firstcry",
     "Tata Cliq",
-    "Boat"
+    "Boat",
+    "MakeMyTrip (Hotels)"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
