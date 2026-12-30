@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HSW1P2SR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Lice comb for women & kids | Nit & Lice removal Comb | Lice Metal comb",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 500,
+    "savings": 351,
+    "discountPct": 70,
+    "rating": null,
+    "reviewCount": "34",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81oKwlMmJOL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HSW1P2SR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T23:22:28.569Z"
+  },
+  {
     "id": "amz:B0CKBTM7HX",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51GGwjwSr0L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DDHM6D3L?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T05:52:18.222Z"
-  },
-  {
-    "id": "cue:134439",
-    "type": "cuelinks",
-    "source": "Mymuse",
-    "categoryName": "Brand Offer",
-    "title": "Celebrate with MyMuse: Up to 70% Off + Flat 15% Off Across the Site!",
-    "description": "Shop without any minimum transaction! Discover the range of MyMuse intimate wellness items. Apply the promo code for an extra 15% Off. Don’t wait, grab this deal now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "NY15",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fmymuse.in%2F",
-    "postedAt": "2026-12-28T05:22:27.135Z"
   }
 ]
