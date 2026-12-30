@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134608",
+    "type": "cuelinks",
+    "source": "Libas",
+    "categoryName": "Brand Offer",
+    "title": "Libas Winter Wonderland | 50-70% Off Plus Extra Rs. 200 Off!",
+    "description": "Enjoy 50-70% off on stylish ethnic fashion. Receive Rs. 200 off on orders over Rs. 2899. Explore stunning range of sarees and suit sets. Buy now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "SALE200",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2F%3Fclick_id%3D6b34c9815ee873eaf280e0e7%26utm_campaign%3Dtrackier_2%26utm_source%3D5_301233_20261230cl94qsmpun8s%26utm_term%3D6b34c9815ee873eaf280e0e7",
+    "postedAt": "2026-12-30T10:37:41.486Z"
+  },
+  {
     "id": "cue:134617",
     "type": "cuelinks",
     "source": "MakeMyTrip (Hotels)",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61VxCGBiz9L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CND1Q7T2?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T17:37:27.473Z"
-  },
-  {
-    "id": "amz:B0DTYJ9Q8P",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Biotique Morning Nectar Flawless Skin moisturizer for All Skin Types, 380ml (190ml x 2)",
-    "description": "",
-    "dealPrice": 323,
-    "mrp": 850,
-    "savings": 527,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "52,919",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/5151BEJxlsL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DTYJ9Q8P?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T14:37:27.039Z"
   }
 ]
