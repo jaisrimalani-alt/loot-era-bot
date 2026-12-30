@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GZVCPZTQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Kids Edition Super Hero 3D Heads Up with 6 Image Projection Digital Watch for Kids",
+    "description": "",
+    "dealPrice": 275,
+    "mrp": 1499,
+    "savings": 1224,
+    "discountPct": 82,
+    "rating": null,
+    "reviewCount": "629",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61-feQQmNuL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GZVCPZTQ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T05:52:31.919Z"
+  },
+  {
     "id": "amz:B09VTDMRY7",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71rJ+Or2grL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B006QHB88O?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T07:51:57.681Z"
-  },
-  {
-    "id": "amz:B0HJ7W9F8M",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "Scotch-Brite Sponge Wipes Reusable Kitchen & House Cleaning Wipes, Easy to Use, Cleans Mess in a Swipe, Multicolor, Biodegradable, Pack of 4",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 320,
-    "savings": 141,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "197",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71bt-vLU5wL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HJ7W9F8M?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T07:36:49.383Z"
   }
 ]
