@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0GZVCPZTQ",
-    "amz:B0DTJR1Z2D",
     "amz:B09VTDMRY7",
     "amz:B0FN4GMKG4",
     "amz:B0FN4KHG5C",
@@ -599,16 +597,18 @@
     "amz:B0DG2WDRCM",
     "amz:B0FX418XT8",
     "amz:B0BD7YHZWT",
-    "cue:134574"
+    "cue:134574",
+    "amz:B0HGDRCVNK",
+    "cue:134576"
   ],
-  "categoryIndex": 6,
+  "categoryIndex": 0,
   "recentCuelinksBrands": [
-    "Beardo",
     "Bla Bli Blu",
     "Beardo",
     "Boat",
     "Muscleblaze",
-    "Firstcry"
+    "Firstcry",
+    "Tata Cliq"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
