@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134613",
+    "type": "cuelinks",
+    "source": "Libas",
+    "categoryName": "Brand Offer",
+    "title": "Get 2 Premium Libas Fragrances for Just Rs. 1199 Today",
+    "description": "Get 2 luxurious Libas fragrances at price of Rs. 1199Pick from 3 alluring, long-lasting fragrances. Limited period offer. Buy now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Fperfumes-special-offer%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
+    "postedAt": "2026-12-30T09:37:35.331Z"
+  },
+  {
     "id": "cue:134610",
     "type": "cuelinks",
     "source": "MakeMyTrip (Hotels)",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61sSYnrc1zL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DG1DQ2S7?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T11:22:13.926Z"
-  },
-  {
-    "id": "amz:B0CV48C7S3",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Portronics Konnect X 60W Type C to Type C Unbreakable Nylon Braided Cable, 2M Fast Charging Cable for iPhone 15 series, iPad, Samsung Gal...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 999,
-    "savings": 800,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "9,626",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Zp3KE1XzL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CV48C7S3?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T11:07:33.179Z"
   }
 ]
