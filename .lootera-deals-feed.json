@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134622",
+    "type": "cuelinks",
+    "source": "MakeMyTrip (Hotels)",
+    "categoryName": "Brand Offer",
+    "title": "Experience Luxury at Taj: Enjoy Up to 15% Off & Breakfast Included!",
+    "description": "Plan your next adventure with savings of 15% at Taj. Indulge in a complimentary breakfast as part of your stay. Offer valid for bookings and stays through January 31, 2027. Everyone can benefit from this limited-time opp",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fpromos%2Ftaj-stays-210826.html%3Fdetail_image%3Dno%26_uCurrency%3DINR",
+    "postedAt": "2026-12-30T12:37:19.449Z"
+  },
+  {
     "id": "amz:B0HLGC4NMD",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71lJnttqcML._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CSK7TFFM?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T02:51:56.559Z"
-  },
-  {
-    "id": "amz:B0FPG86ZS9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "DIZORO Compatible with iPhone 17 Case 6.3, Slim Liquid Silicone 3 Layers Full Covered Soft Gel Rubber Phone Cases Protective Back Cover 6...",
-    "description": "",
-    "dealPrice": 275,
-    "mrp": 1299,
-    "savings": 1024,
-    "discountPct": 79,
-    "rating": null,
-    "reviewCount": "6,993",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51FJGnIz9wL._SL1264_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FPG86ZS9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T02:37:17.326Z"
   }
 ]
