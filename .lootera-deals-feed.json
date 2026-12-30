@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FX418XT8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Arencia Vitamin C Booster Shot, 5% Dual Vitamin C + Glutathione Serum for Dark Spot Care | Korean Skincare Products",
+    "description": "",
+    "dealPrice": 649,
+    "mrp": 1650,
+    "savings": 1001,
+    "discountPct": 61,
+    "rating": null,
+    "reviewCount": "6,973",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51CF4EwEADL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FX418XT8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T04:37:35.621Z"
+  },
+  {
     "id": "amz:B0DG2WDRCM",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/6105bdJFW3L._SL1254_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HBX7G8HP?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T03:52:19.282Z"
-  },
-  {
-    "id": "amz:B0GDG2JFDK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Zebronics USB Extension Cable, 1.5 Meter Length, 480Mbps Data Transfer, Full Copper Core, Nickel-Plated Connectors, Durable Build, For TV...",
-    "description": "",
-    "dealPrice": 129,
-    "mrp": 599,
-    "savings": 470,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "1,015",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Sm3PYWxZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GDG2JFDK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T02:37:19.140Z"
   }
 ]
