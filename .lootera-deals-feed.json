@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3KZ4VQR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Flip Cover for Motorola Moto G37 Power 5G Leather Finish | Inside TPU with Card Pockets | Wallet Stand and Shock Proof | Complete ...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "60,476",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71tm+onvK+L._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3KZ4VQR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T14:22:28.493Z"
+  },
+  {
     "id": "cue:134630",
     "type": "cuelinks",
     "source": "Strch",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61g9F6LXKqL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B008FWZ5MS?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T04:07:00.614Z"
-  },
-  {
-    "id": "amz:B0G52Y6JCZ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Pilgrim Vitamin C Face Moisturizer with 3% Niacinamide & Glutathione - 50g",
-    "description": "",
-    "dealPrice": 203,
-    "mrp": 345,
-    "savings": 142,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "644",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61n5ZL2ZM3L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G52Y6JCZ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T03:52:06.878Z"
   }
 ]
