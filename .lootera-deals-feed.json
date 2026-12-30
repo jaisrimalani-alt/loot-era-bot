@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134621",
+    "type": "cuelinks",
+    "source": "MakeMyTrip (Hotels)",
+    "categoryName": "Brand Offer",
+    "title": "Save Up to 15% on Ginger Hotel Bookings!",
+    "description": "Take advantage of up to 15% off on your hotel reservations. Make your bookings from December 7 to December 31, 2026. Stay any time from December 7, 2026 until March 31, 2027. This exclusive deal is open to all—act fast!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fpromos%2Fginger-hotels-offer-010525.html%3Fdetail_image%3Dno%26_uCurrency%3DINR",
+    "postedAt": "2026-12-30T11:07:58.005Z"
+  },
+  {
     "id": "cue:134620",
     "type": "cuelinks",
     "source": "MakeMyTrip (Hotels)",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/610qStwyAoL._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H4H12WZG?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T19:37:08.584Z"
-  },
-  {
-    "id": "amz:B0GYPTK3D9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Foot Alignment Socks women 5 Finger Toe Separator for Men & Women (Free Size | Black) Plantar Fasciitis Leg Foot Pain Relief Bunion Corre...",
-    "description": "",
-    "dealPrice": 301,
-    "mrp": 499,
-    "savings": 198,
-    "discountPct": 40,
-    "rating": null,
-    "reviewCount": "850",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51--0vhVZWL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GYPTK3D9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T19:07:26.812Z"
   }
 ]
