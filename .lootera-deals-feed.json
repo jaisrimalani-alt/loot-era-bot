@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DCP4YY16",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Impakto Barefoot Rooted Wide feet Shoes for Men | Lightweight Running & Training Shoes with Soft Sole & Superior Grip | Running, Jogging ...",
+    "description": "",
+    "dealPrice": 976,
+    "mrp": 2999,
+    "savings": 2023,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "2,713",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ucfxShFYL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DCP4YY16?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T03:52:20.624Z"
+  },
+  {
     "id": "amz:B0G6F726G9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81c4Cf2RIXL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BC8MH6YY?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T02:22:14.205Z"
-  },
-  {
-    "id": "amz:B0FMKPBPLB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "The Derma Co 10% Niacinamide Face Serum with 2% Zinc PCA | Visibly Reduces Acne Marks in 14 Days | Deep Penetration Formula™ | Controls O...",
-    "description": "",
-    "dealPrice": 265,
-    "mrp": 449,
-    "savings": 184,
-    "discountPct": 41,
-    "rating": null,
-    "reviewCount": "17,407",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61He-eQwOkL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FMKPBPLB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T02:00:36.503Z"
   }
 ]
