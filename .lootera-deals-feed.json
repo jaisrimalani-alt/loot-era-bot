@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09D8CXJ2Q",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR EXTRA SOFT Care Diabetic Orthopedic Pregnancy Flat Super Comfort Dr Flipflops and House Slippers For Women's and Girl's",
+    "description": "",
+    "dealPrice": 478,
+    "mrp": 999,
+    "savings": 521,
+    "discountPct": 52,
+    "rating": null,
+    "reviewCount": "61,395",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09D8CXJ2Q?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T02:37:11.197Z"
+  },
+  {
     "id": "amz:B0CZXVVC1C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51ATLjz7WXL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0765B3TH7?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T01:52:11.962Z"
-  },
-  {
-    "id": "amz:B0GZNHB218",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "boAt 2026 Launch Airdopes Joy v2, 35H Battery, Pocketable Design, ASAP™ Charge, 13mm Drivers, Easy Touch Controls, ENx™ Tech, IWP™ & App ...",
-    "description": "",
-    "dealPrice": 1099,
-    "mrp": 3490,
-    "savings": 2391,
-    "discountPct": 69,
-    "rating": null,
-    "reviewCount": "13,062",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/514jLzHX86L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GZNHB218?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T18:37:25.823Z"
   }
 ]
