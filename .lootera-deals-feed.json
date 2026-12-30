@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CZXVVC1C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Wayona Type C to Type C 65W/3.25A Fast Charging 3M/10ft Long Braided USB C to C Cable Compatible with iPhone 15 Series,Samsung Galaxy S25...",
+    "description": "",
+    "dealPrice": 499,
+    "mrp": 1099,
+    "savings": 600,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "12,035",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71-UmPyK6-L._SL1200_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CZXVVC1C?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T01:52:02.087Z"
+  },
+  {
     "id": "amz:B0DJBV4BCP",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/514jLzHX86L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GZNHB218?tag=looteradea0b5-21",
     "postedAt": "2026-12-26T18:37:25.823Z"
-  },
-  {
-    "id": "amz:B0GD7JFTJ8",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Trendy Korean Sling Bag for Women | Canvas Stylish Ladies Crossbody Shoulder Bag | Compact Lightweight Handbag for Regular Use, Travel, C...",
-    "description": "",
-    "dealPrice": 247,
-    "mrp": 999,
-    "savings": 752,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "220",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51CaOHnGmrL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GD7JFTJ8?tag=looteradea0b5-21",
-    "postedAt": "2026-12-26T18:22:24.271Z"
   }
 ]
