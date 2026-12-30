@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0D6W8PWXT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "The Derma Co 1% Hyaluronic Sunscreen SPF 50 Aqua Gel, PA++++ (10 g) SPF 50 PA++++ | New Age UV Filters | PPD39 | Up To 12-Hour Photostabi...",
+    "description": "",
+    "dealPrice": 99,
+    "mrp": 990,
+    "savings": 891,
+    "discountPct": 90,
+    "rating": null,
+    "reviewCount": "44,401",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51YL7iY0NjL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0D6W8PWXT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T14:52:21.026Z"
+  },
+  {
     "id": "amz:B0H3KZ4VQR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71hWHCvPCLL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CV42PXQN?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T04:22:01.587Z"
-  },
-  {
-    "id": "amz:B008FWZ5MS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Samsung Original Type C to C Cable - 3.28 Feet (1 Meter), Black",
-    "description": "",
-    "dealPrice": 321,
-    "mrp": 599,
-    "savings": 278,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "4,057",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61g9F6LXKqL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B008FWZ5MS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T04:07:00.614Z"
   }
 ]
