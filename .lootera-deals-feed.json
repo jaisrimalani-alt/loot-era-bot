@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134611",
+    "type": "cuelinks",
+    "source": "Libas",
+    "categoryName": "Brand Offer",
+    "title": "Avail Women’s Shawls Now Starting at Rs. 1349",
+    "description": "Grab shawls for women from just Rs. 1349. Dive into collections featuring knitted, embroidered, and more. Enjoy a wide range of unique designs and patterns. Perfectly cozy for winter while keeping you fashionable!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Fwomen-shawls%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
+    "postedAt": "2026-12-30T10:07:53.324Z"
+  },
+  {
     "id": "cue:134615",
     "type": "cuelinks",
     "source": "Sirona",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71WisbVZZZL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GR6MSFTY?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T12:52:28.295Z"
-  },
-  {
-    "id": "amz:B09RV5MGQ2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Dual Gel Heavy Duty Trimmable Insoles | For Loose Shoes or Replacing Existing Insoles | Thick Shoe Inserts | Extra Comfort and Support | ...",
-    "description": "",
-    "dealPrice": 689,
-    "mrp": 1699,
-    "savings": 1010,
-    "discountPct": 59,
-    "rating": null,
-    "reviewCount": "8,839",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/8159yPq365L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09RV5MGQ2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T12:37:22.693Z"
   }
 ]
