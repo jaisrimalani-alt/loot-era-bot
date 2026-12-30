@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DG2WDRCM",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "amazon basics 10000mAh 20W Fast Charging Power Bank and 15W Wireless Output | Type C Power Delivery (Input & Output) Quick Charge| Two Wa...",
+    "description": "",
+    "dealPrice": 850,
+    "mrp": 5999,
+    "savings": 5149,
+    "discountPct": 86,
+    "rating": null,
+    "reviewCount": "817",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61Vl9TF2+DL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DG2WDRCM?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T04:22:17.819Z"
+  },
+  {
     "id": "amz:B0DCP4YY16",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Sm3PYWxZL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GDG2JFDK?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T02:37:19.140Z"
-  },
-  {
-    "id": "amz:B0BC8MH6YY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Sparkmate By Crystal Stainless Steel Multipurpose Scrubber/Scourer 15gram (Pack of 1)",
-    "description": "",
-    "dealPrice": 13,
-    "mrp": 29,
-    "savings": 16,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "735",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81c4Cf2RIXL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BC8MH6YY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T02:22:14.205Z"
   }
 ]
