@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HWTFP7KW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "BOXJOY Set of 2 Metal Bathroom Organiser | Self Adhesive Wall Mounted Shelf",
+    "description": "",
+    "dealPrice": 449,
+    "mrp": 790,
+    "savings": 341,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "46",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61vEP7yiZcL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HWTFP7KW?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T15:07:22.555Z"
+  },
+  {
     "id": "amz:B0D6W8PWXT",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2F",
     "postedAt": "2026-12-28T05:07:24.868Z"
-  },
-  {
-    "id": "amz:B0CV42PXQN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Portronics Konnect X 60W Type C to Type C Unbreakable Nylon Braided Cable, 1M Fast Charging Cable for iPhone 15 series, iPad, Samsung Gal...",
-    "description": "",
-    "dealPrice": 159,
-    "mrp": 699,
-    "savings": 540,
-    "discountPct": 77,
-    "rating": null,
-    "reviewCount": "9,643",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71hWHCvPCLL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CV42PXQN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T04:22:01.587Z"
   }
 ]
