@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DTJR1Z2D",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Watches",
+    "title": "Watch Repair Kit for Wristwatch Repair",
+    "description": "",
+    "dealPrice": 694,
+    "mrp": 1421,
+    "savings": 727,
+    "discountPct": 51,
+    "rating": null,
+    "reviewCount": "242",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/717bbwjr8HL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DTJR1Z2D?tag=looteradea0b5-21",
+    "postedAt": "2026-12-30T08:07:37.899Z"
+  },
+  {
     "id": "cue:134602",
     "type": "cuelinks",
     "source": "Boat",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41H7NUu+b4L._SL1200_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0B6HM36Z8?tag=looteradea0b5-21",
     "postedAt": "2026-12-27T09:22:20.855Z"
-  },
-  {
-    "id": "amz:B0D2DQ7NPF",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Sturlite Konvert Multiplug| 6-16 Amp| 2-Pin & 3-Pin Socket| Universal AC Travel Adapter| Premium Polycarbonate Body Socket| Compact Conve...",
-    "description": "",
-    "dealPrice": 129,
-    "mrp": 599,
-    "savings": 470,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "3,649",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61nCteuyiYL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D2DQ7NPF?tag=looteradea0b5-21",
-    "postedAt": "2026-12-27T09:07:17.080Z"
   }
 ]
