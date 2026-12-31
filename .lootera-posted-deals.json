@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "cue:133713",
-    "amz:B09RG9WPTC",
     "amz:B0CXTG2STS",
     "amz:B0DK5PFHGT",
     "amz:B0DHB65YGQ",
@@ -599,16 +597,18 @@
     "amz:B0H748T1W8",
     "cue:134702",
     "cue:134705",
-    "cue:134711"
+    "cue:134711",
+    "amz:B0B8WC4L34",
+    "cue:134710"
   ],
-  "categoryIndex": 7,
+  "categoryIndex": 2,
   "recentCuelinksBrands": [
-    "MakeMyTrip (Hotels)",
     "Strch",
     "R for Rabbit",
     "Eyejack",
     "Mini Wesst",
-    "Plum Goodness"
+    "Plum Goodness",
+    "HealthKart"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
