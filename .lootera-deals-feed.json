@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B08S56PYDJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Dove Serum Bar | with Nutrient Serum | Deep Nourish | 625g (125g x 5)",
+    "description": "",
+    "dealPrice": 301,
+    "mrp": 519,
+    "savings": 218,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "14,148",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51Xjh93u1jL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B08S56PYDJ?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T19:52:22.800Z"
+  },
+  {
     "id": "amz:B0GTRTR6VK",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61D0pn6EzNL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0F7HCTRTM?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T02:52:08.111Z"
-  },
-  {
-    "id": "amz:B0GC7BJKF6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "amazon basics Unisex Faux Leather Watch Organizer Box with 12 Slots |Watch Organizer with Transparent Lid |20.5D X 33.5W X 8H cm | Brown",
-    "description": "",
-    "dealPrice": 690,
-    "mrp": 3099,
-    "savings": 2409,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "1,348",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/717yiOqRF+L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GC7BJKF6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T02:37:19.310Z"
   }
 ]
