@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DK5PFHGT",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Rexona Advanced Brightening Roll On Motion Activated Deodorant for Women | 72-Hour Freshness | 45 ML",
+    "description": "",
+    "dealPrice": 100,
+    "mrp": 199,
+    "savings": 99,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "341",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51NH3rxXg7L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DK5PFHGT?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T12:22:00.165Z"
+  },
+  {
     "id": "cue:134717",
     "type": "cuelinks",
     "source": "Sugar Cosmetics",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61l8A2h1OAL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FM115WFC?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T14:52:30.838Z"
-  },
-  {
-    "id": "amz:B0FJLQL4TW",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home & Kitchen",
-    "title": "UB Unity Brand Multipurpose Double Sided Tape Heavy Duty - Adhesive Silicone Tape, Heat Resistant, Multi-Functional, Removable, Washable,...",
-    "description": "",
-    "dealPrice": 197,
-    "mrp": 999,
-    "savings": 802,
-    "discountPct": 80,
-    "rating": null,
-    "reviewCount": "2,926",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Lqe-zOjWL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FJLQL4TW?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T13:22:01.580Z"
   }
 ]
