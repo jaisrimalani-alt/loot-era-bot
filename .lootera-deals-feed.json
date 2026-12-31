@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134711",
+    "type": "cuelinks",
+    "source": "Plum Goodness",
+    "categoryName": "Brand Offer",
+    "title": "Festive Beauty Alert: Snag 2 Plum Products at 25% Off + Free Glow Kit!",
+    "description": "Shop with no minimum requirement—just dive in! Claim 25% off when you buy any 2 plum goodies! Unlock a free glow on the go kit with your order! Use the coupon code at checkout for an extra 10% discount.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "PARITY10",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fplumgoodness.com%2Fcollections%2Fall-in-stock",
+    "postedAt": "2026-12-31T10:52:30.669Z"
+  },
+  {
     "id": "cue:134705",
     "type": "cuelinks",
     "source": "Mini Wesst",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51QSQ6W5yHL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GL8DYJYF?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T12:06:47.330Z"
-  },
-  {
-    "id": "amz:B0GZWNTWXB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "LUMONY® Makeup Pouch Bag PVC Travel Toiletries Organizer Cosmetic Bags Wash Bag Pouch for Travel Kit Toiletry Bag Portable Organizer Case...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 599,
-    "savings": 400,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "4,212",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/41fOhjSykeL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GZWNTWXB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T11:52:20.560Z"
   }
 ]
