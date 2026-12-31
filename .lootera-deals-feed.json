@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H748T1W8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "DOCTOR HEALTH SUPER SOFT Women’s Orthopedic Soft Platform Slippers | Ultra-Cushioned Shock Absorbing Footbed | Lightweight Anti-Skid Ever...",
+    "description": "",
+    "dealPrice": 594,
+    "mrp": 2499,
+    "savings": 1905,
+    "discountPct": 76,
+    "rating": null,
+    "reviewCount": "2,298",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71HJPMhPOTL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H748T1W8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T08:37:10.409Z"
+  },
+  {
     "id": "amz:B0G2GLPQ16",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fcollections%2Fupto-50-off",
     "postedAt": "2026-12-28T11:22:44.486Z"
-  },
-  {
-    "id": "amz:B0FNMZS3KB",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Livon Hyaluron Shampoo for Women & Men | Hydrates Dry & Dull Hair | 2x Soft & Shiny Hair | No Parabens | 650ml",
-    "description": "",
-    "dealPrice": 269,
-    "mrp": 710,
-    "savings": 441,
-    "discountPct": 62,
-    "rating": null,
-    "reviewCount": "1,301",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51iL2-HoQYL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FNMZS3KB?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T11:22:31.655Z"
   }
 ]
