@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0744K8LWY",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Pears Original Glycerin Soap Bar - Pure & Gentle Glow | With 98% Pure Glycerin | For Hydration & Glow | With Plant Based Cleanser for Ski...",
+    "description": "",
+    "dealPrice": 237,
+    "mrp": 401,
+    "savings": 164,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "34,085",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51C9Gp7+RpL._SL1000_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0744K8LWY?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T18:22:16.762Z"
+  },
+  {
     "id": "amz:B01M61Z6ZG",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51mbdR5+VGL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BD1QGY4W?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T01:52:21.488Z"
-  },
-  {
-    "id": "amz:B0H25YRKN5",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "VASELINE Gluta Hya AHA BHA Exfoliating Lotion 200 ML | Exfoliates Dead Skin | Smooths Rough Skin",
-    "description": "",
-    "dealPrice": 284,
-    "mrp": 499,
-    "savings": 215,
-    "discountPct": 43,
-    "rating": null,
-    "reviewCount": "146",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51Zhri-l-nL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H25YRKN5?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T21:07:32.316Z"
   }
 ]
