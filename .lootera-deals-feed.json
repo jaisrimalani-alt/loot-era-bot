@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134705",
+    "type": "cuelinks",
+    "source": "Mini Wesst",
+    "categoryName": "Brand Offer",
+    "title": "Miniwesst X-mas Sale | 15% Off Storewide",
+    "description": "Get flat 15% on all items. Find the perfect bags, luggage, and more for every occasion. Limited time offer. Enter your coupon code during checkout to enjoy the discount.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "XMAS15",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fminiwesst.com%2F%3Fclick_id%3D6b361f81f9b7c6b4ba670466%26utm_campaign%3Dtrackier_4768_495_20261231clrx3umph8t3apr25_affiliate_launch%26utm_content%3Daffiliate_banner%26utm_medium%3Daffiliate_cashback%26utm_source%3Danalyticsclouds",
+    "postedAt": "2026-12-31T10:06:57.314Z"
+  },
+  {
     "id": "cue:134702",
     "type": "cuelinks",
     "source": "Eyejack",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/41fOhjSykeL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GZWNTWXB?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T11:52:20.560Z"
-  },
-  {
-    "id": "cue:134472",
-    "type": "cuelinks",
-    "source": "Sugar Cosmetics",
-    "categoryName": "Brand Offer",
-    "title": "Enjoy Up to 40% Off + Stylish Lip Combo & Pouch!",
-    "description": "Exciting savings of up to 40% right now. Curate your favorite lip combo and stylish lip pouch. Don’t wait – this offer is flying by! Everyone can join in – get your share of the fun!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "LIPLOVE",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fcollections%2Fglide-peptide-range",
-    "postedAt": "2026-12-28T11:37:43.615Z"
   }
 ]
