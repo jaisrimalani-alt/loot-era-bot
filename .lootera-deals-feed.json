@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B01M61Z6ZG",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Disposable White Bouffant Caps (Pack of 100) – Thick Non-Woven Hair Cover with Double Elastic, Hygienic Head Caps for Kitchen/Cooking, Sa...",
+    "description": "",
+    "dealPrice": 150,
+    "mrp": 299,
+    "savings": 149,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "9,209",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61qQDLABpML._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B01M61Z6ZG?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T16:52:01.182Z"
+  },
+  {
     "id": "cue:134722",
     "type": "cuelinks",
     "source": "Nutrabay",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51Zhri-l-nL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H25YRKN5?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T21:07:32.316Z"
-  },
-  {
-    "id": "amz:B0HK8RFPVD",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Pure Epsom Salt 1KG - Magnesium Sulphate for Muscle Pain Relief, Bath Soak & Plants | Plastic-Free, Made in India, No License Required",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 499,
-    "savings": 350,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "100",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/611DwsjYaZL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HK8RFPVD?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T19:52:32.418Z"
   }
 ]
