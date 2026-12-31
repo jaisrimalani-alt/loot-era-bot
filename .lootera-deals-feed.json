@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GTRTR6VK",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Parachute Advansed Gold Vitamin E with Pure Coconut Hair Oil | 475ml| Soft & Smooth Hair | For All Hair Type| No Paraben & Silicones",
+    "description": "",
+    "dealPrice": 225,
+    "mrp": 400,
+    "savings": 175,
+    "discountPct": 44,
+    "rating": null,
+    "reviewCount": "2,199",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51mMuJsTHKL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GTRTR6VK?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T19:37:45.158Z"
+  },
+  {
     "id": "amz:B0744K8LWY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/717yiOqRF+L._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GC7BJKF6?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T02:37:19.310Z"
-  },
-  {
-    "id": "amz:B0BD1QGY4W",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Pikkme Oneplus Nord 2 5G Back Cover Soft Matte Liquid Silicone TPU | Camera Protection | Shockproof Slim Back Case for Oneplus Nord 2 5G ...",
-    "description": "",
-    "dealPrice": 170,
-    "mrp": 999,
-    "savings": 829,
-    "discountPct": 83,
-    "rating": null,
-    "reviewCount": "21,628",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51mbdR5+VGL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BD1QGY4W?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T01:52:21.488Z"
   }
 ]
