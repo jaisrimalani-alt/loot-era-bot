@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134683",
+    "type": "cuelinks",
+    "source": "R for Rabbit",
+    "categoryName": "Brand Offer",
+    "title": "New Year Deal: Save Up to Rs. 800 at R for Rabbit!",
+    "description": "No minimum purchase limit for this fantastic offerBrowse our kid’s fashion and baby care range todaySimply enter the coupon code to grab your discountAct fast and seize the deal!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "NYFEST",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Frforrabbit.com%2F",
+    "postedAt": "2026-12-31T05:37:29.111Z"
+  },
+  {
     "id": "amz:B0GBV252B8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61Lfhj2LdxL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CVN4DNWY?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T07:22:28.710Z"
-  },
-  {
-    "id": "amz:B0BL6S8KHM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "ProElite Smart Case for iPad (A16) 11th/10th Generation (2025/2022) [Auto Sleep/Wake Cover] [Pencil Holder] [Soft Flexible Case] Recoil S...",
-    "description": "",
-    "dealPrice": 549,
-    "mrp": 1999,
-    "savings": 1450,
-    "discountPct": 73,
-    "rating": null,
-    "reviewCount": "6,224",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/618tNqgXWBL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BL6S8KHM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T06:05:07.277Z"
   }
 ]
