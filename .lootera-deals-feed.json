@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0B9HDXBTR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Ant Esports MP290 Gaming Mouse Pad-L- Large with Stitched Edges, Waterproof Non-Slip Base for Gaming & Office – Black",
+    "description": "",
+    "dealPrice": 169,
+    "mrp": 999,
+    "savings": 830,
+    "discountPct": 83,
+    "rating": null,
+    "reviewCount": "3,585",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/91lKGkGXsoL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0B9HDXBTR?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T21:06:59.235Z"
+  },
+  {
     "id": "amz:B08S56PYDJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/612F3CWcQQL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0H8Y83TPD?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T03:07:23.126Z"
-  },
-  {
-    "id": "amz:B0F7HCTRTM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "ORTHO JOY Doctor Orthopedic Soft Slippers For Ladies Daily Use/mcr chappals for women/ortho slippers women",
-    "description": "",
-    "dealPrice": 439,
-    "mrp": 999,
-    "savings": 560,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "6,881",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61D0pn6EzNL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0F7HCTRTM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T02:52:08.111Z"
   }
 ]
