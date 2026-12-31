@@ -1,6 +1,5 @@
 {
   "postedIds": [
-    "amz:B0DHB65YGQ",
     "amz:B0DWT25Y5H",
     "amz:B0GPN9R146",
     "amz:B0HKD6X36D",
@@ -599,15 +598,16 @@
     "amz:B0B8WC4L34",
     "cue:134710",
     "amz:B0HNDGCSMN",
-    "cue:134715"
+    "cue:134715",
+    "cue:134717"
   ],
-  "categoryIndex": 7,
+  "categoryIndex": 0,
   "recentCuelinksBrands": [
-    "R for Rabbit",
     "Eyejack",
     "Mini Wesst",
     "Plum Goodness",
     "HealthKart",
+    "Sugar Cosmetics",
     "Sugar Cosmetics"
   ],
   "postedSocialIds": [],

@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134717",
+    "type": "cuelinks",
+    "source": "Sugar Cosmetics",
+    "categoryName": "Brand Offer",
+    "title": "Flat 10% Off on Sugar Cosmetics Mettle HD Perfecting Foundation",
+    "description": "Get 10% saving on the Mettle HD Perfecting Foundation. Buy it today for just Rs. 1259! Flawless finish, all day long. Claim Your Savings.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fproducts%2Fmettle-hd-perfecting-foundation",
+    "postedAt": "2026-12-31T12:07:42.467Z"
+  },
+  {
     "id": "cue:134715",
     "type": "cuelinks",
     "source": "Sugar Cosmetics",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Lqe-zOjWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FJLQL4TW?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T13:22:01.580Z"
-  },
-  {
-    "id": "cue:134481",
-    "type": "cuelinks",
-    "source": "Timex",
-    "categoryName": "Brand Offer",
-    "title": "Ring in the New Year with Timex: Enjoy Up to 55% Off + Extra 10% for New Customers!",
-    "description": "Dive into exciting deals with up to 55% savings on Timex watches! Claim an extra 10% off just for being a new user. Catch this special New Year offer while it lasts. Available to all fashion enthusiasts!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "NEWUSER10",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fshop.timexindia.com%2Fcollections%2Fnew-year-special",
-    "postedAt": "2026-12-28T13:07:29.123Z"
   }
 ]
