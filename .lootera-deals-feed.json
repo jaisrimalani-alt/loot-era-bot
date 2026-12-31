@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G2GLPQ16",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Zebronics Wireless Keyboard, 2.4GHz, 104 Keys with 12 Multimedia Keys, UV-Coated Keycaps, Retractable Stand, On/Off Switch, Power Saving ...",
+    "description": "",
+    "dealPrice": 549,
+    "mrp": 1499,
+    "savings": 950,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "465",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61dSiAcNJkL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G2GLPQ16?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T05:52:31.595Z"
+  },
+  {
     "id": "cue:134683",
     "type": "cuelinks",
     "source": "R for Rabbit",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51iL2-HoQYL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FNMZS3KB?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T11:22:31.655Z"
-  },
-  {
-    "id": "amz:B0CVN4DNWY",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Portronics iKonnect C Pro Type C to 3.5 mm Audio Jack Connector with DAC Headphone Converter Adapter Compatible with iPhone 15 Pro Max/15...",
-    "description": "",
-    "dealPrice": 149,
-    "mrp": 499,
-    "savings": 350,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "15,435",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Lfhj2LdxL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CVN4DNWY?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T07:22:28.710Z"
   }
 ]
