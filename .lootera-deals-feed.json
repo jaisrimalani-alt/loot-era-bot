@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134702",
+    "type": "cuelinks",
+    "source": "Eyejack",
+    "categoryName": "Brand Offer",
+    "title": "Grab 35% Off on Golden Cateye Sunglasses for Women",
+    "description": "Avail 35% off on Golden Cateye Sunglasses! Purchase now for just Rs. 1299. Choose from 5 eye-catching colors. Buy now.",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.eyejack.in%2Fproducts%2Feyejack-golden-cateye-sunglasses-for-women-5114cl2580",
+    "postedAt": "2026-12-31T09:22:31.808Z"
+  },
+  {
     "id": "amz:B0H748T1W8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fcollections%2Fglide-peptide-range",
     "postedAt": "2026-12-28T11:37:43.615Z"
-  },
-  {
-    "id": "cue:134474",
-    "type": "cuelinks",
-    "source": "Sugar Cosmetics",
-    "categoryName": "Brand Offer",
-    "title": "Glamour Alert: Enjoy Up to 50% OFF on All Styles!",
-    "description": "Grab discount up to 50% on a wide range of beauty essentials. Elevate your beauty game without breaking the bank. This limited-time sale is not to be ignored! Join the fun—the sale is open for everyone!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.sugarcosmetics.com%2Fcollections%2Fupto-50-off",
-    "postedAt": "2026-12-28T11:22:44.486Z"
   }
 ]
