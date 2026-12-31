@@ -1,7 +1,5 @@
 {
   "postedIds": [
-    "amz:B0CXTG2STS",
-    "amz:B0DK5PFHGT",
     "amz:B0DHB65YGQ",
     "amz:B0DWT25Y5H",
     "amz:B0GPN9R146",
@@ -599,16 +597,18 @@
     "cue:134705",
     "cue:134711",
     "amz:B0B8WC4L34",
-    "cue:134710"
+    "cue:134710",
+    "amz:B0HNDGCSMN",
+    "cue:134715"
   ],
-  "categoryIndex": 4,
+  "categoryIndex": 6,
   "recentCuelinksBrands": [
-    "Strch",
     "R for Rabbit",
     "Eyejack",
     "Mini Wesst",
     "Plum Goodness",
-    "HealthKart"
+    "HealthKart",
+    "Sugar Cosmetics"
   ],
   "postedSocialIds": [],
   "postedReelIds": [
