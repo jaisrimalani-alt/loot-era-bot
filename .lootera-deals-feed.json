@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GBV252B8",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Roughhouse Ultra-Durable Vacuum Storage Bags Pack of 5 Space Saver for Clothes and More- Airtight, Reusable Compression Bags with Double-...",
+    "description": "",
+    "dealPrice": 369,
+    "mrp": 1499,
+    "savings": 1130,
+    "discountPct": 75,
+    "rating": null,
+    "reviewCount": "1,157",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71nXoPYdHXL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GBV252B8?tag=looteradea0b5-21",
+    "postedAt": "2026-12-31T04:51:51.493Z"
+  },
+  {
     "id": "amz:B0HSW1P2SR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/618tNqgXWBL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0BL6S8KHM?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T06:05:07.277Z"
-  },
-  {
-    "id": "amz:B0DDHM6D3L",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Portronics Conch Theta C in Ear Type C Wired Earphones with in Line HD Mic, Powerful Audio, 14.2mm Driver, Unique Earbuds Design, TPE Ant...",
-    "description": "",
-    "dealPrice": 349,
-    "mrp": 799,
-    "savings": 450,
-    "discountPct": 56,
-    "rating": null,
-    "reviewCount": "16,886",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51GGwjwSr0L._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DDHM6D3L?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T05:52:18.222Z"
   }
 ]
