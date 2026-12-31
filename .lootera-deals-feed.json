@@ -1,5 +1,24 @@
 [
   {
+    "id": "cue:134722",
+    "type": "cuelinks",
+    "source": "Nutrabay",
+    "categoryName": "Brand Offer",
+    "title": "Grab Nutrabay Muscle Mania Sale: Get Up to 55% Off on Proteins & Supplements + Extra 5% Discount!",
+    "description": "Scoop up incredible savings on all Protein and supplements onlineOpen to all users—don’t miss out! Unlock an extra 5% off with the promo codeNo minimum purchase necessary—start saving today!",
+    "dealPrice": null,
+    "mrp": null,
+    "savings": null,
+    "discountPct": null,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "NUTRABAY5",
+    "validTill": "",
+    "imageUrl": "",
+    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fnutrabay.com%2F",
+    "postedAt": "2026-12-31T13:37:28.921Z"
+  },
+  {
     "id": "cue:134723",
     "type": "cuelinks",
     "source": "Tyresnmore",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/611DwsjYaZL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HK8RFPVD?tag=looteradea0b5-21",
     "postedAt": "2026-12-28T19:52:32.418Z"
-  },
-  {
-    "id": "amz:B0HPZZYFX6",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "Heavy Duty Clothes Drying Rope 10 Meter with Hooks | Strong Steel Clothesline Wire | Rust Resistant & Durable | Ideal for Balcony, Bathro...",
-    "description": "",
-    "dealPrice": 179,
-    "mrp": 799,
-    "savings": 620,
-    "discountPct": 78,
-    "rating": null,
-    "reviewCount": "307",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/617vT43e5NL._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HPZZYFX6?tag=looteradea0b5-21",
-    "postedAt": "2026-12-28T17:22:13.177Z"
   }
 ]
