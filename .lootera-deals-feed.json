@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09NKQTDXQ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Men's Lace-up Formal Shoes",
+    "description": "",
+    "dealPrice": 787,
+    "mrp": 1749,
+    "savings": 962,
+    "discountPct": 55,
+    "rating": null,
+    "reviewCount": "4,527",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/710+f7XX2FL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09NKQTDXQ?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T10:52:15.475Z"
+  },
+  {
     "id": "amz:B0F7HBRNC5",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/719dLloXJCL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DTTXL1W2?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T11:51:51.447Z"
-  },
-  {
-    "id": "cue:134534",
-    "type": "cuelinks",
-    "source": "Boat",
-    "categoryName": "Brand Offer",
-    "title": "Boat Head Days: Catch Up to 80% Off + Extra 5% On Your Favorite Gear!",
-    "description": "Discover stylish boAt audio products, like headphones and chargers, at remarkable prices. This offer is open to everyone! Use the coupon code for an additional 5% discount. Shop quickly – transform your sound experience",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "BOATHEAD",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fpages%2Fboathead-days",
-    "postedAt": "2026-12-29T10:22:34.417Z"
   }
 ]
