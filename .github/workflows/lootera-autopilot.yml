@@ -42,6 +42,13 @@ jobs:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
         run: node run-lootera-now.js
 
+      - name: Auto-Reply & DM Instagram Comments (100% Free Comment-to-DM Bot)
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          SITE_BASE_URL: ${{ vars.SITE_BASE_URL || 'https://jaisrimalani-alt.github.io/loot-era-deals' }}
+        run: node ig-comment-bot.js
+
       - name: Save Posted Deal & Feed Memory (Prevent Duplicates)
         run: |
           git config user.name "loot-era-bot"
@@ -62,7 +69,7 @@ jobs:
           SITE_REPO: ${{ vars.SITE_REPO || 'jaisrimalani-alt/loot-era-deals' }}
         run: |
           if [ -z "${SITE_DEPLOY_TOKEN}" ]; then
-            echo "SITE_DEPLOY_TOKEN not set, skipping site deployment"
+            echo "Skipping public site deploy (SITE_DEPLOY_TOKEN not set)."
             exit 0
           fi
           if [ ! -f site/index.html ]; then
