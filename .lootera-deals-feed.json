@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0C92C8MWZ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Lip Care | Colour+Care Mellow Rose Tinted Lip Balm Stick | Up to 24Hr* Moisturization | with Manuka Honey | 3g",
+    "description": "",
+    "dealPrice": 176,
+    "mrp": 299,
+    "savings": 123,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "623",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51AGog+1b3L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0C92C8MWZ?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T16:37:01.563Z"
+  },
+  {
     "id": "amz:B0G1KTSL8M",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71ucfxShFYL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DCP4YY16?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T03:52:20.624Z"
-  },
-  {
-    "id": "amz:B0G6F726G9",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "DIZORO® Compatible with iPhone 13 Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft ...",
-    "description": "",
-    "dealPrice": 299,
-    "mrp": 899,
-    "savings": 600,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "7,016",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61gWG6AMWUL._SL1466_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0G6F726G9?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T02:52:31.107Z"
   }
 ]
