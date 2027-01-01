@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HP3RCYJ9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Happy New Year Party Kit | Black & Gold Banner with Gold 2027 Number Foil Balloons | New Year Celebration Backdrop & Party Decorations | ...",
+    "description": "",
+    "dealPrice": 159,
+    "mrp": 499,
+    "savings": 340,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71NGklMYXhL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HP3RCYJ9?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T11:22:00.961Z"
+  },
+  {
     "id": "amz:B0H1HYZP1X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51nSFFAdzeL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FNMP4BC4?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T16:07:33.450Z"
-  },
-  {
-    "id": "cue:134570",
-    "type": "cuelinks",
-    "source": "Muscleblaze",
-    "categoryName": "Brand Offer",
-    "title": "Year-End Fitness Fiesta: Unlock Up to 50% Discounts + Additional 10% Off!",
-    "description": "Explore a vast selection of proteins and health supplements on saleTake advantage of up to 50% Off across the storeGet an extra 10% Off using coupon, up to Rs. 600Minimum transaction value? Not a thing!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "BLAZEX",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2F",
-    "postedAt": "2026-12-29T13:52:29.583Z"
   }
 ]
