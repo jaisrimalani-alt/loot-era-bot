@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FR5DJGWW",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Oral-B Kids Moana Battery Electric Toothbrush, 90 Day Battery, 2 Year Warranty by Oral-B, IPX7 Water Resistant, Soft Bristles, Removes 10...",
+    "description": "",
+    "dealPrice": 397,
+    "mrp": 799,
+    "savings": 402,
+    "discountPct": 50,
+    "rating": null,
+    "reviewCount": "25,097",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61dBOoZfwRL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FR5DJGWW?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T05:37:18.092Z"
+  },
+  {
     "id": "amz:B09XJ33TYD",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/81EtHS6-AWL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07B9CK88C?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T09:52:25.072Z"
-  },
-  {
-    "id": "cue:134526",
-    "type": "cuelinks",
-    "source": "Bla Bli Blu",
-    "categoryName": "Brand Offer",
-    "title": "Flat 22% Discount on Santa's Secret Crush Gift Set!",
-    "description": "Take advantage of a flat 22% discount on the Santa's Secret Crush Gift Set! Yours for just Rs. 699—make it a perfect present. Includes lovely socks, a 100ml Holiday Rum perfume, and a soothing candle. Hurry and claim you",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fblabliblulife.com%2Fproducts%2Fsantas-secret-crush-gift-set",
-    "postedAt": "2026-12-29T09:49:27.963Z"
   }
 ]
