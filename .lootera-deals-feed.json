@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H1HYZP1X",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt EnergyShroom PB331 (Magsafe) 10000mAh Magnetic Wireless Powerbank, 15W Wireless & 22.5W Wired Charging for (iPhone 16, 15, 14, 13 & ...",
+    "description": "",
+    "dealPrice": 1699,
+    "mrp": 4499,
+    "savings": 2800,
+    "discountPct": 62,
+    "rating": null,
+    "reviewCount": "4,604",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61tTE3FviRL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H1HYZP1X?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T11:07:22.214Z"
+  },
+  {
     "id": "amz:B09NKQTDXQ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.muscleblaze.com%2F",
     "postedAt": "2026-12-29T13:52:29.583Z"
-  },
-  {
-    "id": "amz:B0DTTXL1W2",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Vyb Aura Quartz Analog Silver & Pink Dial Watch for Women",
-    "description": "",
-    "dealPrice": 1185,
-    "mrp": 2420,
-    "savings": 1235,
-    "discountPct": 51,
-    "rating": null,
-    "reviewCount": "466",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/719dLloXJCL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DTTXL1W2?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T11:51:51.447Z"
   }
 ]
