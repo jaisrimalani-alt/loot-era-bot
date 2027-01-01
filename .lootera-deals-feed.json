@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GDTTYGJR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "DERMATOUCH Kojic Acid Ceramide SPF 50 PA+++ Tinted Wine Lip Balm - 5g | Moisturizing • Sun Protection • Nourishing | Reduces Pigmentation...",
+    "description": "",
+    "dealPrice": 149,
+    "mrp": 249,
+    "savings": 100,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "1,297",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51SXWchY1aL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GDTTYGJR?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T07:07:24.758Z"
+  },
+  {
     "id": "amz:B0GQV4ZTPF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/510sE7C5XYL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FBFXPY1N?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T10:06:50.459Z"
-  },
-  {
-    "id": "cue:134523",
-    "type": "cuelinks",
-    "source": "Beardo",
-    "categoryName": "Brand Offer",
-    "title": "Avail Affordable Beard & Hair Colors for Rs. 399",
-    "description": "Now you can avail Beard and Hair Colors for Just Rs. 399Available in 4 versatile shades to match your style. No ammonia, just pure confidence. Order yours and stand out!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbeardo.in%2Fcollections%2Fbeard-color",
-    "postedAt": "2026-12-29T09:52:41.100Z"
   }
 ]
