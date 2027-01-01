@@ -121,11 +121,18 @@ function buildVoiceoverScript(deal) {
   const product = cleanSpokenTitle(deal.title);
   const utilities = extractProductUtilities(deal);
 
-  const hooks = [
-    `Okay wait — are you seeing this?`,
-    `Wait, stop scrolling for one second!`,
-    `Hold on — look at this crazy price drop!`
-  ];
+  const isImpulse = dealPrice > 0 && dealPrice <= 499;
+  const hooks = isImpulse
+    ? [
+        `Just ${dealPrice} rupees instead of ${mrp.toLocaleString('en-IN')} — is this an Amazon price drop?`,
+        `Stop scrolling! This is only ${dealPrice} rupees on Amazon right now!`,
+        `Under ${dealPrice <= 299 ? '299' : '499'} loot alert on Amazon — grab it before it expires!`
+      ]
+    : [
+        `Stop scrolling — ${disc} percent off on Amazon right now!`,
+        `Wait, don't pay ${mrp.toLocaleString('en-IN')} rupees for this!`,
+        `Crazy ${disc} percent price drop on Amazon — might expire in an hour!`
+      ];
   const idStr = String(deal.id || product);
   let hash = 0;
   for (let i = 0; i < idStr.length; i++) hash = (hash * 31 + idStr.charCodeAt(i)) >>> 0;
@@ -133,14 +140,14 @@ function buildVoiceoverScript(deal) {
 
   const parts = [
     hook,
-    `This ${product} literally just dropped ${disc} percent on Amazon! Just ${dealPrice.toLocaleString('en-IN')} rupees instead of ${mrp.toLocaleString('en-IN')}.`
+    `This ${product} just dropped to ${dealPrice.toLocaleString('en-IN')} rupees instead of ${mrp.toLocaleString('en-IN')}.`
   ];
   if (utilities.length) {
     parts.push(`Plus it comes with ${utilities[0]}.`);
   } else if (saved >= 200) {
-    parts.push(`That's an instant ${saved.toLocaleString('en-IN')} rupees saved.`);
+    parts.push(`You save ${saved.toLocaleString('en-IN')} rupees instantly.`);
   }
-  parts.push(`Tap my channel bio right now before it sells out!`);
+  parts.push(`Comment LINK right now and I'll DM you the direct link — or tap my bio before it sells out!`);
   return parts.join(' ');
 }
 
@@ -358,14 +365,21 @@ async function generateVoiceover(deal, basePath) {
   }
 }
 
+const TOP_BRAND_REGEX = /\b(apple|samsung|sony|jbl|boat|nike|puma|adidas|levis|levi's|oneplus|xiaomi|redmi|realme|lenovo|hp|dell|asus|lg|philips|bose|sennheiser|casio|titan|fastrack|fossil|skechers|woodland|us polo|allen solly|peter england|noise|fire-boltt|zebronics|logitech|sandisk|seagate|iqoo|motorola|nothing|marshall|anker|belkin|tp-link|dyson|prestige|pigeon|milton|cello|borosil|braun|garnier|minimalist|lakme|maybelline|nivea|mamaearth|red tape|campus|sparx|wildcraft|american tourister|skybags|safari)\b/i;
+
 function scoreHeroDeal(deal) {
   if (!deal) return 0;
   const isPerm = String(deal.imageUrl || '').includes('media-amazon.com') ? 100 : 0;
   const disc = Number(deal.discountPct) || 0;
+  const price = Number(deal.dealPrice) || 0;
   const savings = Number(deal.savings) || 0;
+  const isTopBrand = TOP_BRAND_REGEX.test(String(deal.title || ''));
+  const isImpulseLoot = price > 0 && price <= 499 && disc >= 50;
+  const brandBonus = isTopBrand ? 55 : 0;
+  const impulseBonus = isImpulseLoot ? 60 : (price > 0 && price <= 999 && disc >= 60 ? 30 : 0);
   const savingsBonus = savings >= 5000 ? 35 : savings >= 1500 ? 20 : 0;
   const ratingBonus = (Number(deal.rating) || 0) >= 4.0 ? 15 : 0;
-  return isPerm + disc + savingsBonus + ratingBonus;
+  return isPerm + disc + brandBonus + impulseBonus + savingsBonus + ratingBonus;
 }
 
 function selectTopDealsForReels(limit = 50, skipIds = []) {
