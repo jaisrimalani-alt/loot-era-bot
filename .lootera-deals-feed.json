@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CZPJRDQN",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "ADISA Women's Crossbody Sling Bag - Stylish Cross Body Handbag for Girls & Women - Adjustable Strap Shoulder Bag (SL5141)",
+    "description": "",
+    "dealPrice": 499,
+    "mrp": 1499,
+    "savings": 1000,
+    "discountPct": 67,
+    "rating": null,
+    "reviewCount": "1,938",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71I4Yx1anzL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CZPJRDQN?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T04:36:53.869Z"
+  },
+  {
     "id": "amz:B0CHZ3P9XB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbeardo.in%2Fcollections%2Fluxe-fragrance-collection",
     "postedAt": "2026-12-29T09:22:45.915Z"
-  },
-  {
-    "id": "cue:134512",
-    "type": "cuelinks",
-    "source": "Crocs",
-    "categoryName": "Brand Offer",
-    "title": "Step into Savings: Up to 50% Off Your Favorite Crocs!",
-    "description": "Take advantage of up to 50% off your go-to Crocs collection! Explore trendy and comfortable footwear for every moment. Limited-time holiday deals — be sure to get yours! Accessible to all shoppers seeking comfort and sty",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "DEAL-ACTIVATED",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.crocs.in%2Fholiday-joy%3Fpage%3D1%26promotion_id%3D28-12-26-20%26promotion_name%3Dholidayjoy-hero",
-    "postedAt": "2026-12-29T07:52:28.720Z"
   }
 ]
