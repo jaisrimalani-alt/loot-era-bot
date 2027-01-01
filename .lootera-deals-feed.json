@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B00JZHO0O6",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "Gala No Dust Broom - India's No. 1 Broom | Traps Fine Dust & Hair | Jhadu for Home, Kitchen & Office Floor Cleaning | 1 Unit | Festive Cl...",
+    "description": "",
+    "dealPrice": 116,
+    "mrp": 220,
+    "savings": 104,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "22,549",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/6141OZnoKVL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B00JZHO0O6?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T02:06:59.517Z"
+  },
+  {
     "id": "amz:B0BRL1WYPH",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61mzMKqtf5L._AC_UY654_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GFF42LML?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T07:07:07.614Z"
-  },
-  {
-    "id": "cue:134504",
-    "type": "cuelinks",
-    "source": "Beardo",
-    "categoryName": "Brand Offer",
-    "title": "Get Beardo Godfather Perfume Collection at Rs. 699",
-    "description": "Beardo Godfather Perfume Collection for just Rs. 699. Explore three premium fragrances that stand out. A perfect gift for yourself or others. Order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbeardo.in%2Fpages%2Fgodfather-perfume",
-    "postedAt": "2026-12-29T06:52:32.575Z"
   }
 ]
