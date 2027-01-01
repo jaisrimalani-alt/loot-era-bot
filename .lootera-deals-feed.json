@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0H3VRDFN2",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "PHILIPS TAH4050 Wireless Bluetooth Headphones with Mic, 40mm Dynamic Drivers, Bluetooth 6.0, Up to 30H Playtime, Dual Device Pairing, USB...",
+    "description": "",
+    "dealPrice": 1269,
+    "mrp": 3999,
+    "savings": 2730,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "377",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61ggwsdQotL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0H3VRDFN2?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T15:07:29.972Z"
+  },
+  {
     "id": "amz:B0G1CGVBT9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B09D8CXJ2Q?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T02:37:11.197Z"
-  },
-  {
-    "id": "amz:B0CZXVVC1C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "Wayona Type C to Type C 65W/3.25A Fast Charging 3M/10ft Long Braided USB C to C Cable Compatible with iPhone 15 Series,Samsung Galaxy S25...",
-    "description": "",
-    "dealPrice": 499,
-    "mrp": 1099,
-    "savings": 600,
-    "discountPct": 55,
-    "rating": null,
-    "reviewCount": "12,035",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71-UmPyK6-L._SL1200_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CZXVVC1C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T01:52:02.087Z"
   }
 ]
