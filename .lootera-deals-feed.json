@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G1CGVBT9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Streax Rosemary Hair Spray - 200ml , 100% Natural Extracts For Hair Growth , Stronger & Thicker Hair, Reduces Hair Fall , Nourishes Scalp...",
+    "description": "",
+    "dealPrice": 173,
+    "mrp": 299,
+    "savings": 126,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "285",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/5164c4peyiL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G1CGVBT9?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T14:22:15.029Z"
+  },
+  {
     "id": "amz:B0GKHB37S2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71-UmPyK6-L._SL1200_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0CZXVVC1C?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T01:52:02.087Z"
-  },
-  {
-    "id": "amz:B0DJBV4BCP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Dabur Vatika Ayurvedic Shampoo Refill Pouch - 1 l | Damage Therapy | Power of 10 Ingredients for Solving 10 Hair Problems | No Parabens |...",
-    "description": "",
-    "dealPrice": 359,
-    "mrp": 699,
-    "savings": 340,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "23,534",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71xbQR0WZFL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DJBV4BCP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T18:37:04.649Z"
   }
 ]
