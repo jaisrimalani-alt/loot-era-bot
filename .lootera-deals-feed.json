@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GS5BHX4N",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Havells 1000W Foldable Hair Dryer|Blow Dry for Men & Women|2 Temperature Settings|Travel Friendly|360° Radial Inlet| ThermoProtect Featur...",
+    "description": "",
+    "dealPrice": 772,
+    "mrp": 1395,
+    "savings": 623,
+    "discountPct": 45,
+    "rating": null,
+    "reviewCount": "4,573",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/714qsLukJDL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GS5BHX4N?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T01:22:00.387Z"
+  },
+  {
     "id": "amz:B0DGXHHPCL",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/71rtZHwbtGL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FBG3W8BJ?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T05:22:25.911Z"
-  },
-  {
-    "id": "amz:B0CQ4J4YFL",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Noise Twist Go Round dial Smartwatch with BT Calling, 1.39&#34; Display, Metal Build, 100+ Watch Faces, IP68, Sleep Tracking, 100+ Sports...",
-    "description": "",
-    "dealPrice": 1999,
-    "mrp": 5999,
-    "savings": 4000,
-    "discountPct": 67,
-    "rating": null,
-    "reviewCount": "59,626",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61q0ZgCYoJL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0CQ4J4YFL?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T04:52:35.515Z"
   }
 ]
