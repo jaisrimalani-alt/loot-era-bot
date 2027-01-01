@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HS16Y88T",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Christmas Ornaments – Stars, Bells & Drums | Tree Decorations | Propcon",
+    "description": "",
+    "dealPrice": 79,
+    "mrp": 249,
+    "savings": 170,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "98",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81CsXaOiuZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HS16Y88T?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T17:37:04.326Z"
+  },
+  {
     "id": "amz:B0HHRJZNF8",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51CF4EwEADL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FX418XT8?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T04:37:35.621Z"
-  },
-  {
-    "id": "amz:B0DG2WDRCM",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "amazon basics 10000mAh 20W Fast Charging Power Bank and 15W Wireless Output | Type C Power Delivery (Input & Output) Quick Charge| Two Wa...",
-    "description": "",
-    "dealPrice": 850,
-    "mrp": 5999,
-    "savings": 5149,
-    "discountPct": 86,
-    "rating": null,
-    "reviewCount": "817",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61Vl9TF2+DL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DG2WDRCM?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T04:22:17.819Z"
   }
 ]
