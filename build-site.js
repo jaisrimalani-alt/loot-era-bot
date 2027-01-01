@@ -163,9 +163,12 @@ function buildRssXml(deals, baseUrl, channelUrl, updatedIso) {
     const codeText = d.couponCode ? ` Coupon: ${d.couponCode}.` : '';
     const descHtml = `<p><strong>${escapeHtml(d.source)}</strong> | ${escapeHtml(d.categoryName)}</p><p>${escapeHtml(priceText)}${escapeHtml(codeText)}</p><p><a href="${escapeHtml(d.affiliateUrl)}">Grab Deal</a> | <a href="${escapeHtml(channelUrl)}">More live drops on @loot_era_deals</a></p><p><em>Affiliate disclosure: We may earn from qualifying purchases.</em></p>`;
 
+    const safeId = encodeURIComponent(String(d.id || 'deal').replace(/[^a-zA-Z0-9_-]/g, '-'));
+    const claimedDealUrl = `${baseUrl}/?deal=${safeId}#deal-${safeId}`;
+
     return `    <item>
       <title>${escapeXml(headline)}</title>
-      <link>${escapeXml(d.affiliateUrl)}</link>
+      <link>${escapeXml(claimedDealUrl)}</link>
       <guid isPermaLink="false">${escapeXml(d.id)}-${escapeXml(d.postedAt || '')}</guid>
       <pubDate>${escapeXml(pubDate)}</pubDate>
       <category>${escapeXml(d.categoryName || d.source)}</category>

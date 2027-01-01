@@ -2,11 +2,42 @@
 
 const fs = require('fs');
 const path = require('path');
-const { ROOT_DIR, DEFAULT_BASE_URL, loadEnvFile } = require('./build-site');
+const { ROOT_DIR, DEFAULT_BASE_URL, loadEnvFile, loadFeed } = require('./build-site');
 
 const GRAPH_BASE = 'https://graph.facebook.com/v22.0';
 const STATE_FILE = path.join(ROOT_DIR, '.lootera-posted-deals.json');
 const KEYWORD_RE = /\b(link|deal|deals|price|buy|dm|info|loot|send|where)\b/i;
+
+function tokenizeForMatch(str) {
+  return String(str || '')
+    .toLowerCase()
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter(w => w.length >= 4 && !['amazon', 'india', 'deals', 'loot', 'link', 'comment', 'price', 'drop', 'save', 'live', 'telegram', 'with', 'from', 'this', 'that', 'your'].includes(w));
+}
+
+function findMatchingDealForCaption(caption, feed) {
+  if (!caption || !Array.isArray(feed) || !feed.length) return null;
+  const capTokens = new Set(tokenizeForMatch(caption));
+  if (!capTokens.size) return null;
+
+  let best = null;
+  let bestScore = 0;
+  for (const deal of feed) {
+    if (!deal || !deal.affiliateUrl || !deal.title) continue;
+    const titleTokens = tokenizeForMatch(deal.title);
+    let hits = 0;
+    for (const t of titleTokens) {
+      if (capTokens.has(t)) hits++;
+    }
+    if (deal.dealPrice && caption.includes(String(Math.round(deal.dealPrice)))) hits += 2;
+    if (hits > bestScore) {
+      bestScore = hits;
+      best = deal;
+    }
+  }
+  return bestScore >= 3 ? best : null;
+}
 
 function loadStateSafe() {
   try {
@@ -53,17 +84,30 @@ async function runIgCommentBot() {
     return { skipped: false, replied: 0, error: mediaRes.json };
   }
 
-  const dmText = [
+  const fallbackDmText = [
     `Here are today's live Loot-era deals (updated hourly) 👇`,
     `🛒 Live Deals Site: ${siteUrl}`,
     `⚡ 24×7 Instant Telegram Alerts: https://t.me/loot_era_deals`
   ].join('\n');
 
+  const feed = loadFeed();
   let repliedCount = 0;
 
   for (const item of mediaRes.json.data) {
     const commentsRes = await graphRequest(`${item.id}/comments?fields=id,text,username,from&limit=25`, { token });
     if (!commentsRes.ok || !Array.isArray(commentsRes.json.data)) continue;
+
+    const matchedDeal = findMatchingDealForCaption(item.caption, feed);
+    const dmText = matchedDeal
+      ? [
+          `🔥 Here's your direct deal link:`,
+          `${String(matchedDeal.title || '').slice(0, 75)}`,
+          `👉 ${matchedDeal.affiliateUrl}`,
+          ``,
+          `🛒 More live deals: ${siteUrl}`,
+          `⚡ 24×7 Telegram Alerts: https://t.me/loot_era_deals`
+        ].join('\n')
+      : fallbackDmText;
 
     for (const c of commentsRes.json.data) {
       if (!c || !c.id || repliedSet.has(c.id)) continue;
