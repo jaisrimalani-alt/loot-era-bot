@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0CHZ3P9XB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme OnePlus Nord Ce 2 Lite 5G Back Cover Soft Matte Liquid Silicone TPU | Camera Protection | Shockproof Slim Back Case for OnePlus No...",
+    "description": "",
+    "dealPrice": 170,
+    "mrp": 999,
+    "savings": 829,
+    "discountPct": 83,
+    "rating": null,
+    "reviewCount": "21,688",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61SQImNGWaL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0CHZ3P9XB?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T03:22:18.509Z"
+  },
+  {
     "id": "amz:B0HSTTVHSN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.crocs.in%2Fholiday-joy%3Fpage%3D1%26promotion_id%3D28-12-26-20%26promotion_name%3Dholidayjoy-hero",
     "postedAt": "2026-12-29T07:52:28.720Z"
-  },
-  {
-    "id": "amz:B0H3W2N8MP",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "PHILIPS TAH4050 Wireless Bluetooth Headphones with Mic, 40mm Dynamic Drivers, Bluetooth 6.0, Up to 30H Playtime, Dual Device Pairing, USB...",
-    "description": "",
-    "dealPrice": 1199,
-    "mrp": 3999,
-    "savings": 2800,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "369",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61ZpvkUgwfL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H3W2N8MP?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T07:45:23.277Z"
   }
 ]
