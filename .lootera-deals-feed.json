@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0F7HBRNC5",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "ORTHO JOY Doctor Orthopedic Soft Slippers For Ladies Daily Use/mcr chappals for women/ortho slippers women",
+    "description": "",
+    "dealPrice": 439,
+    "mrp": 999,
+    "savings": 560,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "6,912",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61D0pn6EzNL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0F7HBRNC5?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T07:21:56.426Z"
+  },
+  {
     "id": "amz:B0GDTTYGJR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.boat-lifestyle.com%2Fpages%2Fboathead-days",
     "postedAt": "2026-12-29T10:22:34.417Z"
-  },
-  {
-    "id": "amz:B0FBFXPY1N",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Careforce Ortho Slippers for Women Daily Use, EVA Cushioned Anti-Slip Sliders & Flip Flops | Arch Support Chappal for Daily Comfort & All...",
-    "description": "",
-    "dealPrice": 199,
-    "mrp": 799,
-    "savings": 600,
-    "discountPct": 75,
-    "rating": null,
-    "reviewCount": "375",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/510sE7C5XYL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FBFXPY1N?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T10:06:50.459Z"
   }
 ]
