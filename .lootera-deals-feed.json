@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0BRL1WYPH",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "YOHO Drizzle Soft Slippers for Women, Mild Acupressure, Lightweight, Anti Skid & Slip, Diabetic Footwear for Woman, Home Wear Bathroom Ch...",
+    "description": "",
+    "dealPrice": 559,
+    "mrp": 1499,
+    "savings": 940,
+    "discountPct": 63,
+    "rating": null,
+    "reviewCount": "4,396",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61eqR68SDUL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0BRL1WYPH?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T01:51:53.035Z"
+  },
+  {
     "id": "amz:B0HK2186ZR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbeardo.in%2Fpages%2Fgodfather-perfume",
     "postedAt": "2026-12-29T06:52:32.575Z"
-  },
-  {
-    "id": "amz:B0D96JNKFN",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Amazon Basics 20000 mAh Power Bank | 22.5W Fast Charging | Dual Output & Input | Charge 3 Devices Simultaneously | for Smartphones, TWS E...",
-    "description": "",
-    "dealPrice": 1096,
-    "mrp": 3999,
-    "savings": 2903,
-    "discountPct": 73,
-    "rating": null,
-    "reviewCount": "1,947",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61D2km21WCL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0D96JNKFN?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T05:52:19.955Z"
   }
 ]
