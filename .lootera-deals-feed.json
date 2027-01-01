@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GQV4ZTPF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Parachute Advansed Protein Shampoo with Coconut Milk & Rosemary | Up to 96% Hair Fall Reduction & up to 23X Hair Fall Control | Protein L...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 370,
+    "savings": 171,
+    "discountPct": 46,
+    "rating": null,
+    "reviewCount": "1,568",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71A3Hg9-wZL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GQV4ZTPF?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T05:52:43.846Z"
+  },
+  {
     "id": "amz:B0FR5DJGWW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbeardo.in%2Fcollections%2Fbeard-color",
     "postedAt": "2026-12-29T09:52:41.100Z"
-  },
-  {
-    "id": "amz:B07B9CK88C",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Classics Analog Couple Watches Set, Round Dial & Water Resistant, Wrist Watch, Anniversary & Wedding Gift for Couples",
-    "description": "",
-    "dealPrice": 2909,
-    "mrp": 4995,
-    "savings": 2086,
-    "discountPct": 42,
-    "rating": null,
-    "reviewCount": "872",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/81EtHS6-AWL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07B9CK88C?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T09:52:25.072Z"
   }
 ]
