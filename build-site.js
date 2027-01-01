@@ -317,6 +317,7 @@ function buildIndexHtml(deals, baseUrl, channelUrl, updatedIso) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   ${gscVerification ? `<meta name="google-site-verification" content="${escapeHtml(gscVerification)}" />` : ''}
+  <meta name="p:domain_verify" content="059b8b1bfcbfa14cfc109ca8edea72e4" />
   <title>Loot-era Deals — Verified Indian Amazon.in Price Drops &amp; Brand Offers</title>
   <meta name="description" content="Live 24x7 Indian loot deals tracker: up to ${bestDiscount || 90}% OFF on Amazon.in bestsellers, electronics price drops &amp; D2C brand coupons. Join @loot_era_deals on Telegram." />
   <link rel="canonical" href="${escapeHtml(baseUrl)}/" />
