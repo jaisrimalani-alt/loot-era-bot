@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09XJ33TYD",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Women's Tinsel Frame Clutch | Ladies Purse Handbag",
+    "description": "",
+    "dealPrice": 559,
+    "mrp": 1999,
+    "savings": 1440,
+    "discountPct": 72,
+    "rating": null,
+    "reviewCount": "316",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/81jz2Dal-TL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09XJ33TYD?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T05:22:17.024Z"
+  },
+  {
     "id": "amz:B0HMZVXQWS",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fblabliblulife.com%2Fproducts%2Fsantas-secret-crush-gift-set",
     "postedAt": "2026-12-29T09:49:27.963Z"
-  },
-  {
-    "id": "amz:B07WYMJPVS",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "iQOO Z11 Lite 44W 5G (Solar Flame, 4GB RAM, 64GB Storage)",
-    "description": "",
-    "dealPrice": 17499,
-    "mrp": 30999,
-    "savings": 13500,
-    "discountPct": 44,
-    "rating": null,
-    "reviewCount": "433",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61+l5bzv9hL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B07WYMJPVS?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T09:49:26.109Z"
   }
 ]
