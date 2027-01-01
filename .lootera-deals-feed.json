@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B07VLKB66C",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Vaseline Lip Care | Original Lip Balm Stick | Up to 48Hr Moisturization | with Petroleum Jelly & Vitamin E | Made in South Korea | 4.8g Red",
+    "description": "",
+    "dealPrice": 119,
+    "mrp": 200,
+    "savings": 81,
+    "discountPct": 41,
+    "rating": null,
+    "reviewCount": "655",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41wX0MSGVwL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B07VLKB66C?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T18:37:18.250Z"
+  },
+  {
     "id": "amz:B0FNMQW9HW",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2Fwomens-personal-care%2F78%2F0%2F0%3Fsort%3Dbestseller%26ref2%3Dmenu_dd_moms_womens-beauty-and-care_H",
     "postedAt": "2026-12-30T04:52:06.287Z"
-  },
-  {
-    "id": "amz:B0BD7YHZWT",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "Memory Foam Shoe Insoles for Men and Women | Soft Cushioned Inserts for Long Standing and Walking | Supports Heel and Arch | Shock Absorb...",
-    "description": "",
-    "dealPrice": 178,
-    "mrp": 336,
-    "savings": 158,
-    "discountPct": 47,
-    "rating": null,
-    "reviewCount": "3,077",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Nbh5ptH8L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0BD7YHZWT?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T04:52:03.569Z"
   }
 ]
