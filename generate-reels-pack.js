@@ -1398,7 +1398,8 @@ function buildCaptionTexts(deal) {
     `💰 Deal Price: ${formatInr(deal.dealPrice)} (MRP ${formatInr(deal.mrp)})`,
     `⭐ ${deal.rating ? `${deal.rating}★ on Amazon.in` : 'Top Rated on Amazon.in'}`,
     ``,
-    `👇 Grab live link on our Telegram @loot_era_deals or https://jaisrimalani-alt.github.io/loot-era-deals/`,
+    `💬 Comment "LINK" to get the direct deal link in your DM 👇`,
+    `⚡ Or tap the link in bio / Telegram @loot_era_deals for 24×7 drops!`,
     ``,
     `Disclosure: Paid affiliate link. Prices change fast.`,
     `#indiadeals #amazonindia #lootdeals #stealdeal #budgetshopping #smartshopping #onlineshoppingindia #lootera`
