@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FMXW5DR3",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "Alternate Scents LUST Long Lasting 40ML Perfume For Men |Strong& long Lasting with 30% Oil Concentration| Fresh Fruity-Aquatic | Fragranc...",
+    "description": "",
+    "dealPrice": 270,
+    "mrp": 999,
+    "savings": 729,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "895",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61gh6YycTRL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FMXW5DR3?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T19:37:41.747Z"
+  },
+  {
     "id": "amz:B07VLKB66C",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61EZPzLNo7L._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0HGDRCVNK?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T05:07:04.718Z"
-  },
-  {
-    "id": "cue:134574",
-    "type": "cuelinks",
-    "source": "Firstcry",
-    "categoryName": "Brand Offer",
-    "title": "Step Into a New Glow: Up to 80% Off on Beauty Products",
-    "description": "Discover unbeatable savings with 40% to 80% off select beauty care items! Choose from serums, scrubs, kajals, cold creams, and much more. Coupon code does not apply to brands such as Duracell, Protinex, Bella, Sofy, etc.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "NEWYEAR",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.firstcry.com%2Fwomens-personal-care%2F78%2F0%2F0%3Fsort%3Dbestseller%26ref2%3Dmenu_dd_moms_womens-beauty-and-care_H",
-    "postedAt": "2026-12-30T04:52:06.287Z"
   }
 ]
