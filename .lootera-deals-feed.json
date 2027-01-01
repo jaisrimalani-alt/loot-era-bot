@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0HMZVXQWS",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home & Kitchen",
+    "title": "AADHIK South Indian Coffee Filter Maker, 600 ml, Stainless Steel Manual",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "12",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61awQxUFf6L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0HMZVXQWS?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T05:07:03.009Z"
+  },
+  {
     "id": "amz:B0CZPJRDQN",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61+l5bzv9hL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B07WYMJPVS?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T09:49:26.109Z"
-  },
-  {
-    "id": "cue:134522",
-    "type": "cuelinks",
-    "source": "Beardo",
-    "categoryName": "Brand Offer",
-    "title": "Get Up to 62% Off Beardo Luxe Fragrances!",
-    "description": "Enjoy savings of up to 62% on Luxe Fragrances. Grab your favorites starting at just Rs. 375. Explore diverse collection of premium scents. Don’t wait, order your signature scent now!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbeardo.in%2Fcollections%2Fluxe-fragrance-collection",
-    "postedAt": "2026-12-29T09:22:45.915Z"
   }
 ]
