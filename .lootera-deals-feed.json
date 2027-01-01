@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FPXHT6HP",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "mCaffeine By The Blues Perfume Body Lotion for Men & Women, 300ml",
+    "description": "",
+    "dealPrice": 349,
+    "mrp": 599,
+    "savings": 250,
+    "discountPct": 42,
+    "rating": null,
+    "reviewCount": "2,166",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51EGxdLsQxL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FPXHT6HP?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T11:36:44.788Z"
+  },
+  {
     "id": "amz:B0HP3RCYJ9",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61rXeQIF0XL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FM37T5JX?tag=looteradea0b5-21",
     "postedAt": "2026-12-29T16:21:49.841Z"
-  },
-  {
-    "id": "amz:B0FNMP4BC4",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "Samsung Galaxy S25 FE 5G Smartphone with Galaxy AI (JetBlack, 8GB RAM, 256GB Storage), 12MP Front Camera, ProVisual Engine, Long Battery ...",
-    "description": "",
-    "dealPrice": 49899,
-    "mrp": 99999,
-    "savings": 50100,
-    "discountPct": 50,
-    "rating": null,
-    "reviewCount": "1,116",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/51nSFFAdzeL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0FNMP4BC4?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T16:07:33.450Z"
   }
 ]
