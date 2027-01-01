@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GF7KP4R9",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "DIZORO® Compatible with iPhone 13 Case, Liquid Silicone Case, Full Body Protective Cover, Shockproof, Slim Phone Case, Anti-Scratch Soft ...",
+    "description": "",
+    "dealPrice": 285,
+    "mrp": 899,
+    "savings": 614,
+    "discountPct": 68,
+    "rating": null,
+    "reviewCount": "7,031",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61XskE6pL1L._SL1466_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GF7KP4R9?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T02:22:15.666Z"
+  },
+  {
     "id": "amz:B00JZHO0O6",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fbeardo.in%2Fproducts%2Ffestive-essentials-perfume-set",
     "postedAt": "2026-12-29T07:07:23.381Z"
-  },
-  {
-    "id": "amz:B0GFF42LML",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Home Improvement",
-    "title": "GM G+ 3-in-1 20W PD Fast Charging Adapter with 2500W Universal Socket | Dual Type-C & USB-A Ports | LED Indicator | Works with India, US,...",
-    "description": "",
-    "dealPrice": 699,
-    "mrp": 1299,
-    "savings": 600,
-    "discountPct": 46,
-    "rating": null,
-    "reviewCount": "11,359",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61mzMKqtf5L._AC_UY654_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GFF42LML?tag=looteradea0b5-21",
-    "postedAt": "2026-12-29T07:07:07.614Z"
   }
 ]
