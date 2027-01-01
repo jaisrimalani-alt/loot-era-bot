@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G1KTSL8M",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Computers & Accessories",
+    "title": "Sakit® Selfie Stick Tripod with Light, 170cm Extendable Bluetooth Selfie Stick for iPhone & Android, 360° Rotating Phone Holder, Wireless...",
+    "description": "",
+    "dealPrice": 506,
+    "mrp": 2499,
+    "savings": 1993,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "29,941",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71g-naw0r3L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G1KTSL8M?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T16:22:15.471Z"
+  },
+  {
     "id": "amz:B0H3VRDFN2",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61gWG6AMWUL._SL1466_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0G6F726G9?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T02:52:31.107Z"
-  },
-  {
-    "id": "amz:B09D8CXJ2Q",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Shoes & Bags",
-    "title": "DOCTOR EXTRA SOFT Care Diabetic Orthopedic Pregnancy Flat Super Comfort Dr Flipflops and House Slippers For Women's and Girl's",
-    "description": "",
-    "dealPrice": 478,
-    "mrp": 999,
-    "savings": 521,
-    "discountPct": 52,
-    "rating": null,
-    "reviewCount": "61,395",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/71Ke9+T8eAL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09D8CXJ2Q?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T02:37:11.197Z"
   }
 ]
