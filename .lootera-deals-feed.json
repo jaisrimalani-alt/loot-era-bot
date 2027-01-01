@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FJXG6CTF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "Dabur Amla Hair Oil - 1100ml (550ml X 2) | for Strong, Long and Thick Hair | Nourishes Scalp | Controls Hair Fall, Strengthens Hair & Pro...",
+    "description": "",
+    "dealPrice": 359,
+    "mrp": 600,
+    "savings": 241,
+    "discountPct": 40,
+    "rating": null,
+    "reviewCount": "20,443",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61dWJH12p9L._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FJXG6CTF?tag=looteradea0b5-21",
+    "postedAt": "2027-01-01T21:07:21.868Z"
+  },
+  {
     "id": "amz:B0FMXW5DR3",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.tatacliq.com%2Fsearch%3Ftext%3DWestside%2520EOSS%3Arelevance%3Alist%3AlistId_ea7187fa896a4359bebbdb6b6ec5897b",
     "postedAt": "2026-12-30T05:07:07.382Z"
-  },
-  {
-    "id": "amz:B0HGDRCVNK",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Health & Personal Care",
-    "title": "Dr Trust USA Rechargeable Digital Electronic Weight Machine - 534",
-    "description": "",
-    "dealPrice": 699,
-    "mrp": 2499,
-    "savings": 1800,
-    "discountPct": 72,
-    "rating": null,
-    "reviewCount": "28,167",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61EZPzLNo7L._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0HGDRCVNK?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T05:07:04.718Z"
   }
 ]
