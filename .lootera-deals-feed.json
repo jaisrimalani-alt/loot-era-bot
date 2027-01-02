@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0FVM6D7H1",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "DALUCI Top Load Washing Machine Cover, 8–10 kg, Black",
+    "description": "",
+    "dealPrice": 269,
+    "mrp": 999,
+    "savings": 730,
+    "discountPct": 73,
+    "rating": null,
+    "reviewCount": "2,110",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61wKWh27vbL._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0FVM6D7H1?tag=looteradea0b5-21",
+    "postedAt": "2027-01-02T00:52:22.229Z"
+  },
+  {
     "id": "amz:B0FJXG6CTF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61atDI4JmDL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GW69R46K?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T05:21:51.546Z"
-  },
-  {
-    "id": "cue:134576",
-    "type": "cuelinks",
-    "source": "Tata Cliq",
-    "categoryName": "Brand Offer",
-    "title": "Westside Fashion Blowout: Save Up to 75% on Clothing and Accessories!",
-    "description": "Kick off your shopping with prices from Rs. 199! Discover amazing savings on your favorite styles—shirts, tops, jeans, and more! This exclusive deal is for everyone! Act fast and enjoy express shipping on your new wardro",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.tatacliq.com%2Fsearch%3Ftext%3DWestside%2520EOSS%3Arelevance%3Alist%3AlistId_ea7187fa896a4359bebbdb6b6ec5897b",
-    "postedAt": "2026-12-30T05:07:07.382Z"
   }
 ]
