@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0DCZ3WDTB",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Xiaomi Power Bank 4i 20000mAh 33W Super Fast Charging PD |Smart 12 Layer Protection|Type C Input & Output|Triple Output Ports|Supports An...",
+    "description": "",
+    "dealPrice": 2299,
+    "mrp": 3999,
+    "savings": 1700,
+    "discountPct": 43,
+    "rating": null,
+    "reviewCount": "18,283",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/41vBAaU8clL._SL1024_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0DCZ3WDTB?tag=looteradea0b5-21",
+    "postedAt": "2027-01-02T11:37:22.991Z"
+  },
+  {
     "id": "amz:B0G151MCJR",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Fwomen-shawls%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
     "postedAt": "2026-12-30T10:07:53.324Z"
-  },
-  {
-    "id": "cue:134615",
-    "type": "cuelinks",
-    "source": "Sirona",
-    "categoryName": "Brand Offer",
-    "title": "Buy Sirona Period Stain Remover Wipes Today for Just Rs. 197",
-    "description": "Don't miss out on Period Stain Remover Wipes for only Rs. 197No need for water. Available in a convenient set of 10. Get yours now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fthesirona.com%2Fproducts%2Fsirona-period-stain-remover-wipes-pack-of-10",
-    "postedAt": "2026-12-30T10:00:06.918Z"
   }
 ]
