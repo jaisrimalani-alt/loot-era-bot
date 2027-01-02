@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09HCDZ8JJ",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Shoes & Bags",
+    "title": "Campus Men Hurricane Running Shoes",
+    "description": "",
+    "dealPrice": 899,
+    "mrp": 1699,
+    "savings": 800,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "8,688",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61lSvGVT2PL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09HCDZ8JJ?tag=looteradea0b5-21",
+    "postedAt": "2027-01-02T03:22:13.612Z"
+  },
+  {
     "id": "amz:B0GXBG2MNF",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61oC6yFrviL._SL1500_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0DF2WPJ1G?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T06:37:18.594Z"
-  },
-  {
-    "id": "amz:B0GZVCPZTQ",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Watches",
-    "title": "Kids Edition Super Hero 3D Heads Up with 6 Image Projection Digital Watch for Kids",
-    "description": "",
-    "dealPrice": 275,
-    "mrp": 1499,
-    "savings": 1224,
-    "discountPct": 82,
-    "rating": null,
-    "reviewCount": "629",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61-feQQmNuL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0GZVCPZTQ?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T05:52:31.919Z"
   }
 ]
