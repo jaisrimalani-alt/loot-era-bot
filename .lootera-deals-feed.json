@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GVYTHS94",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Beauty & Grooming",
+    "title": "VSK Professionals12% Glycolic Acid Cream Gel for Brightning, Anti-Pigmentation & Melasma Acne, Pimples & Dark Spots | Unclogs Pores, Smoo...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 499,
+    "savings": 300,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "914",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/71ApN62C3pL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GVYTHS94?tag=looteradea0b5-21",
+    "postedAt": "2027-01-02T11:52:10.790Z"
+  },
+  {
     "id": "amz:B0DCZ3WDTB",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fpromos%2Fescape-recharge-long-weekend-sale-161226.html%3F_uCurrency%3DINR",
     "postedAt": "2026-12-30T10:22:45.017Z"
-  },
-  {
-    "id": "cue:134611",
-    "type": "cuelinks",
-    "source": "Libas",
-    "categoryName": "Brand Offer",
-    "title": "Avail Women’s Shawls Now Starting at Rs. 1349",
-    "description": "Grab shawls for women from just Rs. 1349. Dive into collections featuring knitted, embroidered, and more. Enjoy a wide range of unique designs and patterns. Perfectly cozy for winter while keeping you fashionable!",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Fwomen-shawls%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
-    "postedAt": "2026-12-30T10:07:53.324Z"
   }
 ]
