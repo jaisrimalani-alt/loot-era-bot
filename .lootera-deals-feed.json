@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0GXBG2MNF",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "boAt 2026 Launch Airdopes Plus 222 with Immersive Spatial Audio, 60 Hrs Battery, 13mm Drivers, Hearables App Support, Multi Connect, Voic...",
+    "description": "",
+    "dealPrice": 999,
+    "mrp": 2499,
+    "savings": 1500,
+    "discountPct": 60,
+    "rating": null,
+    "reviewCount": "9,891",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/619e8rXtoiL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0GXBG2MNF?tag=looteradea0b5-21",
+    "postedAt": "2027-01-02T02:36:58.968Z"
+  },
+  {
     "id": "amz:B0HND8T2DY",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/61-feQQmNuL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0GZVCPZTQ?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T05:52:31.919Z"
-  },
-  {
-    "id": "amz:B09VTDMRY7",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Computers & Accessories",
-    "title": "FUR JADEN Anti Theft Number Lock Backpack Bag with 15.6 Inch Laptop Compartment, USB Charging Port & Organizer Pocket for Men Women Boys ...",
-    "description": "",
-    "dealPrice": 679,
-    "mrp": 2000,
-    "savings": 1321,
-    "discountPct": 66,
-    "rating": null,
-    "reviewCount": "18,103",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61egMfcDWlL._SL1385_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B09VTDMRY7?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T05:36:58.819Z"
   }
 ]
