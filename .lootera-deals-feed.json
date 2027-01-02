@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G151MCJR",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Health & Personal Care",
+    "title": "Happi Planet | Washing Machine Cleaner & Descaler Tablets | 8 Tablets | Removes Tough Grime, Limescale & Soap Scum | Used for Top & Front...",
+    "description": "",
+    "dealPrice": 158,
+    "mrp": 299,
+    "savings": 141,
+    "discountPct": 47,
+    "rating": null,
+    "reviewCount": "11,149",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/513ZUC5RfIL._AC_UL960_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G151MCJR?tag=looteradea0b5-21",
+    "postedAt": "2027-01-02T09:40:27.016Z"
+  },
+  {
     "id": "amz:B0F9X8Z27X",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fthesirona.com%2Fproducts%2Fsirona-period-stain-remover-wipes-pack-of-10",
     "postedAt": "2026-12-30T10:00:06.918Z"
-  },
-  {
-    "id": "cue:134612",
-    "type": "cuelinks",
-    "source": "Libas",
-    "categoryName": "Brand Offer",
-    "title": "Get Up to 75% Discount on Short Kurtis",
-    "description": "Get 75% off on your favorite Short Kurtis. Starting at just Rs. 399. Available in various materials like cotton and silk. Order now.",
-    "dealPrice": null,
-    "mrp": null,
-    "savings": null,
-    "discountPct": null,
-    "rating": null,
-    "reviewCount": "",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "",
-    "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.libas.in%2Fcollections%2Fshort-kurtis%3Ffilter.p.m.custom.inventory_availability_types%3Dwarehouse_only%26filter.p.m.custom.inventory_availability_types%3Dboth",
-    "postedAt": "2026-12-30T09:52:45.223Z"
   }
 ]
