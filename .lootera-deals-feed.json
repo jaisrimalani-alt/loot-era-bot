@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B0G5WBH9PL",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Home Improvement",
+    "title": "AGARO Electric Air Duster, Powerful 120000 RPM Cordless Mini Blower with 4-Speed Settings, Digital Display & 5200 mAh Battery | Dust Clea...",
+    "description": "",
+    "dealPrice": 1999,
+    "mrp": 4495,
+    "savings": 2496,
+    "discountPct": 56,
+    "rating": null,
+    "reviewCount": "1,727",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/61rjP7zQZ3L._AC_UY654_FMwebp_QL65_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B0G5WBH9PL?tag=looteradea0b5-21",
+    "postedAt": "2027-01-02T04:52:04.480Z"
+  },
+  {
     "id": "amz:B08CHK1H11",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "",
     "affiliateUrl": "https://linksredirect.com/?cid=335927&source=api&url=https%3A%2F%2Fwww.makemytrip.com%2Fpromos%2Faa-stays-offers-111226.html%3F_uCurrency%3DINR",
     "postedAt": "2026-12-30T09:22:32.618Z"
-  },
-  {
-    "id": "amz:B0H2Z21457",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Beauty & Grooming",
-    "title": "Just Herbs Herb Enriched Lipstick Kit | 8 Creamy Matte Shades | Travel Friendly & Richly Pigmented | Infused with Ashwagandha, Brahmi & C...",
-    "description": "",
-    "dealPrice": 178,
-    "mrp": 350,
-    "savings": 172,
-    "discountPct": 49,
-    "rating": null,
-    "reviewCount": "1,741",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61klw+77xFL._AC_UL960_FMwebp_QL65_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0H2Z21457?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T09:07:30.696Z"
   }
 ]
