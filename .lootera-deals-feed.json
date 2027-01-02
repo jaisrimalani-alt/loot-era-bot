@@ -1,5 +1,24 @@
 [
   {
+    "id": "amz:B09SD448ZV",
+    "type": "amazon",
+    "source": "Amazon.in",
+    "categoryName": "Electronics",
+    "title": "Pikkme Samsung Galaxy M12 / A12 / F12 Back Cover Soft Matte Liquid Silicone TPU | Camera Protection | Shockproof Slim Back Case for Samsu...",
+    "description": "",
+    "dealPrice": 199,
+    "mrp": 999,
+    "savings": 800,
+    "discountPct": 80,
+    "rating": null,
+    "reviewCount": "21,703",
+    "couponCode": "",
+    "validTill": "",
+    "imageUrl": "https://m.media-amazon.com/images/I/51gShaU1rmL._SL1500_.jpg",
+    "affiliateUrl": "https://www.amazon.in/dp/B09SD448ZV?tag=looteradea0b5-21",
+    "postedAt": "2027-01-02T03:52:13.873Z"
+  },
+  {
     "id": "amz:B09HCDZ8JJ",
     "type": "amazon",
     "source": "Amazon.in",
@@ -1499,24 +1518,5 @@
     "imageUrl": "https://m.media-amazon.com/images/I/51BGiIthBAL._AC_UL960_FMwebp_QL65_.jpg",
     "affiliateUrl": "https://www.amazon.in/dp/B0FN4GMKG4?tag=looteradea0b5-21",
     "postedAt": "2026-12-30T06:52:32.232Z"
-  },
-  {
-    "id": "amz:B0DF2WPJ1G",
-    "type": "amazon",
-    "source": "Amazon.in",
-    "categoryName": "Electronics",
-    "title": "ZEBRONICS Bro 3.5Mm Wired in Ear Earphones, in-Line Mic, Deep Bass, 1.2M Strong and Long Lasting Cable, Light Weight, Compatible with Mob...",
-    "description": "",
-    "dealPrice": 119,
-    "mrp": 399,
-    "savings": 280,
-    "discountPct": 70,
-    "rating": null,
-    "reviewCount": "594",
-    "couponCode": "",
-    "validTill": "",
-    "imageUrl": "https://m.media-amazon.com/images/I/61oC6yFrviL._SL1500_.jpg",
-    "affiliateUrl": "https://www.amazon.in/dp/B0DF2WPJ1G?tag=looteradea0b5-21",
-    "postedAt": "2026-12-30T06:37:18.594Z"
   }
 ]
